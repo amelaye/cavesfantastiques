@@ -1,0 +1,678 @@
+[
+	{
+		"mange" : false,
+		"name" : "cavesfantastiques:carnet",
+		"nom_fr" : "Carnet de voyage\nCaves friandises et Pal\u00e9ocaves"
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:bucket_purple_soda",
+		"nom_fr" : "Seau de soda violet",
+		"pv" : 4,
+		"reste" : "bucket:bucket_empty"
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:cake_layer",
+		"nom_fr" : "Couche de g\u00e2teau",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:candy_cane",
+		"nom_fr" : "Sucre d'orge",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:candy_cane_block",
+		"nom_fr" : "Bloc de sucre d'orge",
+		"pv" : 3
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:caramel_apple",
+		"nom_fr" : "Pomme au caramel",
+		"pv" : 5
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:chocolate_block",
+		"nom_fr" : "Bloc de chocolat",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:chocolate_block_chiseled",
+		"nom_fr" : "Bloc de chocolat sculpt\u00e9",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:chocolate_block_frosted",
+		"nom_fr" : "Bloc de chocolat glac\u00e9",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:chocolate_block_polished",
+		"nom_fr" : "Bloc de chocolat poli",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:chocolate_piece",
+		"nom_fr" : "Carr\u00e9 de chocolat",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:cookie_block",
+		"nom_fr" : "Bloc de cookie",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:dough_block",
+		"nom_fr" : "Bloc de p\u00e2te",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:frosting_chocolate",
+		"nom_fr" : "Bloc de gla\u00e7age au chocolat",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:frosting_pink",
+		"nom_fr" : "Bloc de gla\u00e7age rose",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:frosting_vanilla",
+		"nom_fr" : "Bloc de gla\u00e7age \u00e0 la vanille",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gelatin",
+		"nom_fr" : "G\u00e9latine",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gelatin_block",
+		"nom_fr" : "Bloc de g\u00e9latine\nRebondissant, annule les d\u00e9g\u00e2ts de chute",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gingerbread_block",
+		"nom_fr" : "Bloc de pain d'\u00e9pices",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gingerbread_bricks",
+		"nom_fr" : "Briques de pain d'\u00e9pices",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gingerbread_bricks_frosted",
+		"nom_fr" : "Briques de pain d'\u00e9pices glac\u00e9es",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gingerbread_man",
+		"nom_fr" : "Bonhomme en pain d'\u00e9pices",
+		"pv" : 3
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:gummy_bear_candy",
+		"nom_fr" : "Bonbon ourson",
+		"pv" : 4
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:hard_candy_blue",
+		"nom_fr" : "Bloc de bonbon dur bleu",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:hard_candy_green",
+		"nom_fr" : "Bloc de bonbon dur vert",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:hard_candy_orange",
+		"nom_fr" : "Bloc de bonbon dur orange",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:hard_candy_pink",
+		"nom_fr" : "Bloc de bonbon dur rose",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:hard_candy_purple",
+		"nom_fr" : "Bloc de bonbon dur violet",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:hard_candy_yellow",
+		"nom_fr" : "Bloc de bonbon dur jaune",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:ice_cream_chocolate",
+		"nom_fr" : "Glace au chocolat",
+		"pv" : 3
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:ice_cream_cone",
+		"nom_fr" : "Cornet de glace",
+		"pv" : 4
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:ice_cream_sweetberry",
+		"nom_fr" : "Glace aux baies sucr\u00e9es",
+		"pv" : 3
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:ice_cream_vanilla",
+		"nom_fr" : "Glace \u00e0 la vanille",
+		"pv" : 3
+	},
+	{
+		"effets" : 
+		[
+			[
+				"set_physics_override",
+				{
+					"jump" : 1.5
+				}
+			]
+		],
+		"mange" : true,
+		"name" : "friandises:jelly_ring_candy",
+		"nom_fr" : "Bonbon anneau\nFait sauter plus haut pendant 30 secondes",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:lollipop_bunch",
+		"nom_fr" : "Bouquet de sucettes",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:lollipop_stick",
+		"nom_fr" : "B\u00e2ton de sucette",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla_1",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla_12",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla_14",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla_15",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla_2",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:micro_frosting_vanilla_4",
+		"nom_fr" : "Microbloc en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla_1",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla_12",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla_14",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla_15",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla_2",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:panel_frosting_vanilla_4",
+		"nom_fr" : "Barre en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:peppermint",
+		"nom_fr" : "Pastille de menthe",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:peppermint_block",
+		"nom_fr" : "Grosse pastille de menthe",
+		"pv" : 3
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:purple_soda_bottle",
+		"nom_fr" : "Bouteille de soda violet",
+		"pv" : 3,
+		"reste" : "vessels:glass_bottle"
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:regalisse_log",
+		"nom_fr" : "R\u00e9galisse",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:regalisse_sprout",
+		"nom_fr" : "Pousse de r\u00e9galisse",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:regalisse_vine",
+		"nom_fr" : "Liane de r\u00e9galisse",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:regalisse_vine_end",
+		"nom_fr" : "Liane de r\u00e9galisse",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:rock_candy_blue",
+		"nom_fr" : "Sucre candi bleu",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:rock_candy_green",
+		"nom_fr" : "Sucre candi vert",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:rock_candy_orange",
+		"nom_fr" : "Sucre candi orange",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:rock_candy_pink",
+		"nom_fr" : "Sucre candi rose",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:rock_candy_purple",
+		"nom_fr" : "Sucre candi violet",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:rock_candy_yellow",
+		"nom_fr" : "Sucre candi jaune",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (8/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_1",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (1/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_14",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (14/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_15",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (15/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_2",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (2/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_quarter",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (4/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_three_quarter",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille (12/16)",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_three_sides",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille Three Sides",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_three_sides_u",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille Three Sides U",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slab_frosting_vanilla_two_sides",
+		"nom_fr" : "Demi-dalle en gla\u00e7age \u00e0 la vanille Two Sides",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_cut",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_half",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_half_raised",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_inner",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_inner_cut",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_inner_cut_half",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_inner_cut_half_raised",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_inner_half",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_inner_half_raised",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_outer",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_outer_cut",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_outer_cut_half",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_outer_cut_half_raised",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_outer_half",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:slope_frosting_vanilla_outer_half_raised",
+		"nom_fr" : "Pente en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:sprinkles",
+		"nom_fr" : "Vermicelles en sucre",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_alt",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_alt_1",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_alt_2",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_alt_4",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_half",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_inner",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_outer",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:stair_frosting_vanilla_right_half",
+		"nom_fr" : "Escaliers en gla\u00e7age \u00e0 la vanille",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:sundrop",
+		"nom_fr" : "Goutte de soleil",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:sweet_puff",
+		"nom_fr" : "Barbe \u00e0 papa",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:sweetish_fish_candy",
+		"nom_fr" : "Bonbon poisson\n\u00c0 cuire pour obtenir de la g\u00e9latine\n\u00c0 donner aux ours en g\u00e9latine pour les apprivoiser et les faire se reproduire",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "friandises:wafer_block",
+		"nom_fr" : "Bloc de gaufrette",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:dinosaur_meat_cooked",
+		"nom_fr" : "Cooked Dinosaur Meat",
+		"pv" : 8
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:dinosaur_meat_raw",
+		"nom_fr" : "Raw Dinosaur Meat",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:fish_meat_cooked",
+		"nom_fr" : "Cooked Fish Meat",
+		"pv" : 8
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:fish_meat_raw",
+		"nom_fr" : "Raw Fish Meat",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:mammal_meat_cooked",
+		"nom_fr" : "Cooked Mammal Meat",
+		"pv" : 8
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:mammal_meat_raw",
+		"nom_fr" : "Raw Mammal Meat",
+		"pv" : 2
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:reptile_meat_cooked",
+		"nom_fr" : "Cooked Reptile Meat",
+		"pv" : 8
+	},
+	{
+		"mange" : true,
+		"name" : "paleotest:reptile_meat_raw",
+		"nom_fr" : "Raw Reptile Meat",
+		"pv" : 2
+	}
+]

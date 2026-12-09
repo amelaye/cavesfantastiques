@@ -1,0 +1,8 @@
+# Copies figées des mods d'autres auteurs (refaites par .claude/sim/deps.sh)
+.deps/
+
+# Caches et fichiers locaux
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

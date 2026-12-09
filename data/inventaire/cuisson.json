@@ -1,0 +1,32 @@
+[
+	{
+		"entree" : "friandises:dough_block",
+		"sortie" : "friandises:gingerbread_block",
+		"temps" : 8
+	},
+	{
+		"entree" : "friandises:sweetish_fish_candy",
+		"sortie" : "friandises:gelatin",
+		"temps" : 5
+	},
+	{
+		"entree" : "paleotest:dinosaur_meat_cooked",
+		"sortie" : "paleotest:dinosaur_meat_raw",
+		"temps" : 5
+	},
+	{
+		"entree" : "paleotest:fish_meat_cooked",
+		"sortie" : "paleotest:fish_meat_raw",
+		"temps" : 5
+	},
+	{
+		"entree" : "paleotest:mammal_meat_cooked",
+		"sortie" : "paleotest:mammal_meat_raw",
+		"temps" : 5
+	},
+	{
+		"entree" : "paleotest:reptile_meat_cooked",
+		"sortie" : "paleotest:reptile_meat_raw",
+		"temps" : 5
+	}
+]

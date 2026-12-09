@@ -1,0 +1,960 @@
+{
+	"caves_friandises" : 
+	{
+		"loot" : 
+		{
+			"coffres" : 500,
+			"objets" : 
+			[
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "friandises:caramel_apple",
+					"nom_fr" : "Pomme au caramel",
+					"presence" : 52
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 5,
+					"name" : "farming:sugar",
+					"nom_fr" : "Sucre",
+					"presence" : 43.799999999999997
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.3999999999999999,
+					"name" : "friandises:gingerbread_man",
+					"nom_fr" : "Bonhomme en pain d'\u00e9pices",
+					"presence" : 43.200000000000003
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 3,
+					"name" : "friandises:chocolate_piece",
+					"nom_fr" : "Carr\u00e9 de chocolat",
+					"presence" : 41.399999999999999
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.6000000000000001,
+					"name" : "friandises:candy_cane",
+					"nom_fr" : "Sucre d'orge",
+					"presence" : 40.399999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "friandises:ice_cream_cone",
+					"nom_fr" : "Cornet de glace",
+					"presence" : 31.399999999999999
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.2999999999999998,
+					"name" : "friandises:peppermint",
+					"nom_fr" : "Pastille de menthe",
+					"presence" : 31
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 4.4000000000000004,
+					"name" : "friandises:sprinkles",
+					"nom_fr" : "Vermicelles en sucre",
+					"presence" : 30
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "farming:bread",
+					"nom_fr" : "Pain",
+					"presence" : 28.399999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "default:apple",
+					"nom_fr" : "Pomme",
+					"presence" : 26.399999999999999
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.2000000000000002,
+					"name" : "friandises:gelatin",
+					"nom_fr" : "G\u00e9latine",
+					"presence" : 25
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "friandises:sweetish_fish_candy",
+					"nom_fr" : "Bonbon poisson\n\u00c0 cuire pour obtenir de la g\u00e9latine\n\u00c0 donner aux ours en g\u00e9latine pour les apprivoiser et les faire se reproduire",
+					"presence" : 21.199999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "friandises:gummy_bear_candy",
+					"nom_fr" : "Bonbon ourson",
+					"presence" : 17.399999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.8,
+					"name" : "friandises:jelly_ring_candy",
+					"nom_fr" : "Bonbon anneau\nFait sauter plus haut pendant 30 secondes",
+					"presence" : 17.199999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "friandises:regalisse_sprout",
+					"nom_fr" : "Pousse de r\u00e9galisse",
+					"presence" : 17
+				}
+			],
+			"piles_moyennes" : 5.5
+		},
+		"treasure" : 
+		{
+			"coffres" : 500,
+			"objets" : 
+			[
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 2.2999999999999998,
+					"name" : "friandises:caramel_apple",
+					"nom_fr" : "Pomme au caramel",
+					"presence" : 66.400000000000006
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.7999999999999998,
+					"name" : "friandises:gingerbread_man",
+					"nom_fr" : "Bonhomme en pain d'\u00e9pices",
+					"presence" : 59
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 6.0999999999999996,
+					"name" : "farming:sugar",
+					"nom_fr" : "Sucre",
+					"presence" : 58.399999999999999
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.7999999999999998,
+					"name" : "friandises:candy_cane",
+					"nom_fr" : "Sucre d'orge",
+					"presence" : 57.399999999999999
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 3.5,
+					"name" : "friandises:chocolate_piece",
+					"nom_fr" : "Carr\u00e9 de chocolat",
+					"presence" : 57.200000000000003
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.8,
+					"name" : "friandises:ice_cream_cone",
+					"nom_fr" : "Cornet de glace",
+					"presence" : 42.399999999999999
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 5.2999999999999998,
+					"name" : "friandises:sprinkles",
+					"nom_fr" : "Vermicelles en sucre",
+					"presence" : 40.399999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.8,
+					"name" : "farming:bread",
+					"nom_fr" : "Pain",
+					"presence" : 37.600000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.3999999999999999,
+					"name" : "friandises:peppermint",
+					"nom_fr" : "Pastille de menthe",
+					"presence" : 36
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.3999999999999999,
+					"name" : "friandises:gelatin",
+					"nom_fr" : "G\u00e9latine",
+					"presence" : 35.200000000000003
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.3999999999999999,
+					"name" : "farming:sugar_cube",
+					"nom_fr" : "Morceau de sucre",
+					"presence" : 30.600000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "default:gold_ingot",
+					"nom_fr" : "Lingot d'or",
+					"presence" : 30.199999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.8999999999999999,
+					"name" : "default:apple",
+					"nom_fr" : "Pomme",
+					"presence" : 28.199999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.8,
+					"name" : "friandises:gelatin_block",
+					"nom_fr" : "Bloc de g\u00e9latine\nRebondissant, annule les d\u00e9g\u00e2ts de chute",
+					"presence" : 27.800000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.3999999999999999,
+					"name" : "default:mese_crystal_fragment",
+					"nom_fr" : "Fragment de cristal de Mese",
+					"presence" : 26.600000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "friandises:sweetish_fish_candy",
+					"nom_fr" : "Bonbon poisson\n\u00c0 cuire pour obtenir de la g\u00e9latine\n\u00c0 donner aux ours en g\u00e9latine pour les apprivoiser et les faire se reproduire",
+					"presence" : 26.399999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "friandises:purple_soda_bottle",
+					"nom_fr" : "Bouteille de soda violet",
+					"presence" : 25.800000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "friandises:gummy_bear_candy",
+					"nom_fr" : "Bonbon ourson",
+					"presence" : 25
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.8,
+					"name" : "friandises:jelly_ring_candy",
+					"nom_fr" : "Bonbon anneau\nFait sauter plus haut pendant 30 secondes",
+					"presence" : 24.800000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "friandises:sundrop",
+					"nom_fr" : "Goutte de soleil",
+					"presence" : 24
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.2,
+					"name" : "friandises:regalisse_sprout",
+					"nom_fr" : "Pousse de r\u00e9galisse",
+					"presence" : 23.600000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.2999999999999998,
+					"name" : "friandises:hard_candy_green",
+					"nom_fr" : "Bloc de bonbon dur vert",
+					"presence" : 20.800000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "friandises:hard_candy_orange",
+					"nom_fr" : "Bloc de bonbon dur orange",
+					"presence" : 20.800000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.3999999999999999,
+					"name" : "friandises:hard_candy_pink",
+					"nom_fr" : "Bloc de bonbon dur rose",
+					"presence" : 20.800000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.5,
+					"name" : "friandises:hard_candy_blue",
+					"nom_fr" : "Bloc de bonbon dur bleu",
+					"presence" : 19.199999999999999
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.2999999999999998,
+					"name" : "friandises:hard_candy_yellow",
+					"nom_fr" : "Bloc de bonbon dur jaune",
+					"presence" : 17.399999999999999
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.2000000000000002,
+					"name" : "friandises:hard_candy_purple",
+					"nom_fr" : "Bloc de bonbon dur violet",
+					"presence" : 15.800000000000001
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:diamond",
+					"nom_fr" : "Diamant",
+					"presence" : 12.199999999999999
+				}
+			],
+			"piles_moyennes" : 11.5
+		}
+	},
+	"paleocaves" : 
+	{
+		"ruines" : 
+		{
+			"coffres" : 500,
+			"objets" : 
+			[
+				{
+					"max" : 5,
+					"min" : 2,
+					"moyenne" : 3.5,
+					"name" : "paleotest:dinosaur_meat_cooked",
+					"nom_fr" : "Cooked Dinosaur Meat",
+					"presence" : 60.799999999999997
+				},
+				{
+					"max" : 12,
+					"min" : 4,
+					"moyenne" : 8.1999999999999993,
+					"name" : "default:torch",
+					"nom_fr" : "Torche",
+					"presence" : 51.600000000000001
+				},
+				{
+					"max" : 8,
+					"min" : 3,
+					"moyenne" : 5.5,
+					"name" : "default:coal_lump",
+					"nom_fr" : "Morceau de charbon",
+					"presence" : 45.799999999999997
+				},
+				{
+					"max" : 5,
+					"min" : 2,
+					"moyenne" : 3.6000000000000001,
+					"name" : "paleocave:amber",
+					"nom_fr" : "Ambre",
+					"presence" : 45.799999999999997
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "default:flint",
+					"nom_fr" : "Silex",
+					"presence" : 32.200000000000003
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 1.8999999999999999,
+					"name" : "paleotest:seeds_cycad",
+					"nom_fr" : "Cycad Seeds",
+					"presence" : 32
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 2.5,
+					"name" : "paleotest:reptile_meat_cooked",
+					"nom_fr" : "Cooked Reptile Meat",
+					"presence" : 27
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_spinosaurus",
+					"nom_fr" : "Spinosaurus Egg",
+					"presence" : 23.600000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.1000000000000001,
+					"name" : "paleotest:seeds_horsetail",
+					"nom_fr" : "Horsetail Spores",
+					"presence" : 23.600000000000001
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_sarcosuchus",
+					"nom_fr" : "Sarcosuchus Egg",
+					"presence" : 23.399999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_quetzalcoatlus",
+					"nom_fr" : "Quetzalcoatlus Egg",
+					"presence" : 23.199999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_triceratops",
+					"nom_fr" : "Triceratops Egg",
+					"presence" : 22.600000000000001
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 2.5,
+					"name" : "paleotest:mammal_meat_cooked",
+					"nom_fr" : "Cooked Mammal Meat",
+					"presence" : 22.600000000000001
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_velociraptor",
+					"nom_fr" : "Velociraptor Egg",
+					"presence" : 22.399999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_tyrannosaurus",
+					"nom_fr" : "Tyrannosaurus Egg",
+					"presence" : 22.199999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:egg_brachiosaurus",
+					"nom_fr" : "Brachiosaurus Egg",
+					"presence" : 20.399999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_carnotaurus",
+					"nom_fr" : "Carnotaurus Egg",
+					"presence" : 20.199999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_pteranodon",
+					"nom_fr" : "Pteranodon Egg",
+					"presence" : 20
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:egg_stegosaurus",
+					"nom_fr" : "Stegosaurus Egg",
+					"presence" : 19
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:sword_stone",
+					"nom_fr" : "\u00c9p\u00e9e en pierre",
+					"presence" : 16
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 4.0999999999999996,
+					"name" : "everness:bone",
+					"nom_fr" : "Os",
+					"presence" : 14.4
+				},
+				{
+					"max" : 8,
+					"min" : 3,
+					"moyenne" : 5.7000000000000002,
+					"name" : "default:steel_ingot",
+					"nom_fr" : "Lingot d'acier",
+					"presence" : 11
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 1.8999999999999999,
+					"name" : "paleotest:fossil",
+					"nom_fr" : "Fossil",
+					"presence" : 11
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 4.0999999999999996,
+					"name" : "default:bronze_ingot",
+					"nom_fr" : "Lingot de bronze",
+					"presence" : 9
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "paleotest:plant_fossil",
+					"nom_fr" : "Plant Fossil",
+					"presence" : 8.1999999999999993
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "default:mese_crystal",
+					"nom_fr" : "Cristal de Mese",
+					"presence" : 8
+				},
+				{
+					"max" : 5,
+					"min" : 2,
+					"moyenne" : 3.7999999999999998,
+					"name" : "default:gold_ingot",
+					"nom_fr" : "Lingot d'or",
+					"presence" : 7
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:whip",
+					"nom_fr" : "Whip",
+					"presence" : 6.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:sword_steel",
+					"nom_fr" : "\u00c9p\u00e9e en acier",
+					"presence" : 6.4000000000000004
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:sword_bronze",
+					"nom_fr" : "\u00c9p\u00e9e en bronze",
+					"presence" : 6.2000000000000002
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "paleotest:ancient_bones",
+					"nom_fr" : "Ancient Bones",
+					"presence" : 5.7999999999999998
+				},
+				{
+					"max" : 4,
+					"min" : 2,
+					"moyenne" : 3,
+					"name" : "paleocave:ambersol",
+					"nom_fr" : "Ambersol",
+					"presence" : 5.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:field_guide",
+					"nom_fr" : "Prehistoric Field Guide",
+					"presence" : 5.5999999999999996
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:dna_cultivator",
+					"nom_fr" : "DNA Cultivator",
+					"presence" : 5.2000000000000002
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "default:diamond",
+					"nom_fr" : "Diamant",
+					"presence" : 5.2000000000000002
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "paleotest:fossilized_horsetail_spores",
+					"nom_fr" : "Fossilized Horsetail Spores",
+					"presence" : 4.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:pick_steel",
+					"nom_fr" : "Pioche en acier",
+					"presence" : 4.7999999999999998
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 4.2999999999999998,
+					"name" : "default:obsidian_shard",
+					"nom_fr" : "Tesson d'obsidienne",
+					"presence" : 4.5999999999999996
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "paleotest:dna_pteranodon",
+					"nom_fr" : "Pteranodon DNA",
+					"presence" : 4.4000000000000004
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:pursuit_ball",
+					"nom_fr" : "Pursuit Ball",
+					"presence" : 4.2000000000000002
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "paleotest:fossil_analyzer",
+					"nom_fr" : "Fossil Analyzer",
+					"presence" : 4
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "paleotest:dna_carnotaurus",
+					"nom_fr" : "Carnotaurus DNA",
+					"presence" : 3.7999999999999998
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "paleotest:dna_dire_wolf",
+					"nom_fr" : "Dire Wolf DNA",
+					"presence" : 3.7999999999999998
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "paleotest:dna_velociraptor",
+					"nom_fr" : "Velociraptor DNA",
+					"presence" : 3.7999999999999998
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "paleotest:dna_elasmotherium",
+					"nom_fr" : "Elasmotherium DNA",
+					"presence" : 3.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1.1000000000000001,
+					"name" : "default:sword_diamond",
+					"nom_fr" : "\u00c9p\u00e9e en diamant",
+					"presence" : 3.6000000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3999999999999999,
+					"name" : "paleotest:dna_triceratops",
+					"nom_fr" : "Triceratops DNA",
+					"presence" : 3.6000000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "paleotest:dna_sarcosuchus",
+					"nom_fr" : "Sarcosuchus DNA",
+					"presence" : 3.6000000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "paleotest:dna_smilodon",
+					"nom_fr" : "Smilodon DNA",
+					"presence" : 3.3999999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:syringe_dire_wolf",
+					"nom_fr" : "Dire Wolf Syringe",
+					"presence" : 3.3999999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "paleotest:dna_spinosaurus",
+					"nom_fr" : "Spinosaurus DNA",
+					"presence" : 3.3999999999999999
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:syringe_smilodon",
+					"nom_fr" : "Smilodon Syringe",
+					"presence" : 3.3999999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3,
+					"name" : "paleotest:dna_stegosaurus",
+					"nom_fr" : "Stegosaurus DNA",
+					"presence" : 3.3999999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.7,
+					"name" : "paleotest:fossilized_cycad_seeds",
+					"nom_fr" : "Fossilized Cycad Seeds",
+					"presence" : 3.2000000000000002
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3999999999999999,
+					"name" : "paleotest:dna_thylacoleo",
+					"nom_fr" : "Thylacoleo DNA",
+					"presence" : 3.2000000000000002
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3,
+					"name" : "paleotest:dna_mosasaurus",
+					"nom_fr" : "Mosasaurus DNA",
+					"presence" : 3.2000000000000002
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:metasequoia_sapling_petrified",
+					"nom_fr" : "Petrified Metasequoia Sapling",
+					"presence" : 3
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:syringe_elasmotherium",
+					"nom_fr" : "Elasmotherium Syringe",
+					"presence" : 3
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:syringe_procoptodon",
+					"nom_fr" : "Procoptodon Syringe",
+					"presence" : 3
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3999999999999999,
+					"name" : "paleotest:dna_brachiosaurus",
+					"nom_fr" : "Brachiosaurus DNA",
+					"presence" : 2.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:sac_plesiosaurus",
+					"nom_fr" : "Plesiosaurus Embryonic Sac",
+					"presence" : 2.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:sword_mese",
+					"nom_fr" : "\u00c9p\u00e9e en Mese",
+					"presence" : 2.7999999999999998
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:sac_mosasaurus",
+					"nom_fr" : "Mosasaurus Embryonic Sac",
+					"presence" : 2.7999999999999998
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "paleotest:dna_procoptodon",
+					"nom_fr" : "Procoptodon DNA",
+					"presence" : 2.6000000000000001
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "default:goldblock",
+					"nom_fr" : "Bloc d'or",
+					"presence" : 2.6000000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "paleotest:dna_tyrannosaurus",
+					"nom_fr" : "Tyrannosaurus DNA",
+					"presence" : 2.3999999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "paleotest:dna_quetzalcoatlus",
+					"nom_fr" : "Quetzalcoatlus DNA",
+					"presence" : 2.3999999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3,
+					"name" : "paleotest:dna_plesiosaurus",
+					"nom_fr" : "Plesiosaurus DNA",
+					"presence" : 2.3999999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3999999999999999,
+					"name" : "paleotest:dna_dunkleosteus",
+					"nom_fr" : "Dunkleosteus DNA",
+					"presence" : 2.2000000000000002
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.3,
+					"name" : "paleotest:dna_mammoth",
+					"nom_fr" : "Mammoth DNA",
+					"presence" : 2
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:sac_dunkleosteus",
+					"nom_fr" : "Dunkleosteus Embryonic Sac",
+					"presence" : 2
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:syringe_mammoth",
+					"nom_fr" : "Mammoth Syringe",
+					"presence" : 2
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "paleotest:syringe_thylacoleo",
+					"nom_fr" : "Thylacoleo Syringe",
+					"presence" : 1.8
+				}
+			],
+			"piles_moyennes" : 8.4000000000000004
+		}
+	}
+}

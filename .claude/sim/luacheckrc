@@ -1,0 +1,18 @@
+-- Config luacheck de la sonde cfsim et des scénarios (utilisée par le hook lint_lua.sh) :
+--   luacheck --config .claude/sim/luacheckrc .claude/sim/cfsim
+std = "luajit"
+max_line_length = 120
+unused_args = false
+
+-- Seule globale écrite : la table de la sonde.
+globals = {"cfsim", core = {fields = {"add_entity"}}}
+
+read_globals = {
+	"core", "minetest", "vector", "ItemStack", "VoxelArea", "VoxelManip", "PseudoRandom", "PcgRandom",
+	"PerlinNoise", "PerlinNoiseMap", "Settings", "AreaStore", "Raycast", "dump", "dump2", "DIR_DELIM",
+	table = {fields = {"copy", "indexof", "insert_all", "key_value_swap", "shuffle"}},
+	string = {fields = {"split", "trim"}},
+	math = {fields = {"hypot", "sign", "round"}},
+	-- mods étudiés et dépendances (lus par les scénarios)
+	"friandises", "paleocave", "paleotest", "mobs", "mobkit", "mob_core", "farming", "default",
+}

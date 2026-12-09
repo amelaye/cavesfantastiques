@@ -1,0 +1,65 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Server]: Server: Maximum lag peaked at 2.24141 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « creatures » : départ
+ACTION[Server]: [cfsim] 23 créatures : friandises:gingerbread_hopper friandises:gummy_bear friandises:jelly_ring friandises:sweetish_fish paleotest:brachiosaurus paleotest:carnotaurus paleotest:dire_wolf paleotest:dunkleosteus paleotest:elasmotherium paleotest:mammoth paleotest:mosasaurus paleotest:plesiosaurus paleotest:procoptodon paleotest:pteranodon paleotest:quetzalcoatlus paleotest:sarcosuchus paleotest:smilodon paleotest:spinosaurus paleotest:stegosaurus paleotest:thylacoleo paleotest:triceratops paleotest:tyrannosaurus paleotest:velociraptor
+ACTION[Server]: [cfsim] génération de (-1,999,-1) à (392,1027,17)
+ACTION[Emerge-0]: [cfsim] génération : 10 % (234 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 30 % (234 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 50 % (234 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 70 % (234 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (234 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 1.1 s (234 blocs de 16³)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:brachiosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:carnotaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:dire_wolf')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:dunkleosteus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:elasmotherium')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:mammoth')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:mosasaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:plesiosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:procoptodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:pteranodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:quetzalcoatlus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:sarcosuchus')
+WARNING[Server]: Deprecated call to set_bone_position, use set_bone_override instead (at /Users/amelaye/Documents/CavesFantastiques/.deps/mods/paleotest/mobs/sarcosuchus.lua:246)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:smilodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:spinosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:stegosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:thylacoleo')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:triceratops')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:tyrannosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:velociraptor')
+ACTION[Server]: [cfsim] friandises:gingerbread_hopper      sol   dist=18.0 vivante=true anims=walk=15 stand=5
+ACTION[Server]: [cfsim] friandises:gummy_bear              sol   dist=11.6 vivante=true anims=walk=13 stand=7 apprivoisée en 8 repas
+ACTION[Server]: [cfsim] friandises:jelly_ring              sol   dist=17.4 vivante=true anims=1-1=20 apprivoisée en 6 repas
+ACTION[Server]: [cfsim] friandises:sweetish_fish           friandises:purple_soda_source dist=27.1 vivante=true anims=walk=19 stand=1
+ACTION[Server]: [cfsim] paleotest:brachiosaurus            sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:carnotaurus              sol   dist=6.8 vivante=true anims=walk=16 1-1=4
+ACTION[Server]: [cfsim] paleotest:dire_wolf                sol   dist=6.9 vivante=true anims=stand=15 walk=4 1-1=1
+ACTION[Server]: [cfsim] paleotest:dunkleosteus             default:water_source dist=7.7 vivante=true anims=run=20
+ACTION[Server]: [cfsim] paleotest:elasmotherium            sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:mammoth                  sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:mosasaurus               default:water_source dist=58.6 vivante=true anims=run=20
+ACTION[Server]: [cfsim] paleotest:plesiosaurus             default:water_source dist=57.7 vivante=true anims=run=20
+ACTION[Server]: [cfsim] paleotest:procoptodon              sol   dist=6.9 vivante=true anims=stand=15 walk=4 1-1=1
+ACTION[Server]: [cfsim] paleotest:pteranodon               air   dist=5.3 vivante=true anims=stand=15 walk=4 1-1=1
+ACTION[Server]: [cfsim] paleotest:quetzalcoatlus           air   dist=8.4 vivante=true anims=stand=16 walk=2 1-1=1 fly=1
+ACTION[Server]: [cfsim] paleotest:sarcosuchus              sol   dist=4.3 vivante=true anims=stand=16 walk=3 1-1=1
+ACTION[Server]: [cfsim] paleotest:smilodon                 sol   dist=5.2 vivante=true anims=stand=17 walk=2 1-1=1
+ACTION[Server]: [cfsim] paleotest:spinosaurus              sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:stegosaurus              sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:thylacoleo               sol   dist=5.9 vivante=true anims=stand=17 walk=2 1-1=1
+ACTION[Server]: [cfsim] paleotest:triceratops              sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:tyrannosaurus            sol   dist=0.0 vivante=true anims=1-1=20
+ACTION[Server]: [cfsim] paleotest:velociraptor             sol   dist=4.4 vivante=true anims=stand=18 walk=1 1-1=1
+ACTION[Server]: [cfsim] écrit creatures.json (162 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : 23 créatures simulées 20 s

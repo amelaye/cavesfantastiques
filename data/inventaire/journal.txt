@@ -1,0 +1,33 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 6.74217 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « inventaire » : départ
+ACTION[Server]: [cfsim] écrit objets.json (321 Ko)
+ACTION[Server]: [cfsim] écrit recettes.json (74 Ko)
+ACTION[Server]: [cfsim] écrit cuisson.json (1 Ko)
+ACTION[Server]: [cfsim] écrit combustibles.json (1 Ko)
+ACTION[Server]: [cfsim] écrit entites.json (200 Ko)
+ACTION[Server]: [cfsim] écrit abm.json (3 Ko)
+ACTION[Server]: [cfsim] écrit lbm.json (2 Ko)
+ACTION[Server]: [cfsim] écrit commandes.json (1 Ko)
+ACTION[Server]: [cfsim] écrit alias.json (13 Ko)
+ACTION[Server]: [cfsim] écrit biomes.json (1 Ko)
+ACTION[Server]: [cfsim] écrit minerais.json (3 Ko)
+ACTION[Server]: [cfsim] écrit decorations.json (1 Ko)
+ACTION[Server]: [cfsim] cavesfantastiques : 0 nœuds, 1 objets, 0 outils, 0 entités
+ACTION[Server]: [cfsim] friandises : 100 nœuds, 19 objets, 0 outils, 5 entités
+ACTION[Server]: [cfsim] paleotest : 23 nœuds, 75 objets, 1 outils, 30 entités
+ACTION[Server]: [cfsim] paleocave : 166 nœuds, 0 objets, 0 outils, 0 entités
+ACTION[Server]: [cfsim] 314 recettes, 6 cuissons, 7 combustibles, 9 ABM, 4 LBM, 3 commandes
+ACTION[Server]: [cfsim] écrit lexique.json (3623 Ko)
+ACTION[Server]: [cfsim] écrit resume.json (1 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : inventaire de 385 objets et nœuds, 35 entités

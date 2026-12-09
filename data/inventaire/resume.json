@@ -1,0 +1,45 @@
+{
+	"abm" : 9,
+	"combustibles" : 7,
+	"cuisson" : 6,
+	"lbm" : 4,
+	"mods" : 
+	[
+		"cavesfantastiques",
+		"friandises",
+		"paleocave",
+		"paleotest"
+	],
+	"par_mod" : 
+	{
+		"cavesfantastiques" : 
+		{
+			"entites" : 0,
+			"noeuds" : 0,
+			"objets" : 1,
+			"outils" : 0
+		},
+		"friandises" : 
+		{
+			"entites" : 5,
+			"noeuds" : 100,
+			"objets" : 19,
+			"outils" : 0
+		},
+		"paleocave" : 
+		{
+			"entites" : 0,
+			"noeuds" : 166,
+			"objets" : 0,
+			"outils" : 0
+		},
+		"paleotest" : 
+		{
+			"entites" : 30,
+			"noeuds" : 23,
+			"objets" : 75,
+			"outils" : 1
+		}
+	},
+	"recettes" : 314
+}

@@ -1,0 +1,34 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Server]: Server: Maximum lag peaked at 4.24695 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « cavite » : départ
+ACTION[Server]: [cfsim] écrit cavites.json (3 Ko)
+ACTION[Server]: [cfsim] 8 cavités dans la carte (±10000)
+ACTION[Server]: [cfsim] cavité choisie : (-1993,-1922,2030), rayons 193×42×111, soda à -1947
+ACTION[Server]: [cfsim] écrit cavite.json (1 Ko)
+ACTION[Server]: [cfsim] génération de (-2238,-1976,1889) à (-1748,-1868,2171)
+ACTION[Emerge-0]: [cfsim] génération : 10 % (4464 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 30 % (4464 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 50 % (4464 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 70 % (4464 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (4464 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 19.3 s (4464 blocs de 16³)
+ACTION[Server]: [cfsim] écrit coupe_z.json (241 Ko)
+ACTION[Server]: [cfsim] écrit coupe_x.json (151 Ko)
+ACTION[Server]: [cfsim] écrit noeuds.json (5 Ko)
+ACTION[Server]: [cfsim] écrit reperes.json (23 Ko)
+ACTION[Server]: [cfsim] nœuds : default:stone=7272864 air=4477122 friandises:chocolate_block=1186572 friandises:cake_layer=645520 friandises:cookie_block=361034 friandises:frosting_vanilla=188412 friandises:frosting_chocolate=173579 default:stone_with_coal=122962 default:silver_sand=122281 default:gravel=121464 default:stone_with_iron=118543 default:stone_with_copper=49456 friandises:cavity_light=48965 default:stone_with_tin=36643 friandises:purple_soda_source=31265 friandises:chocolate_block_frosted=29146 default:stone_with_gold=16064 friandises:rock_candy_yellow=14011 default:stone_with_mese=13361 friandises:rock_candy_green=12743 friandises:rock_candy_orange=11373 friandises:rock_candy_blue=10894 friandises:rock_candy_purple=9700 paleotest:fossil_block=8691 friandises:rock_candy_pink=8255
+ACTION[Server]: [cfsim] repères : friandises:regalisse_log=1599 friandises:lollipop_stick=261 friandises:sundrop=234 friandises:bottle_cap=55 friandises:gingerbread_chest_loot=12 friandises:gingerbread_man_spawn=6 friandises:gingerbread_chest_treasure=3 friandises:gingerbread_chest=0
+ACTION[Server]: [cfsim] écrit carte.json (1094 Ko)
+ACTION[Server]: [cfsim] écrit creatures.json (1 Ko)
+ACTION[Server]: [cfsim] entités ajoutées : aucune
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : cavité (-1993,-1922,2030) (complete)
+WARNING[Server]: Server: Maximum lag peaked at 9.33019 (steplen=0.09)

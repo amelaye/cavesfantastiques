@@ -1,0 +1,538 @@
+[
+	{
+		"alias" : "friandises:bottle_glass",
+		"cible" : "moreblocks:clean_glass"
+	},
+	{
+		"alias" : "friandises:licoroot_log",
+		"cible" : "friandises:regalisse_log"
+	},
+	{
+		"alias" : "friandises:licoroot_sprout",
+		"cible" : "friandises:regalisse_sprout"
+	},
+	{
+		"alias" : "friandises:licoroot_vine",
+		"cible" : "friandises:regalisse_vine"
+	},
+	{
+		"alias" : "friandises:licoroot_vine_end",
+		"cible" : "friandises:regalisse_vine_end"
+	},
+	{
+		"alias" : "friandises:micro_frosting_vanilla_bottom",
+		"cible" : "friandises:micro_frosting_vanilla"
+	},
+	{
+		"alias" : "friandises:panel_frosting_vanilla_bottom",
+		"cible" : "friandises:panel_frosting_vanilla"
+	},
+	{
+		"alias" : "friandises:sugar",
+		"cible" : "farming:sugar"
+	},
+	{
+		"alias" : "friandises:sugar_block",
+		"cible" : "farming:sugar_cube"
+	},
+	{
+		"alias" : "friandises:sugar_glass",
+		"cible" : "moreblocks:clean_glass"
+	},
+	{
+		"alias" : "paleocave:amber_with_mosquito",
+		"cible" : "paleocave:amber"
+	},
+	{
+		"alias" : "paleocave:bone_block",
+		"cible" : "everness:bone"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block",
+		"cible" : "paleocave:micro_bone"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block_1",
+		"cible" : "paleocave:micro_bone_1"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block_12",
+		"cible" : "paleocave:micro_bone_12"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block_14",
+		"cible" : "paleocave:micro_bone_14"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block_15",
+		"cible" : "paleocave:micro_bone_15"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block_2",
+		"cible" : "paleocave:micro_bone_2"
+	},
+	{
+		"alias" : "paleocave:micro_bone_block_4",
+		"cible" : "paleocave:micro_bone_4"
+	},
+	{
+		"alias" : "paleocave:micro_bone_bottom",
+		"cible" : "paleocave:micro_bone"
+	},
+	{
+		"alias" : "paleocave:micro_limestone_bottom",
+		"cible" : "paleocave:micro_limestone"
+	},
+	{
+		"alias" : "paleocave:micro_limestone_brick_bottom",
+		"cible" : "paleocave:micro_limestone_brick"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree_1",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree_12",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree_14",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree_15",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree_2",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:micro_metasequoia_tree_4",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:mosquito_in_amber",
+		"cible" : "paleocave:amber"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block",
+		"cible" : "paleocave:panel_bone"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block_1",
+		"cible" : "paleocave:panel_bone_1"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block_12",
+		"cible" : "paleocave:panel_bone_12"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block_14",
+		"cible" : "paleocave:panel_bone_14"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block_15",
+		"cible" : "paleocave:panel_bone_15"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block_2",
+		"cible" : "paleocave:panel_bone_2"
+	},
+	{
+		"alias" : "paleocave:panel_bone_block_4",
+		"cible" : "paleocave:panel_bone_4"
+	},
+	{
+		"alias" : "paleocave:panel_bone_bottom",
+		"cible" : "paleocave:panel_bone"
+	},
+	{
+		"alias" : "paleocave:panel_limestone_bottom",
+		"cible" : "paleocave:panel_limestone"
+	},
+	{
+		"alias" : "paleocave:panel_limestone_brick_bottom",
+		"cible" : "paleocave:panel_limestone_brick"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree_1",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree_12",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree_14",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree_15",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree_2",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:panel_metasequoia_tree_4",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block",
+		"cible" : "paleocave:slab_bone"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_1",
+		"cible" : "paleocave:slab_bone_1"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_14",
+		"cible" : "paleocave:slab_bone_14"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_15",
+		"cible" : "paleocave:slab_bone_15"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_2",
+		"cible" : "paleocave:slab_bone_2"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_quarter",
+		"cible" : "paleocave:slab_bone_quarter"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_three_quarter",
+		"cible" : "paleocave:slab_bone_three_quarter"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_three_sides",
+		"cible" : "paleocave:slab_bone_three_sides"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_three_sides_u",
+		"cible" : "paleocave:slab_bone_three_sides_u"
+	},
+	{
+		"alias" : "paleocave:slab_bone_block_two_sides",
+		"cible" : "paleocave:slab_bone_two_sides"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_1",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_14",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_15",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_2",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_quarter",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_three_quarter",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_three_sides",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_three_sides_u",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slab_metasequoia_tree_two_sides",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block",
+		"cible" : "paleocave:slope_bone"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_cut",
+		"cible" : "paleocave:slope_bone_cut"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_half",
+		"cible" : "paleocave:slope_bone_half"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_half_raised",
+		"cible" : "paleocave:slope_bone_half_raised"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_inner",
+		"cible" : "paleocave:slope_bone_inner"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_inner_cut",
+		"cible" : "paleocave:slope_bone_inner_cut"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_inner_cut_half",
+		"cible" : "paleocave:slope_bone_inner_cut_half"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_inner_cut_half_raised",
+		"cible" : "paleocave:slope_bone_inner_cut_half_raised"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_inner_half",
+		"cible" : "paleocave:slope_bone_inner_half"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_inner_half_raised",
+		"cible" : "paleocave:slope_bone_inner_half_raised"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_outer",
+		"cible" : "paleocave:slope_bone_outer"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_outer_cut",
+		"cible" : "paleocave:slope_bone_outer_cut"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_outer_cut_half",
+		"cible" : "paleocave:slope_bone_outer_cut_half"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_outer_cut_half_raised",
+		"cible" : "paleocave:slope_bone_outer_cut_half_raised"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_outer_half",
+		"cible" : "paleocave:slope_bone_outer_half"
+	},
+	{
+		"alias" : "paleocave:slope_bone_block_outer_half_raised",
+		"cible" : "paleocave:slope_bone_outer_half_raised"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_cut",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_half",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_half_raised",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_inner",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_inner_cut",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_inner_cut_half",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_inner_cut_half_raised",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_inner_half",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_inner_half_raised",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_outer",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_outer_cut",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_outer_cut_half",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_outer_cut_half_raised",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_outer_half",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:slope_metasequoia_tree_outer_half_raised",
+		"cible" : "stairs:slab_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block",
+		"cible" : "paleocave:stair_bone"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_alt",
+		"cible" : "paleocave:stair_bone_alt"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_alt_1",
+		"cible" : "paleocave:stair_bone_alt_1"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_alt_2",
+		"cible" : "paleocave:stair_bone_alt_2"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_alt_4",
+		"cible" : "paleocave:stair_bone_alt_4"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_half",
+		"cible" : "paleocave:stair_bone_half"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_inner",
+		"cible" : "paleocave:stair_bone_inner"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_outer",
+		"cible" : "paleocave:stair_bone_outer"
+	},
+	{
+		"alias" : "paleocave:stair_bone_block_right_half",
+		"cible" : "paleocave:stair_bone_right_half"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_alt",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_alt_1",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_alt_2",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_alt_4",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_half",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_inner",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_outer",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:stair_metasequoia_tree_right_half",
+		"cible" : "stairs:stair_metasequoia_wood"
+	},
+	{
+		"alias" : "paleocave:tree_star",
+		"cible" : "air"
+	},
+	{
+		"alias" : "stairs:slab_paleocave_bone",
+		"cible" : "paleocave:slab_bone"
+	},
+	{
+		"alias" : "stairs:slab_paleocave_bone_block",
+		"cible" : "paleocave:slab_bone"
+	},
+	{
+		"alias" : "stairs:slab_paleocave_limestone",
+		"cible" : "paleocave:slab_limestone"
+	},
+	{
+		"alias" : "stairs:slab_paleocave_limestone_brick",
+		"cible" : "paleocave:slab_limestone_brick"
+	},
+	{
+		"alias" : "stairs:stair_inner_paleocave_bone",
+		"cible" : "paleocave:stair_bone_inner"
+	},
+	{
+		"alias" : "stairs:stair_inner_paleocave_bone_block",
+		"cible" : "paleocave:stair_bone_inner"
+	},
+	{
+		"alias" : "stairs:stair_inner_paleocave_limestone",
+		"cible" : "paleocave:stair_limestone_inner"
+	},
+	{
+		"alias" : "stairs:stair_inner_paleocave_limestone_brick",
+		"cible" : "paleocave:stair_limestone_brick_inner"
+	},
+	{
+		"alias" : "stairs:stair_outer_paleocave_bone",
+		"cible" : "paleocave:stair_bone_outer"
+	},
+	{
+		"alias" : "stairs:stair_outer_paleocave_bone_block",
+		"cible" : "paleocave:stair_bone_outer"
+	},
+	{
+		"alias" : "stairs:stair_outer_paleocave_limestone",
+		"cible" : "paleocave:stair_limestone_outer"
+	},
+	{
+		"alias" : "stairs:stair_outer_paleocave_limestone_brick",
+		"cible" : "paleocave:stair_limestone_brick_outer"
+	},
+	{
+		"alias" : "stairs:stair_paleocave_bone",
+		"cible" : "paleocave:stair_bone"
+	},
+	{
+		"alias" : "stairs:stair_paleocave_bone_block",
+		"cible" : "paleocave:stair_bone"
+	},
+	{
+		"alias" : "stairs:stair_paleocave_limestone",
+		"cible" : "paleocave:stair_limestone"
+	},
+	{
+		"alias" : "stairs:stair_paleocave_limestone_brick",
+		"cible" : "paleocave:stair_limestone_brick"
+	}
+]

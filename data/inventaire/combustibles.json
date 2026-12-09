@@ -1,0 +1,30 @@
+[
+	{
+		"objet" : "friandises:regalisse_sprout",
+		"temps" : 5
+	},
+	{
+		"objet" : "paleocave:archaic_vine",
+		"temps" : 4
+	},
+	{
+		"objet" : "paleocave:archaic_vine_end",
+		"temps" : 4
+	},
+	{
+		"objet" : "paleotest:metasequoia_leaves",
+		"temps" : 4
+	},
+	{
+		"objet" : "paleotest:metasequoia_sapling",
+		"temps" : 5
+	},
+	{
+		"objet" : "paleotest:metasequoia_tree",
+		"temps" : 30
+	},
+	{
+		"objet" : "paleotest:metasequoia_wood",
+		"temps" : 7
+	}
+]

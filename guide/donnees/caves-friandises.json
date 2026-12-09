@@ -1,0 +1,2832 @@
+{
+ "cave": "caves-friandises",
+ "nom": "Caves friandises",
+ "mod": "friandises",
+ "sources": [
+  "data/inventaire/*.json",
+  "data/nourriture/nourriture.json",
+  "data/creatures/creatures.json",
+  "data/butins/butins.json",
+  "data/cavite/*.json",
+  "code : Friandises/mobs.lua, Prehistocave/src/spawning.lua, paleotest/mobs/*.lua"
+ ],
+ "releve": {
+  "date": "2026-12-09 20:15:16",
+  "luanti": "Luanti 5.18.0 (OSX)",
+  "seed": "42",
+  "mapgen": "v7",
+  "mapgen_limit": 10000,
+  "args": "mode=complete;axe=xz",
+  "mods": {
+   "friandises": "39a0ff8",
+   "paleocave": "87ebbd0",
+   "paleotest": "-",
+   "farming": "-",
+   "mobs": "-",
+   "mobkit": "-",
+   "mob_core": "-",
+   "moreblocks": "-"
+  }
+ },
+ "geographie": {
+  "nombre": 8,
+  "carte": "±10000",
+  "profondeur": [
+   -3399,
+   -1730
+  ],
+  "largeur": [
+   222,
+   386
+  ],
+  "hauteur": [
+   58,
+   84
+  ],
+  "caves": [
+   {
+    "x": -1993,
+    "y": -1922,
+    "z": 2030,
+    "largeur": 386,
+    "profondeur_z": 222,
+    "hauteur": 84
+   },
+   {
+    "x": 2628,
+    "y": -2170,
+    "z": 3732,
+    "largeur": 334,
+    "profondeur_z": 222,
+    "hauteur": 58
+   },
+   {
+    "x": -5276,
+    "y": -3368,
+    "z": -4241,
+    "largeur": 270,
+    "profondeur_z": 324,
+    "hauteur": 62
+   },
+   {
+    "x": 1631,
+    "y": -2726,
+    "z": 7024,
+    "largeur": 366,
+    "profondeur_z": 360,
+    "hauteur": 70
+   },
+   {
+    "x": 2444,
+    "y": -1766,
+    "z": -7523,
+    "largeur": 286,
+    "profondeur_z": 232,
+    "hauteur": 72
+   },
+   {
+    "x": -4321,
+    "y": -2808,
+    "z": 6698,
+    "largeur": 264,
+    "profondeur_z": 348,
+    "hauteur": 64
+   },
+   {
+    "x": 8666,
+    "y": -2406,
+    "z": 2902,
+    "largeur": 284,
+    "profondeur_z": 264,
+    "hauteur": 72
+   },
+   {
+    "x": 9370,
+    "y": -3285,
+    "z": 8740,
+    "largeur": 322,
+    "profondeur_z": 298,
+    "hauteur": 76
+   }
+  ],
+  "cave_relevee": {
+   "centre": [
+    -1993,
+    -1922,
+    2030
+   ],
+   "largeur_x": 386,
+   "largeur_z": 222,
+   "hauteur": 84,
+   "niveau_du_soda": -1947
+  },
+  "commande": "/candycave"
+ },
+ "observe": {
+  "reperes": {
+   "friandises:bottle_cap": {
+    "nombre": 55,
+    "nom_fr": "Capsule géante",
+    "nom_en": "Giant Bottle Cap"
+   },
+   "friandises:gingerbread_chest_loot": {
+    "nombre": 12,
+    "nom_fr": "Coffre en pain d'épices",
+    "nom_en": "Gingerbread Chest"
+   },
+   "friandises:gingerbread_chest_treasure": {
+    "nombre": 3,
+    "nom_fr": "Coffre en pain d'épices",
+    "nom_en": "Gingerbread Chest"
+   },
+   "friandises:gingerbread_man_spawn": {
+    "nombre": 6,
+    "nom_fr": "Point de naissance des bonshommes",
+    "nom_en": "Gingerbread men spawn point",
+    "icone": "friandises__gingerbread_man.png"
+   },
+   "friandises:lollipop_stick": {
+    "nombre": 261,
+    "nom_fr": "Bâton de sucette",
+    "nom_en": "Lollipop Stick"
+   },
+   "friandises:regalisse_log": {
+    "nombre": 1599,
+    "nom_fr": "Régalisse",
+    "nom_en": "Regalisse"
+   },
+   "friandises:sundrop": {
+    "nombre": 234,
+    "nom_fr": "Goutte de soleil",
+    "nom_en": "Sundrop"
+   }
+  },
+  "noeuds": [
+   {
+    "name": "friandises:chocolate_block",
+    "nombre": 1186572,
+    "nom_fr": "Bloc de chocolat",
+    "icone": "friandises__chocolate_block.png"
+   },
+   {
+    "name": "friandises:cake_layer",
+    "nombre": 645520,
+    "nom_fr": "Couche de gâteau",
+    "icone": "friandises__cake_layer.png"
+   },
+   {
+    "name": "friandises:cookie_block",
+    "nombre": 361034,
+    "nom_fr": "Bloc de cookie",
+    "icone": "friandises__cookie_block.png"
+   },
+   {
+    "name": "friandises:frosting_vanilla",
+    "nombre": 188412,
+    "nom_fr": "Bloc de glaçage à la vanille",
+    "icone": "friandises__frosting_vanilla.png"
+   },
+   {
+    "name": "friandises:frosting_chocolate",
+    "nombre": 173579,
+    "nom_fr": "Bloc de glaçage au chocolat",
+    "icone": "friandises__frosting_chocolate.png"
+   },
+   {
+    "name": "friandises:cavity_light",
+    "nombre": 48965,
+    "nom_fr": "Lumière de caverne de bonbons",
+    "icone": "friandises__cavity_light.png"
+   },
+   {
+    "name": "friandises:purple_soda_source",
+    "nombre": 31265,
+    "nom_fr": "Source de soda violet",
+    "icone": "friandises__purple_soda_source.png"
+   },
+   {
+    "name": "friandises:chocolate_block_frosted",
+    "nombre": 29146,
+    "nom_fr": "Bloc de chocolat glacé",
+    "icone": "friandises__chocolate_block_frosted.png"
+   },
+   {
+    "name": "friandises:rock_candy_yellow",
+    "nombre": 14011,
+    "nom_fr": "Sucre candi jaune",
+    "icone": "friandises__rock_candy_yellow.png"
+   },
+   {
+    "name": "friandises:rock_candy_green",
+    "nombre": 12743,
+    "nom_fr": "Sucre candi vert",
+    "icone": "friandises__rock_candy_green.png"
+   },
+   {
+    "name": "friandises:rock_candy_orange",
+    "nombre": 11373,
+    "nom_fr": "Sucre candi orange",
+    "icone": "friandises__rock_candy_orange.png"
+   },
+   {
+    "name": "friandises:rock_candy_blue",
+    "nombre": 10894,
+    "nom_fr": "Sucre candi bleu",
+    "icone": "friandises__rock_candy_blue.png"
+   },
+   {
+    "name": "friandises:rock_candy_purple",
+    "nombre": 9700,
+    "nom_fr": "Sucre candi violet",
+    "icone": "friandises__rock_candy_purple.png"
+   },
+   {
+    "name": "friandises:rock_candy_pink",
+    "nombre": 8255,
+    "nom_fr": "Sucre candi rose",
+    "icone": "friandises__rock_candy_pink.png"
+   },
+   {
+    "name": "friandises:wafer_block",
+    "nombre": 7522,
+    "nom_fr": "Bloc de gaufrette",
+    "icone": "friandises__wafer_block.png"
+   },
+   {
+    "name": "friandises:dough_block",
+    "nombre": 4739,
+    "nom_fr": "Bloc de pâte",
+    "icone": "friandises__dough_block.png"
+   },
+   {
+    "name": "friandises:ice_cream_chocolate",
+    "nombre": 3832,
+    "nom_fr": "Glace au chocolat",
+    "icone": "friandises__ice_cream_chocolate.png"
+   },
+   {
+    "name": "friandises:ice_cream_vanilla",
+    "nombre": 3815,
+    "nom_fr": "Glace à la vanille",
+    "icone": "friandises__ice_cream_vanilla.png"
+   },
+   {
+    "name": "friandises:ice_cream_sweetberry",
+    "nombre": 3412,
+    "nom_fr": "Glace aux baies sucrées",
+    "icone": "friandises__ice_cream_sweetberry.png"
+   },
+   {
+    "name": "friandises:regalisse_log",
+    "nombre": 1599,
+    "nom_fr": "Régalisse",
+    "icone": "friandises__regalisse_log.png"
+   },
+   {
+    "name": "friandises:frosting_pink",
+    "nombre": 992,
+    "nom_fr": "Bloc de glaçage rose",
+    "icone": "friandises__frosting_pink.png"
+   },
+   {
+    "name": "friandises:candy_cane_block",
+    "nombre": 963,
+    "nom_fr": "Bloc de sucre d'orge",
+    "icone": "friandises__candy_cane_block.png"
+   },
+   {
+    "name": "friandises:gingerbread_bricks",
+    "nombre": 761,
+    "nom_fr": "Briques de pain d'épices",
+    "icone": "friandises__gingerbread_bricks.png"
+   },
+   {
+    "name": "friandises:gingerbread_block",
+    "nombre": 672,
+    "nom_fr": "Bloc de pain d'épices",
+    "icone": "friandises__gingerbread_block.png"
+   },
+   {
+    "name": "friandises:regalisse_vine",
+    "nombre": 573,
+    "nom_fr": "Liane de régalisse",
+    "icone": "friandises__regalisse_vine.png"
+   },
+   {
+    "name": "friandises:slope_frosting_vanilla",
+    "nombre": 518,
+    "nom_fr": "Pente en glaçage à la vanille",
+    "icone": "friandises__slope_frosting_vanilla.png"
+   },
+   {
+    "name": "friandises:chocolate_block_chiseled",
+    "nombre": 458,
+    "nom_fr": "Bloc de chocolat sculpté",
+    "icone": "friandises__chocolate_block_chiseled.png"
+   },
+   {
+    "name": "friandises:regalisse_vine_end",
+    "nombre": 385,
+    "nom_fr": "Liane de régalisse",
+    "icone": "friandises__regalisse_vine_end.png"
+   },
+   {
+    "name": "friandises:gingerbread_bricks_frosted",
+    "nombre": 337,
+    "nom_fr": "Briques de pain d'épices glacées",
+    "icone": "friandises__gingerbread_bricks_frosted.png"
+   },
+   {
+    "name": "friandises:lollipop_stick",
+    "nombre": 261,
+    "nom_fr": "Bâton de sucette",
+    "icone": "friandises__lollipop_stick.png"
+   },
+   {
+    "name": "friandises:sweet_puff",
+    "nombre": 236,
+    "nom_fr": "Barbe à papa",
+    "icone": "friandises__sweet_puff.png"
+   },
+   {
+    "name": "friandises:sundrop",
+    "nombre": 234,
+    "nom_fr": "Goutte de soleil",
+    "icone": "friandises__sundrop.png"
+   },
+   {
+    "name": "friandises:sprinkles",
+    "nombre": 227,
+    "nom_fr": "Vermicelles en sucre",
+    "icone": "friandises__sprinkles.png"
+   },
+   {
+    "name": "friandises:peppermint",
+    "nombre": 206,
+    "nom_fr": "Pastille de menthe",
+    "icone": "friandises__peppermint.png"
+   },
+   {
+    "name": "friandises:hard_candy_green",
+    "nombre": 181,
+    "nom_fr": "Bloc de bonbon dur vert",
+    "icone": "friandises__hard_candy_green.png"
+   },
+   {
+    "name": "friandises:hard_candy_purple",
+    "nombre": 181,
+    "nom_fr": "Bloc de bonbon dur violet",
+    "icone": "friandises__hard_candy_purple.png"
+   },
+   {
+    "name": "friandises:hard_candy_yellow",
+    "nombre": 143,
+    "nom_fr": "Bloc de bonbon dur jaune",
+    "icone": "friandises__hard_candy_yellow.png"
+   },
+   {
+    "name": "friandises:purple_soda_flowing",
+    "nombre": 130,
+    "nom_fr": "Soda violet qui coule",
+    "icone": "friandises__purple_soda_flowing.png"
+   },
+   {
+    "name": "friandises:hard_candy_orange",
+    "nombre": 124,
+    "nom_fr": "Bloc de bonbon dur orange",
+    "icone": "friandises__hard_candy_orange.png"
+   },
+   {
+    "name": "friandises:hard_candy_pink",
+    "nombre": 122,
+    "nom_fr": "Bloc de bonbon dur rose",
+    "icone": "friandises__hard_candy_pink.png"
+   },
+   {
+    "name": "friandises:lollipop_bunch",
+    "nombre": 116,
+    "nom_fr": "Bouquet de sucettes",
+    "icone": "friandises__lollipop_bunch.png"
+   },
+   {
+    "name": "friandises:hard_candy_blue",
+    "nombre": 92,
+    "nom_fr": "Bloc de bonbon dur bleu",
+    "icone": "friandises__hard_candy_blue.png"
+   },
+   {
+    "name": "friandises:bottle_cap",
+    "nombre": 55,
+    "nom_fr": "Capsule géante",
+    "icone": "friandises__bottle_cap.png"
+   },
+   {
+    "name": "friandises:peppermint_block",
+    "nombre": 14,
+    "nom_fr": "Grosse pastille de menthe",
+    "icone": "friandises__peppermint_block.png"
+   },
+   {
+    "name": "friandises:gingerbread_chest_loot",
+    "nombre": 12,
+    "nom_fr": "Coffre en pain d'épices",
+    "icone": "friandises__gingerbread_chest_loot.png"
+   },
+   {
+    "name": "friandises:gingerbread_man_spawn",
+    "nombre": 6,
+    "nom_fr": "Bonhomme en pain d'épices vivant",
+    "icone": "friandises__gingerbread_man_spawn.png"
+   },
+   {
+    "name": "friandises:gingerbread_chest_treasure",
+    "nombre": 3,
+    "nom_fr": "Coffre en pain d'épices",
+    "icone": "friandises__gingerbread_chest_treasure.png"
+   }
+  ]
+ },
+ "creatures": [
+  {
+   "name": "friandises:gingerbread_hopper",
+   "nom_fr": "Bonhomme en pain d'épices vivant",
+   "nom_en": "Living Gingerbread Man",
+   "pv": [
+    8,
+    10
+   ],
+   "degats": 2,
+   "portee": 1.5,
+   "passif": false,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "stand": 5,
+     "walk": 15
+    },
+    "distance": 18,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "sans_objet": "aucun aliment (follow)"
+   },
+   "portrait": "friandises__gingerbread_hopper.png",
+   "aliments": null,
+   "butin": [
+    {
+     "name": "friandises:gingerbread_man",
+     "nom_fr": "Bonhomme en pain d'épices",
+     "nom_en": "Gingerbread Man",
+     "icone": "friandises__gingerbread_man.png",
+     "min": 1,
+     "max": 1,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "protection": false
+   }
+  },
+  {
+   "name": "friandises:gummy_bear",
+   "nom_fr": "Ours en gélatine",
+   "nom_en": "Gummy Bear",
+   "pv": [
+    18,
+    26
+   ],
+   "degats": 3,
+   "portee": 2,
+   "passif": false,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "stand": 7,
+     "walk": 13
+    },
+    "distance": 11.6,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 26,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "friandises:sweetish_fish_candy",
+    "apprivoisee": true,
+    "etat": {
+     "food": 0,
+     "horny": true,
+     "hp": 26,
+     "owner": "cfsim_joueur1",
+     "tamed": true
+    },
+    "proprietaire": "cfsim_joueur1",
+    "repas": 8
+   },
+   "portrait": "friandises__gummy_bear.png",
+   "aliments": [
+    {
+     "name": "friandises:sweetish_fish_candy",
+     "nom_fr": "Bonbon poisson",
+     "nom_en": "Sweetish Fish Candy",
+     "icone": "friandises__sweetish_fish_candy.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "friandises:gelatin",
+     "nom_fr": "Gélatine",
+     "nom_en": "Gelatin",
+     "icone": "friandises__gelatin.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    },
+    {
+     "name": "friandises:gummy_bear_candy",
+     "nom_fr": "Bonbon ourson",
+     "nom_en": "Gummy Bear Candy",
+     "icone": "friandises__gummy_bear_candy.png",
+     "min": 1,
+     "max": 2,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 8,
+    "reproduction": true,
+    "apprivoisable": true,
+    "capture": {
+     "main": 0,
+     "filet": 5,
+     "lasso": 50
+    },
+    "protection": true
+   }
+  },
+  {
+   "name": "friandises:jelly_ring",
+   "nom_fr": "Rond de gelée",
+   "nom_en": "Jelly Ring",
+   "pv": [
+    5,
+    8
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 17.4,
+    "duree": 20,
+    "hauteur_max": 1.3,
+    "pv_fin": 8,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "farming:sugar",
+    "apprivoisee": true,
+    "etat": {
+     "food": 0,
+     "horny": true,
+     "hp": 8,
+     "owner": "cfsim_joueur2",
+     "tamed": true
+    },
+    "proprietaire": "cfsim_joueur2",
+    "repas": 6
+   },
+   "portrait": null,
+   "aliments": [
+    {
+     "name": "farming:sugar",
+     "nom_fr": "Sucre",
+     "nom_en": "Sugar",
+     "icone": "farming__sugar.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "friandises:jelly_ring_candy",
+     "nom_fr": "Bonbon anneau",
+     "nom_en": "Jelly Ring Candy",
+     "icone": "friandises__jelly_ring_candy.png",
+     "min": 1,
+     "max": 2,
+     "chance": 1
+    },
+    {
+     "name": "farming:sugar",
+     "nom_fr": "Sucre",
+     "nom_en": "Sugar",
+     "icone": "farming__sugar.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 6,
+    "reproduction": true,
+    "apprivoisable": true,
+    "capture": {
+     "main": 0,
+     "filet": 60,
+     "lasso": 0
+    },
+    "protection": false
+   }
+  },
+  {
+   "name": "friandises:sweetish_fish",
+   "nom_fr": "Poisson en bonbon",
+   "nom_en": "Sweetish Fish",
+   "pv": [
+    4,
+    6
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "friandises:purple_soda_source",
+   "comportement_simule": {
+    "animations": {
+     "stand": 1,
+     "walk": 19
+    },
+    "distance": 27.1,
+    "duree": 20,
+    "hauteur_max": 0.7,
+    "pv_fin": 6,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "sans_objet": "aucun aliment (follow)"
+   },
+   "portrait": "friandises__sweetish_fish.png",
+   "aliments": null,
+   "butin": [
+    {
+     "name": "friandises:sweetish_fish_candy",
+     "nom_fr": "Bonbon poisson",
+     "nom_en": "Sweetish Fish Candy",
+     "icone": "friandises__sweetish_fish_candy.png",
+     "min": 1,
+     "max": 1,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "capture": {
+     "main": 0,
+     "filet": 60,
+     "lasso": 0
+    },
+    "protection": false
+   }
+  }
+ ],
+ "coffres": {
+  "loot": {
+   "coffres": 500,
+   "objets": [
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 2,
+     "name": "friandises:caramel_apple",
+     "nom_fr": "Pomme au caramel",
+     "presence": 52,
+     "icone": "friandises__caramel_apple.png",
+     "nom_en": "Caramel Apple"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 5,
+     "name": "farming:sugar",
+     "nom_fr": "Sucre",
+     "presence": 43.8,
+     "icone": "farming__sugar.png",
+     "nom_en": "Sugar"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.4,
+     "name": "friandises:gingerbread_man",
+     "nom_fr": "Bonhomme en pain d'épices",
+     "presence": 43.2,
+     "icone": "friandises__gingerbread_man.png",
+     "nom_en": "Gingerbread Man"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 3,
+     "name": "friandises:chocolate_piece",
+     "nom_fr": "Carré de chocolat",
+     "presence": 41.4,
+     "icone": "friandises__chocolate_piece.png",
+     "nom_en": "Piece of Chocolate"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.6,
+     "name": "friandises:candy_cane",
+     "nom_fr": "Sucre d'orge",
+     "presence": 40.4,
+     "icone": "friandises__candy_cane.png",
+     "nom_en": "Candy Cane"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "friandises:ice_cream_cone",
+     "nom_fr": "Cornet de glace",
+     "presence": 31.4,
+     "icone": "friandises__ice_cream_cone.png",
+     "nom_en": "Ice Cream Cone"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.3,
+     "name": "friandises:peppermint",
+     "nom_fr": "Pastille de menthe",
+     "presence": 31,
+     "icone": "friandises__peppermint.png",
+     "nom_en": "Peppermint"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 4.4,
+     "name": "friandises:sprinkles",
+     "nom_fr": "Vermicelles en sucre",
+     "presence": 30,
+     "icone": "friandises__sprinkles.png",
+     "nom_en": "Sprinkles"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "farming:bread",
+     "nom_fr": "Pain",
+     "presence": 28.4,
+     "icone": "farming__bread.png",
+     "nom_en": "Bread"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "default:apple",
+     "nom_fr": "Pomme",
+     "presence": 26.4,
+     "icone": "default__apple.png",
+     "nom_en": "Apple"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.2,
+     "name": "friandises:gelatin",
+     "nom_fr": "Gélatine",
+     "presence": 25,
+     "icone": "friandises__gelatin.png",
+     "nom_en": "Gelatin"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "friandises:sweetish_fish_candy",
+     "nom_fr": "Bonbon poisson",
+     "presence": 21.2,
+     "icone": "friandises__sweetish_fish_candy.png",
+     "nom_en": "Sweetish Fish Candy"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "friandises:gummy_bear_candy",
+     "nom_fr": "Bonbon ourson",
+     "presence": 17.4,
+     "icone": "friandises__gummy_bear_candy.png",
+     "nom_en": "Gummy Bear Candy"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.8,
+     "name": "friandises:jelly_ring_candy",
+     "nom_fr": "Bonbon anneau",
+     "presence": 17.2,
+     "icone": "friandises__jelly_ring_candy.png",
+     "nom_en": "Jelly Ring Candy"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "friandises:regalisse_sprout",
+     "nom_fr": "Pousse de régalisse",
+     "presence": 17,
+     "icone": "friandises__regalisse_sprout.png",
+     "nom_en": "Regalisse Sprout"
+    }
+   ],
+   "piles_moyennes": 5.5
+  },
+  "treasure": {
+   "coffres": 500,
+   "objets": [
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 2.3,
+     "name": "friandises:caramel_apple",
+     "nom_fr": "Pomme au caramel",
+     "presence": 66.4,
+     "icone": "friandises__caramel_apple.png",
+     "nom_en": "Caramel Apple"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.8,
+     "name": "friandises:gingerbread_man",
+     "nom_fr": "Bonhomme en pain d'épices",
+     "presence": 59,
+     "icone": "friandises__gingerbread_man.png",
+     "nom_en": "Gingerbread Man"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 6.1,
+     "name": "farming:sugar",
+     "nom_fr": "Sucre",
+     "presence": 58.4,
+     "icone": "farming__sugar.png",
+     "nom_en": "Sugar"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.8,
+     "name": "friandises:candy_cane",
+     "nom_fr": "Sucre d'orge",
+     "presence": 57.4,
+     "icone": "friandises__candy_cane.png",
+     "nom_en": "Candy Cane"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 3.5,
+     "name": "friandises:chocolate_piece",
+     "nom_fr": "Carré de chocolat",
+     "presence": 57.2,
+     "icone": "friandises__chocolate_piece.png",
+     "nom_en": "Piece of Chocolate"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.8,
+     "name": "friandises:ice_cream_cone",
+     "nom_fr": "Cornet de glace",
+     "presence": 42.4,
+     "icone": "friandises__ice_cream_cone.png",
+     "nom_en": "Ice Cream Cone"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 5.3,
+     "name": "friandises:sprinkles",
+     "nom_fr": "Vermicelles en sucre",
+     "presence": 40.4,
+     "icone": "friandises__sprinkles.png",
+     "nom_en": "Sprinkles"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.8,
+     "name": "farming:bread",
+     "nom_fr": "Pain",
+     "presence": 37.6,
+     "icone": "farming__bread.png",
+     "nom_en": "Bread"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.4,
+     "name": "friandises:peppermint",
+     "nom_fr": "Pastille de menthe",
+     "presence": 36,
+     "icone": "friandises__peppermint.png",
+     "nom_en": "Peppermint"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.4,
+     "name": "friandises:gelatin",
+     "nom_fr": "Gélatine",
+     "presence": 35.2,
+     "icone": "friandises__gelatin.png",
+     "nom_en": "Gelatin"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.4,
+     "name": "farming:sugar_cube",
+     "nom_fr": "Morceau de sucre",
+     "presence": 30.6,
+     "icone": "farming__sugar_cube.png",
+     "nom_en": "Sugar Cube"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "default:gold_ingot",
+     "nom_fr": "Lingot d'or",
+     "presence": 30.2,
+     "icone": "default__gold_ingot.png",
+     "nom_en": "Gold Ingot"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.9,
+     "name": "default:apple",
+     "nom_fr": "Pomme",
+     "presence": 28.2,
+     "icone": "default__apple.png",
+     "nom_en": "Apple"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.8,
+     "name": "friandises:gelatin_block",
+     "nom_fr": "Bloc de gélatine",
+     "presence": 27.8,
+     "icone": "friandises__gelatin_block.png",
+     "nom_en": "Gelatin Block"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.4,
+     "name": "default:mese_crystal_fragment",
+     "nom_fr": "Fragment de cristal de Mese",
+     "presence": 26.6,
+     "icone": "default__mese_crystal_fragment.png",
+     "nom_en": "Mese Crystal Fragment"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "friandises:sweetish_fish_candy",
+     "nom_fr": "Bonbon poisson",
+     "presence": 26.4,
+     "icone": "friandises__sweetish_fish_candy.png",
+     "nom_en": "Sweetish Fish Candy"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "friandises:purple_soda_bottle",
+     "nom_fr": "Bouteille de soda violet",
+     "presence": 25.8,
+     "icone": "friandises__purple_soda_bottle.png",
+     "nom_en": "Bottle of Purple Soda"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "friandises:gummy_bear_candy",
+     "nom_fr": "Bonbon ourson",
+     "presence": 25,
+     "icone": "friandises__gummy_bear_candy.png",
+     "nom_en": "Gummy Bear Candy"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.8,
+     "name": "friandises:jelly_ring_candy",
+     "nom_fr": "Bonbon anneau",
+     "presence": 24.8,
+     "icone": "friandises__jelly_ring_candy.png",
+     "nom_en": "Jelly Ring Candy"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "friandises:sundrop",
+     "nom_fr": "Goutte de soleil",
+     "presence": 24,
+     "icone": "friandises__sundrop.png",
+     "nom_en": "Sundrop"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.2,
+     "name": "friandises:regalisse_sprout",
+     "nom_fr": "Pousse de régalisse",
+     "presence": 23.6,
+     "icone": "friandises__regalisse_sprout.png",
+     "nom_en": "Regalisse Sprout"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.3,
+     "name": "friandises:hard_candy_green",
+     "nom_fr": "Bloc de bonbon dur vert",
+     "presence": 20.8,
+     "icone": "friandises__hard_candy_green.png",
+     "nom_en": "Green Hard Candy Block"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "friandises:hard_candy_orange",
+     "nom_fr": "Bloc de bonbon dur orange",
+     "presence": 20.8,
+     "icone": "friandises__hard_candy_orange.png",
+     "nom_en": "Orange Hard Candy Block"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.4,
+     "name": "friandises:hard_candy_pink",
+     "nom_fr": "Bloc de bonbon dur rose",
+     "presence": 20.8,
+     "icone": "friandises__hard_candy_pink.png",
+     "nom_en": "Pink Hard Candy Block"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.5,
+     "name": "friandises:hard_candy_blue",
+     "nom_fr": "Bloc de bonbon dur bleu",
+     "presence": 19.2,
+     "icone": "friandises__hard_candy_blue.png",
+     "nom_en": "Blue Hard Candy Block"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.3,
+     "name": "friandises:hard_candy_yellow",
+     "nom_fr": "Bloc de bonbon dur jaune",
+     "presence": 17.4,
+     "icone": "friandises__hard_candy_yellow.png",
+     "nom_en": "Yellow Hard Candy Block"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.2,
+     "name": "friandises:hard_candy_purple",
+     "nom_fr": "Bloc de bonbon dur violet",
+     "presence": 15.8,
+     "icone": "friandises__hard_candy_purple.png",
+     "nom_en": "Purple Hard Candy Block"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:diamond",
+     "nom_fr": "Diamant",
+     "presence": 12.2,
+     "icone": "default__diamond.png",
+     "nom_en": "Diamond"
+    }
+   ],
+   "piles_moyennes": 11.5
+  }
+ },
+ "blocs": [
+  {
+   "name": "friandises:chocolate_block",
+   "nom_fr": "Bloc de chocolat",
+   "nom_en": "Block of Chocolate",
+   "icone": "friandises__chocolate_block.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 1186572,
+   "formes": null
+  },
+  {
+   "name": "friandises:chocolate_block_frosted",
+   "nom_fr": "Bloc de chocolat glacé",
+   "nom_en": "Frosted Block of Chocolate",
+   "icone": "friandises__chocolate_block_frosted.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 29146,
+   "formes": null
+  },
+  {
+   "name": "friandises:chocolate_block_polished",
+   "nom_fr": "Bloc de chocolat poli",
+   "nom_en": "Polished Block of Chocolate",
+   "icone": "friandises__chocolate_block_polished.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "friandises:chocolate_block_chiseled",
+   "nom_fr": "Bloc de chocolat sculpté",
+   "nom_en": "Chiseled Block of Chocolate",
+   "icone": "friandises__chocolate_block_chiseled.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 458,
+   "formes": null
+  },
+  {
+   "name": "friandises:frosting_chocolate",
+   "nom_fr": "Bloc de glaçage au chocolat",
+   "nom_en": "Block of Chocolate Frosting",
+   "icone": "friandises__frosting_chocolate.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 173579,
+   "formes": null
+  },
+  {
+   "name": "friandises:ice_cream_chocolate",
+   "nom_fr": "Glace au chocolat",
+   "nom_en": "Chocolate Ice Cream",
+   "icone": "friandises__ice_cream_chocolate.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": 3832,
+   "formes": null
+  },
+  {
+   "name": "friandises:cookie_block",
+   "nom_fr": "Bloc de cookie",
+   "nom_en": "Cookie Block",
+   "icone": "friandises__cookie_block.png",
+   "categorie": "Gâteau et biscuit",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 361034,
+   "formes": null
+  },
+  {
+   "name": "friandises:wafer_block",
+   "nom_fr": "Bloc de gaufrette",
+   "nom_en": "Wafer Cookie Block",
+   "icone": "friandises__wafer_block.png",
+   "categorie": "Gâteau et biscuit",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 7522,
+   "formes": null
+  },
+  {
+   "name": "friandises:dough_block",
+   "nom_fr": "Bloc de pâte",
+   "nom_en": "Dough Block",
+   "icone": "friandises__dough_block.png",
+   "categorie": "Gâteau et biscuit",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 4739,
+   "formes": null
+  },
+  {
+   "name": "friandises:cake_layer",
+   "nom_fr": "Couche de gâteau",
+   "nom_en": "Cake Layer",
+   "icone": "friandises__cake_layer.png",
+   "categorie": "Gâteau et biscuit",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 645520,
+   "formes": null
+  },
+  {
+   "name": "friandises:frosting_pink",
+   "nom_fr": "Bloc de glaçage rose",
+   "nom_en": "Block of Pink Frosting",
+   "icone": "friandises__frosting_pink.png",
+   "categorie": "Glaçages",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 992,
+   "formes": null
+  },
+  {
+   "name": "friandises:frosting_vanilla",
+   "nom_fr": "Bloc de glaçage à la vanille",
+   "nom_en": "Block of Vanilla Frosting",
+   "icone": "friandises__frosting_vanilla.png",
+   "categorie": "Glaçages",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 188412,
+   "formes": 49
+  },
+  {
+   "name": "friandises:ice_cream_sweetberry",
+   "nom_fr": "Glace aux baies sucrées",
+   "nom_en": "Sweet Berry Ice Cream",
+   "icone": "friandises__ice_cream_sweetberry.png",
+   "categorie": "Glaces",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": 3412,
+   "formes": null
+  },
+  {
+   "name": "friandises:ice_cream_vanilla",
+   "nom_fr": "Glace à la vanille",
+   "nom_en": "Vanilla Ice Cream",
+   "icone": "friandises__ice_cream_vanilla.png",
+   "categorie": "Glaces",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": 3815,
+   "formes": null
+  },
+  {
+   "name": "friandises:gingerbread_block",
+   "nom_fr": "Bloc de pain d'épices",
+   "nom_en": "Gingerbread Block",
+   "icone": "friandises__gingerbread_block.png",
+   "categorie": "Pain d'épices",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 672,
+   "formes": null
+  },
+  {
+   "name": "friandises:gingerbread_bricks",
+   "nom_fr": "Briques de pain d'épices",
+   "nom_en": "Gingerbread Bricks",
+   "icone": "friandises__gingerbread_bricks.png",
+   "categorie": "Pain d'épices",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 761,
+   "formes": null
+  },
+  {
+   "name": "friandises:gingerbread_bricks_frosted",
+   "nom_fr": "Briques de pain d'épices glacées",
+   "nom_en": "Frosted Gingerbread Bricks",
+   "icone": "friandises__gingerbread_bricks_frosted.png",
+   "categorie": "Pain d'épices",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 337,
+   "formes": null
+  },
+  {
+   "name": "friandises:gingerbread_chest",
+   "nom_fr": "Coffre en pain d'épices",
+   "nom_en": "Gingerbread Chest",
+   "icone": "friandises__gingerbread_chest.png",
+   "categorie": "Pain d'épices",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "friandises:candy_cane_block",
+   "nom_fr": "Bloc de sucre d'orge",
+   "nom_en": "Candy Cane Block",
+   "icone": "friandises__candy_cane_block.png",
+   "categorie": "Sucre d'orge et menthe",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": 963,
+   "formes": null
+  },
+  {
+   "name": "friandises:peppermint_block",
+   "nom_fr": "Grosse pastille de menthe",
+   "nom_en": "Large Peppermint",
+   "icone": "friandises__peppermint_block.png",
+   "categorie": "Sucre d'orge et menthe",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": 14,
+   "formes": null
+  },
+  {
+   "name": "friandises:peppermint",
+   "nom_fr": "Pastille de menthe",
+   "nom_en": "Peppermint",
+   "icone": "friandises__peppermint.png",
+   "categorie": "Sucre d'orge et menthe",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": 206,
+   "formes": null
+  },
+  {
+   "name": "friandises:rock_candy_blue",
+   "nom_fr": "Sucre candi bleu",
+   "nom_en": "Blue Rock Candy",
+   "icone": "friandises__rock_candy_blue.png",
+   "categorie": "Bonbons de roche",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 10894,
+   "formes": null
+  },
+  {
+   "name": "friandises:rock_candy_yellow",
+   "nom_fr": "Sucre candi jaune",
+   "nom_en": "Yellow Rock Candy",
+   "icone": "friandises__rock_candy_yellow.png",
+   "categorie": "Bonbons de roche",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 14011,
+   "formes": null
+  },
+  {
+   "name": "friandises:rock_candy_orange",
+   "nom_fr": "Sucre candi orange",
+   "nom_en": "Orange Rock Candy",
+   "icone": "friandises__rock_candy_orange.png",
+   "categorie": "Bonbons de roche",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 11373,
+   "formes": null
+  },
+  {
+   "name": "friandises:rock_candy_pink",
+   "nom_fr": "Sucre candi rose",
+   "nom_en": "Pink Rock Candy",
+   "icone": "friandises__rock_candy_pink.png",
+   "categorie": "Bonbons de roche",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 8255,
+   "formes": null
+  },
+  {
+   "name": "friandises:rock_candy_green",
+   "nom_fr": "Sucre candi vert",
+   "nom_en": "Green Rock Candy",
+   "icone": "friandises__rock_candy_green.png",
+   "categorie": "Bonbons de roche",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 12743,
+   "formes": null
+  },
+  {
+   "name": "friandises:rock_candy_purple",
+   "nom_fr": "Sucre candi violet",
+   "nom_en": "Purple Rock Candy",
+   "icone": "friandises__rock_candy_purple.png",
+   "categorie": "Bonbons de roche",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 9700,
+   "formes": null
+  },
+  {
+   "name": "friandises:hard_candy_blue",
+   "nom_fr": "Bloc de bonbon dur bleu",
+   "nom_en": "Blue Hard Candy Block",
+   "icone": "friandises__hard_candy_blue.png",
+   "categorie": "Bonbons durs",
+   "lumiere": 3,
+   "mange_pv": 2,
+   "observe": 92,
+   "formes": null
+  },
+  {
+   "name": "friandises:hard_candy_yellow",
+   "nom_fr": "Bloc de bonbon dur jaune",
+   "nom_en": "Yellow Hard Candy Block",
+   "icone": "friandises__hard_candy_yellow.png",
+   "categorie": "Bonbons durs",
+   "lumiere": 3,
+   "mange_pv": 2,
+   "observe": 143,
+   "formes": null
+  },
+  {
+   "name": "friandises:hard_candy_orange",
+   "nom_fr": "Bloc de bonbon dur orange",
+   "nom_en": "Orange Hard Candy Block",
+   "icone": "friandises__hard_candy_orange.png",
+   "categorie": "Bonbons durs",
+   "lumiere": 3,
+   "mange_pv": 2,
+   "observe": 124,
+   "formes": null
+  },
+  {
+   "name": "friandises:hard_candy_pink",
+   "nom_fr": "Bloc de bonbon dur rose",
+   "nom_en": "Pink Hard Candy Block",
+   "icone": "friandises__hard_candy_pink.png",
+   "categorie": "Bonbons durs",
+   "lumiere": 3,
+   "mange_pv": 2,
+   "observe": 122,
+   "formes": null
+  },
+  {
+   "name": "friandises:hard_candy_green",
+   "nom_fr": "Bloc de bonbon dur vert",
+   "nom_en": "Green Hard Candy Block",
+   "icone": "friandises__hard_candy_green.png",
+   "categorie": "Bonbons durs",
+   "lumiere": 3,
+   "mange_pv": 2,
+   "observe": 181,
+   "formes": null
+  },
+  {
+   "name": "friandises:hard_candy_purple",
+   "nom_fr": "Bloc de bonbon dur violet",
+   "nom_en": "Purple Hard Candy Block",
+   "icone": "friandises__hard_candy_purple.png",
+   "categorie": "Bonbons durs",
+   "lumiere": 3,
+   "mange_pv": 2,
+   "observe": 181,
+   "formes": null
+  },
+  {
+   "name": "friandises:regalisse_vine",
+   "nom_fr": "Liane de régalisse",
+   "nom_en": "Regalisse Vine",
+   "icone": "friandises__regalisse_vine.png",
+   "categorie": "Regalisse",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": 573,
+   "formes": null
+  },
+  {
+   "name": "friandises:regalisse_sprout",
+   "nom_fr": "Pousse de régalisse",
+   "nom_en": "Regalisse Sprout",
+   "icone": "friandises__regalisse_sprout.png",
+   "categorie": "Regalisse",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "friandises:regalisse_log",
+   "nom_fr": "Régalisse",
+   "nom_en": "Regalisse",
+   "icone": "friandises__regalisse_log.png",
+   "categorie": "Regalisse",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": 1599,
+   "formes": null
+  },
+  {
+   "name": "friandises:gelatin_block",
+   "nom_fr": "Bloc de gélatine",
+   "nom_en": "Gelatin Block",
+   "icone": "friandises__gelatin_block.png",
+   "categorie": "Gélatine",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "friandises:bottle_cap",
+   "nom_fr": "Capsule géante",
+   "nom_en": "Giant Bottle Cap",
+   "icone": "friandises__bottle_cap.png",
+   "categorie": "Soda",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 55,
+   "formes": null
+  },
+  {
+   "name": "friandises:purple_soda_source",
+   "nom_fr": "Source de soda violet",
+   "nom_en": "Purple Soda Source",
+   "icone": "friandises__purple_soda_source.png",
+   "categorie": "Soda",
+   "lumiere": 4,
+   "mange_pv": null,
+   "observe": 31265,
+   "formes": null
+  },
+  {
+   "name": "friandises:sweet_puff",
+   "nom_fr": "Barbe à papa",
+   "nom_en": "Sweet Puff",
+   "icone": "friandises__sweet_puff.png",
+   "categorie": "Sucettes et décor",
+   "lumiere": 5,
+   "mange_pv": 1,
+   "observe": 236,
+   "formes": null
+  },
+  {
+   "name": "friandises:lollipop_bunch",
+   "nom_fr": "Bouquet de sucettes",
+   "nom_en": "Lollipop Bunch",
+   "icone": "friandises__lollipop_bunch.png",
+   "categorie": "Sucettes et décor",
+   "lumiere": 2,
+   "mange_pv": 1,
+   "observe": 116,
+   "formes": null
+  },
+  {
+   "name": "friandises:lollipop_stick",
+   "nom_fr": "Bâton de sucette",
+   "nom_en": "Lollipop Stick",
+   "icone": "friandises__lollipop_stick.png",
+   "categorie": "Sucettes et décor",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": 261,
+   "formes": null
+  },
+  {
+   "name": "friandises:sundrop",
+   "nom_fr": "Goutte de soleil",
+   "nom_en": "Sundrop",
+   "icone": "friandises__sundrop.png",
+   "categorie": "Sucettes et décor",
+   "lumiere": 14,
+   "mange_pv": 1,
+   "observe": 234,
+   "formes": null
+  },
+  {
+   "name": "friandises:sprinkles",
+   "nom_fr": "Vermicelles en sucre",
+   "nom_en": "Sprinkles",
+   "icone": "friandises__sprinkles.png",
+   "categorie": "Sucettes et décor",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": 227,
+   "formes": null
+  }
+ ],
+ "objets": [
+  {
+   "name": "friandises:chocolate_piece",
+   "nom_fr": "Carré de chocolat",
+   "nom_en": "Piece of Chocolate",
+   "icone": "friandises__chocolate_piece.png",
+   "categorie": "Chocolat",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": null
+  },
+  {
+   "name": "friandises:ice_cream_cone",
+   "nom_fr": "Cornet de glace",
+   "nom_en": "Ice Cream Cone",
+   "icone": "friandises__ice_cream_cone.png",
+   "categorie": "Glaces",
+   "lumiere": null,
+   "mange_pv": 4,
+   "observe": null
+  },
+  {
+   "name": "friandises:gingerbread_man",
+   "nom_fr": "Bonhomme en pain d'épices",
+   "nom_en": "Gingerbread Man",
+   "icone": "friandises__gingerbread_man.png",
+   "categorie": "Pain d'épices",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": null
+  },
+  {
+   "name": "friandises:candy_cane",
+   "nom_fr": "Sucre d'orge",
+   "nom_en": "Candy Cane",
+   "icone": "friandises__candy_cane.png",
+   "categorie": "Sucre d'orge et menthe",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": null
+  },
+  {
+   "name": "friandises:jelly_ring_candy",
+   "nom_fr": "Bonbon anneau",
+   "nom_en": "Jelly Ring Candy",
+   "icone": "friandises__jelly_ring_candy.png",
+   "categorie": "Gélatine",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": null
+  },
+  {
+   "name": "friandises:gummy_bear_candy",
+   "nom_fr": "Bonbon ourson",
+   "nom_en": "Gummy Bear Candy",
+   "icone": "friandises__gummy_bear_candy.png",
+   "categorie": "Gélatine",
+   "lumiere": null,
+   "mange_pv": 4,
+   "observe": null
+  },
+  {
+   "name": "friandises:gelatin",
+   "nom_fr": "Gélatine",
+   "nom_en": "Gelatin",
+   "icone": "friandises__gelatin.png",
+   "categorie": "Gélatine",
+   "lumiere": null,
+   "mange_pv": 1,
+   "observe": null
+  },
+  {
+   "name": "friandises:purple_soda_bottle",
+   "nom_fr": "Bouteille de soda violet",
+   "nom_en": "Bottle of Purple Soda",
+   "icone": "friandises__purple_soda_bottle.png",
+   "categorie": "Soda",
+   "lumiere": null,
+   "mange_pv": 3,
+   "observe": null
+  },
+  {
+   "name": "friandises:bucket_purple_soda",
+   "nom_fr": "Seau de soda violet",
+   "nom_en": "Purple Soda Bucket",
+   "icone": "friandises__bucket_purple_soda.png",
+   "categorie": "Soda",
+   "lumiere": null,
+   "mange_pv": 4,
+   "observe": null
+  },
+  {
+   "name": "friandises:sweetish_fish_candy",
+   "nom_fr": "Bonbon poisson",
+   "nom_en": "Sweetish Fish Candy",
+   "icone": "friandises__sweetish_fish_candy.png",
+   "categorie": "Divers",
+   "lumiere": null,
+   "mange_pv": 2,
+   "observe": null
+  },
+  {
+   "name": "friandises:caramel_apple",
+   "nom_fr": "Pomme au caramel",
+   "nom_en": "Caramel Apple",
+   "icone": "friandises__caramel_apple.png",
+   "categorie": "Divers",
+   "lumiere": null,
+   "mange_pv": 5,
+   "observe": null
+  }
+ ],
+ "formes": {
+  "frosting_vanilla": 49
+ },
+ "recettes": [
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:sugar_cube",
+      "nom_fr": "Morceau de sucre",
+      "nom_en": "Sugar Cube",
+      "icone": "farming__sugar_cube.png"
+     },
+     {
+      "name": "dye:blue",
+      "nom_fr": "Colorant bleu",
+      "nom_en": "Blue Dye",
+      "icone": "dye__blue.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:hard_candy_blue",
+    "nom_fr": "Bloc de bonbon dur bleu",
+    "nom_en": "Blue Hard Candy Block",
+    "icone": "friandises__hard_candy_blue.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:sugar_cube",
+      "nom_fr": "Morceau de sucre",
+      "nom_en": "Sugar Cube",
+      "icone": "farming__sugar_cube.png"
+     },
+     {
+      "name": "dye:yellow",
+      "nom_fr": "Colorant jaune",
+      "nom_en": "Yellow Dye",
+      "icone": "dye__yellow.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:hard_candy_yellow",
+    "nom_fr": "Bloc de bonbon dur jaune",
+    "nom_en": "Yellow Hard Candy Block",
+    "icone": "friandises__hard_candy_yellow.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:sugar_cube",
+      "nom_fr": "Morceau de sucre",
+      "nom_en": "Sugar Cube",
+      "icone": "farming__sugar_cube.png"
+     },
+     {
+      "name": "dye:orange",
+      "nom_fr": "Colorant orange",
+      "nom_en": "Orange Dye",
+      "icone": "dye__orange.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:hard_candy_orange",
+    "nom_fr": "Bloc de bonbon dur orange",
+    "nom_en": "Orange Hard Candy Block",
+    "icone": "friandises__hard_candy_orange.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:sugar_cube",
+      "nom_fr": "Morceau de sucre",
+      "nom_en": "Sugar Cube",
+      "icone": "farming__sugar_cube.png"
+     },
+     {
+      "name": "dye:pink",
+      "nom_fr": "Colorant rose",
+      "nom_en": "Pink Dye",
+      "icone": "dye__pink.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:hard_candy_pink",
+    "nom_fr": "Bloc de bonbon dur rose",
+    "nom_en": "Pink Hard Candy Block",
+    "icone": "friandises__hard_candy_pink.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:sugar_cube",
+      "nom_fr": "Morceau de sucre",
+      "nom_en": "Sugar Cube",
+      "icone": "farming__sugar_cube.png"
+     },
+     {
+      "name": "dye:green",
+      "nom_fr": "Colorant vert",
+      "nom_en": "Green Dye",
+      "icone": "dye__green.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:hard_candy_green",
+    "nom_fr": "Bloc de bonbon dur vert",
+    "nom_en": "Green Hard Candy Block",
+    "icone": "friandises__hard_candy_green.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:sugar_cube",
+      "nom_fr": "Morceau de sucre",
+      "nom_en": "Sugar Cube",
+      "icone": "farming__sugar_cube.png"
+     },
+     {
+      "name": "dye:violet",
+      "nom_fr": "Colorant violet",
+      "nom_en": "Violet Dye",
+      "icone": "dye__violet.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:hard_candy_purple",
+    "nom_fr": "Bloc de bonbon dur violet",
+    "nom_en": "Purple Hard Candy Block",
+    "icone": "friandises__hard_candy_purple.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:chocolate_piece",
+      "nom_fr": "Carré de chocolat",
+      "nom_en": "Piece of Chocolate",
+      "icone": "friandises__chocolate_piece.png"
+     },
+     {
+      "name": "friandises:chocolate_piece",
+      "nom_fr": "Carré de chocolat",
+      "nom_en": "Piece of Chocolate",
+      "icone": "friandises__chocolate_piece.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "friandises:chocolate_piece",
+      "nom_fr": "Carré de chocolat",
+      "nom_en": "Piece of Chocolate",
+      "icone": "friandises__chocolate_piece.png"
+     },
+     {
+      "name": "friandises:chocolate_piece",
+      "nom_fr": "Carré de chocolat",
+      "nom_en": "Piece of Chocolate",
+      "icone": "friandises__chocolate_piece.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:chocolate_block",
+    "nom_fr": "Bloc de chocolat",
+    "nom_en": "Block of Chocolate",
+    "icone": "friandises__chocolate_block.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:frosting_pink",
+      "nom_fr": "Bloc de glaçage rose",
+      "nom_en": "Block of Pink Frosting",
+      "icone": "friandises__frosting_pink.png"
+     },
+     {
+      "name": "friandises:frosting_pink",
+      "nom_fr": "Bloc de glaçage rose",
+      "nom_en": "Block of Pink Frosting",
+      "icone": "friandises__frosting_pink.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:chocolate_block_frosted",
+    "nom_fr": "Bloc de chocolat glacé",
+    "nom_en": "Frosted Block of Chocolate",
+    "icone": "friandises__chocolate_block_frosted.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:chocolate_block_polished",
+    "nom_fr": "Bloc de chocolat poli",
+    "nom_en": "Polished Block of Chocolate",
+    "icone": "friandises__chocolate_block_polished.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:chocolate_block_polished",
+      "nom_fr": "Bloc de chocolat poli",
+      "nom_en": "Polished Block of Chocolate",
+      "icone": "friandises__chocolate_block_polished.png"
+     },
+     null,
+     null
+    ],
+    [
+     {
+      "name": "friandises:chocolate_block_polished",
+      "nom_fr": "Bloc de chocolat poli",
+      "nom_en": "Polished Block of Chocolate",
+      "icone": "friandises__chocolate_block_polished.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:chocolate_block_chiseled",
+    "nom_fr": "Bloc de chocolat sculpté",
+    "nom_en": "Chiseled Block of Chocolate",
+    "icone": "friandises__chocolate_block_chiseled.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     },
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     },
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     }
+    ],
+    [
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     },
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     }
+    ],
+    [
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     },
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     },
+     {
+      "name": "friandises:frosting_vanilla",
+      "nom_fr": "Bloc de glaçage à la vanille",
+      "nom_en": "Block of Vanilla Frosting",
+      "icone": "friandises__frosting_vanilla.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:frosting_chocolate",
+    "nom_fr": "Bloc de glaçage au chocolat",
+    "nom_en": "Block of Chocolate Frosting",
+    "icone": "friandises__frosting_chocolate.png",
+    "nombre": 8
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:gelatin",
+      "nom_fr": "Gélatine",
+      "nom_en": "Gelatin",
+      "icone": "friandises__gelatin.png"
+     },
+     {
+      "name": "friandises:gelatin",
+      "nom_fr": "Gélatine",
+      "nom_en": "Gelatin",
+      "icone": "friandises__gelatin.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "friandises:gelatin",
+      "nom_fr": "Gélatine",
+      "nom_en": "Gelatin",
+      "icone": "friandises__gelatin.png"
+     },
+     {
+      "name": "friandises:gelatin",
+      "nom_fr": "Gélatine",
+      "nom_en": "Gelatin",
+      "icone": "friandises__gelatin.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:gelatin_block",
+    "nom_fr": "Bloc de gélatine",
+    "nom_en": "Gelatin Block",
+    "icone": "friandises__gelatin_block.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:gelatin",
+      "nom_fr": "Gélatine",
+      "nom_en": "Gelatin",
+      "icone": "friandises__gelatin.png"
+     },
+     {
+      "name": "farming:sugar",
+      "nom_fr": "Sucre",
+      "nom_en": "Sugar",
+      "icone": "farming__sugar.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:jelly_ring_candy",
+    "nom_fr": "Bonbon anneau",
+    "nom_en": "Jelly Ring Candy",
+    "icone": "friandises__jelly_ring_candy.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:gingerbread_man",
+    "nom_fr": "Bonhomme en pain d'épices",
+    "nom_en": "Gingerbread Man",
+    "icone": "friandises__gingerbread_man.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:bucket_purple_soda",
+      "nom_fr": "Seau de soda violet",
+      "nom_en": "Purple Soda Bucket",
+      "icone": "friandises__bucket_purple_soda.png"
+     },
+     {
+      "name": "vessels:glass_bottle",
+      "nom_fr": "Bouteille de verre vide",
+      "nom_en": "Empty Glass Bottle",
+      "icone": "vessels__glass_bottle.png"
+     },
+     {
+      "name": "vessels:glass_bottle",
+      "nom_fr": "Bouteille de verre vide",
+      "nom_en": "Empty Glass Bottle",
+      "icone": "vessels__glass_bottle.png"
+     }
+    ],
+    [
+     {
+      "name": "vessels:glass_bottle",
+      "nom_fr": "Bouteille de verre vide",
+      "nom_en": "Empty Glass Bottle",
+      "icone": "vessels__glass_bottle.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:purple_soda_bottle",
+    "nom_fr": "Bouteille de soda violet",
+    "nom_en": "Bottle of Purple Soda",
+    "icone": "friandises__purple_soda_bottle.png",
+    "nombre": 3
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:chocolate_block",
+      "nom_fr": "Bloc de chocolat",
+      "nom_en": "Block of Chocolate",
+      "icone": "friandises__chocolate_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:chocolate_piece",
+    "nom_fr": "Carré de chocolat",
+    "nom_en": "Piece of Chocolate",
+    "icone": "friandises__chocolate_piece.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     },
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     },
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     }
+    ],
+    [
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     },
+     null,
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     }
+    ],
+    [
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     },
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     },
+     {
+      "name": "friandises:gingerbread_block",
+      "nom_fr": "Bloc de pain d'épices",
+      "nom_en": "Gingerbread Block",
+      "icone": "friandises__gingerbread_block.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:gingerbread_chest",
+    "nom_fr": "Coffre en pain d'épices",
+    "nom_en": "Gingerbread Chest",
+    "icone": "friandises__gingerbread_chest.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:ice_cream_sweetberry",
+      "nom_fr": "Glace aux baies sucrées",
+      "nom_en": "Sweet Berry Ice Cream",
+      "icone": "friandises__ice_cream_sweetberry.png"
+     },
+     null,
+     null
+    ],
+    [
+     {
+      "name": "friandises:wafer_block",
+      "nom_fr": "Bloc de gaufrette",
+      "nom_en": "Wafer Cookie Block",
+      "icone": "friandises__wafer_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:ice_cream_cone",
+    "nom_fr": "Cornet de glace",
+    "nom_en": "Ice Cream Cone",
+    "icone": "friandises__ice_cream_cone.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:ice_cream_chocolate",
+      "nom_fr": "Glace au chocolat",
+      "nom_en": "Chocolate Ice Cream",
+      "icone": "friandises__ice_cream_chocolate.png"
+     },
+     null,
+     null
+    ],
+    [
+     {
+      "name": "friandises:wafer_block",
+      "nom_fr": "Bloc de gaufrette",
+      "nom_en": "Wafer Cookie Block",
+      "icone": "friandises__wafer_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:ice_cream_cone",
+    "nom_fr": "Cornet de glace",
+    "nom_en": "Ice Cream Cone",
+    "icone": "friandises__ice_cream_cone.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:ice_cream_vanilla",
+      "nom_fr": "Glace à la vanille",
+      "nom_en": "Vanilla Ice Cream",
+      "icone": "friandises__ice_cream_vanilla.png"
+     },
+     null,
+     null
+    ],
+    [
+     {
+      "name": "friandises:wafer_block",
+      "nom_fr": "Bloc de gaufrette",
+      "nom_en": "Wafer Cookie Block",
+      "icone": "friandises__wafer_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:ice_cream_cone",
+    "nom_fr": "Cornet de glace",
+    "nom_en": "Ice Cream Cone",
+    "icone": "friandises__ice_cream_cone.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:peppermint",
+      "nom_fr": "Pastille de menthe",
+      "nom_en": "Peppermint",
+      "icone": "friandises__peppermint.png"
+     },
+     {
+      "name": "friandises:peppermint",
+      "nom_fr": "Pastille de menthe",
+      "nom_en": "Peppermint",
+      "icone": "friandises__peppermint.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "friandises:peppermint",
+      "nom_fr": "Pastille de menthe",
+      "nom_en": "Peppermint",
+      "icone": "friandises__peppermint.png"
+     },
+     {
+      "name": "friandises:peppermint",
+      "nom_fr": "Pastille de menthe",
+      "nom_en": "Peppermint",
+      "icone": "friandises__peppermint.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:peppermint_block",
+    "nom_fr": "Grosse pastille de menthe",
+    "nom_en": "Large Peppermint",
+    "icone": "friandises__peppermint_block.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:gelatin_block",
+      "nom_fr": "Bloc de gélatine",
+      "nom_en": "Gelatin Block",
+      "icone": "friandises__gelatin_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:gelatin",
+    "nom_fr": "Gélatine",
+    "nom_en": "Gelatin",
+    "icone": "friandises__gelatin.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:peppermint_block",
+      "nom_fr": "Grosse pastille de menthe",
+      "nom_en": "Large Peppermint",
+      "icone": "friandises__peppermint_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:peppermint",
+    "nom_fr": "Pastille de menthe",
+    "nom_en": "Peppermint",
+    "icone": "friandises__peppermint.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "default:apple",
+      "nom_fr": "Pomme",
+      "nom_en": "Apple",
+      "icone": "default__apple.png"
+     },
+     {
+      "name": "farming:sugar",
+      "nom_fr": "Sucre",
+      "nom_en": "Sugar",
+      "icone": "farming__sugar.png"
+     },
+     {
+      "name": "farming:sugar",
+      "nom_fr": "Sucre",
+      "nom_en": "Sugar",
+      "icone": "farming__sugar.png"
+     }
+    ],
+    [
+     {
+      "name": "default:stick",
+      "nom_fr": "Baton",
+      "nom_en": "Stick",
+      "icone": "default__stick.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:caramel_apple",
+    "nom_fr": "Pomme au caramel",
+    "nom_en": "Caramel Apple",
+    "icone": "friandises__caramel_apple.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "friandises:candy_cane_block",
+      "nom_fr": "Bloc de sucre d'orge",
+      "nom_en": "Candy Cane Block",
+      "icone": "friandises__candy_cane_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:candy_cane",
+    "nom_fr": "Sucre d'orge",
+    "nom_en": "Candy Cane",
+    "icone": "friandises__candy_cane.png",
+    "nombre": 3
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "friandises:dough_block",
+      "nom_fr": "Bloc de pâte",
+      "nom_en": "Dough Block",
+      "icone": "friandises__dough_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:gingerbread_block",
+    "nom_fr": "Bloc de pain d'épices",
+    "nom_en": "Gingerbread Block",
+    "icone": "friandises__gingerbread_block.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "friandises:sweetish_fish_candy",
+      "nom_fr": "Bonbon poisson",
+      "nom_en": "Sweetish Fish Candy",
+      "icone": "friandises__sweetish_fish_candy.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "friandises:gelatin",
+    "nom_fr": "Gélatine",
+    "nom_en": "Gelatin",
+    "icone": "friandises__gelatin.png"
+   }
+  }
+ ]
+}

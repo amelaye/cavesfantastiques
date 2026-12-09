@@ -1,0 +1,173 @@
+[
+	{
+		"catch_up" : false,
+		"chance" : 40,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 3,
+		"label" : "Purple soda fizz",
+		"mod_origin" : "friandises",
+		"nodenames" : 
+		[
+			"friandises:purple_soda_source"
+		]
+	},
+	{
+		"chance" : 1,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 1,
+		"label" : "Purple soda turns water and lava into rock candy",
+		"mod_origin" : "friandises",
+		"neighbors" : 
+		[
+			"group:water",
+			"group:lava"
+		],
+		"nodenames" : 
+		[
+			"group:soda"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 30,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 10,
+		"label" : "Sundrop rainbows",
+		"mod_origin" : "friandises",
+		"nodenames" : 
+		[
+			"friandises:sundrop"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 2700,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 35,
+		"label" : "friandises:gummy_bear spawning",
+		"max_y" : -500,
+		"min_y" : -5000,
+		"mod_origin" : "friandises",
+		"neighbors" : 
+		[
+			"air"
+		],
+		"nodenames" : 
+		[
+			"friandises:chocolate_block_frosted",
+			"friandises:cake_layer",
+			"friandises:chocolate_block"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 1350,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 28,
+		"label" : "friandises:sweetish_fish spawning",
+		"max_y" : -500,
+		"min_y" : -5000,
+		"mod_origin" : "friandises",
+		"neighbors" : 
+		[
+			"friandises:purple_soda_source"
+		],
+		"nodenames" : 
+		[
+			"friandises:purple_soda_source"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 2000,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 31,
+		"label" : "friandises:jelly_ring spawning",
+		"max_y" : -500,
+		"min_y" : -5000,
+		"mod_origin" : "friandises",
+		"neighbors" : 
+		[
+			"air"
+		],
+		"nodenames" : 
+		[
+			"friandises:chocolate_block_frosted",
+			"friandises:cake_layer",
+			"friandises:chocolate_block"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 100,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 29,
+		"label" : "friandises:gingerbread_hopper spawning",
+		"max_y" : -500,
+		"min_y" : -5000,
+		"mod_origin" : "friandises",
+		"neighbors" : 
+		[
+			"air"
+		],
+		"nodenames" : 
+		[
+			"friandises:gingerbread_block"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 1,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 2,
+		"label" : "Paleocave ambersol sparks",
+		"mod_origin" : "paleocave",
+		"nodenames" : 
+		[
+			"paleocave:ambersol"
+		]
+	},
+	{
+		"catch_up" : false,
+		"chance" : 400,
+		"fonctions" : 
+		[
+			"action"
+		],
+		"interval" : 61,
+		"label" : "Paleocave primordial flora regrowth",
+		"mod_origin" : "paleocave",
+		"neighbors" : 
+		[
+			"air"
+		],
+		"nodenames" : 
+		[
+			"paleocave:primordial_grass"
+		]
+	}
+]

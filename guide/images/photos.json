@@ -1,0 +1,82 @@
+[
+ {
+  "cave": "caves-friandises",
+  "fichier": "caves-friandises-f12-chateau.png",
+  "legende_fr": "Le château de pain d'épices, vu d'en haut depuis le sud.",
+  "legende_en": "The gingerbread castle, seen from above, from the south.",
+  "oeil": [
+   -1952,
+   -1906,
+   2030
+  ],
+  "regard": [
+   -1938,
+   -1913,
+   2072
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-chateau --oeil -1952,-1906,2030 --regard -1938,-1913,2072 --hud --sortie guide/images/caves-friandises-f12-chateau.png",
+  "zone": "vue-chateau",
+  "export": ".claude/sim/sim.sh run vue x1=-2158 y1=-1976 z1=2017 x2=-1748 y2=-1868 z2=2171 creatures=1 sortie=vue-chateau",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42; créatures posées par la sonde là où le mod les fait naître"
+ },
+ {
+  "cave": "caves-friandises",
+  "fichier": "caves-friandises-f12-lac.png",
+  "legende_fr": "Au bord du lac de soda violet : bouteille géante, route en sucre candi, gros bonbons en couches.",
+  "legende_en": "On the shore of the purple soda lake: giant bottle, rock candy road, layered gobstoppers.",
+  "oeil": [
+   -1999,
+   -1940.875,
+   1952
+  ],
+  "regard": [
+   -2047,
+   -1927,
+   1980
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-lac --oeil -1999,-1940.875,1952 --regard -2047,-1927,1980 --hud --sortie guide/images/caves-friandises-f12-lac.png",
+  "zone": "vue-lac",
+  "export": ".claude/sim/sim.sh run vue x1=-2238 y1=-1976 z1=1889 x2=-1982 y2=-1868 z2=2171 creatures=1 sortie=vue-lac",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42; créatures posées par la sonde là où le mod les fait naître"
+ },
+ {
+  "cave": "paleocaves",
+  "fichier": "paleocaves-f12-volcan.png",
+  "legende_fr": "Le volcan sur son île, au milieu de la mer intérieure ; des ptéranodons survolent l'eau, un squelette affleure au premier plan.",
+  "legende_en": "The volcano on its island, in the middle of the inland sea; pteranodons fly over the water, a skeleton shows in the foreground.",
+  "oeil": [
+   1885,
+   -2358,
+   -5905
+  ],
+  "regard": [
+   1807,
+   -2380,
+   -5860
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-volcan --oeil 1885,-2358,-5905 --regard 1807,-2380,-5860 --portee 170 --hud --sortie guide/images/paleocaves-f12-volcan.png",
+  "zone": "vue-volcan",
+  "export": ".claude/sim/sim.sh run vue x1=1628 y1=-2450 z1=-5986 x2=2062 y2=-2310 z2=-5675 sortie=vue-volcan",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42; créatures placées par le générateur"
+ },
+ {
+  "cave": "paleocaves",
+  "fichier": "paleocaves-f12-ruine.png",
+  "legende_fr": "Une ruine primordiale en briques de grès minéral, et le squelette d'un dinosaure à moitié enterré à côté.",
+  "legende_en": "A primordial ruin of mineral sandstone bricks, with the half-buried skeleton of a dinosaur beside it.",
+  "oeil": [
+   1960,
+   -2382,
+   -5893
+  ],
+  "regard": [
+   1936,
+   -2398,
+   -5915
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-volcan --oeil 1960,-2382,-5893 --regard 1936,-2398,-5915 --portee 170 --hud --sortie guide/images/paleocaves-f12-ruine.png",
+  "zone": "vue-volcan",
+  "export": ".claude/sim/sim.sh run vue x1=1628 y1=-2450 z1=-5986 x2=2062 y2=-2310 z2=-5675 sortie=vue-volcan",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42; créatures placées par le générateur"
+ }
+]

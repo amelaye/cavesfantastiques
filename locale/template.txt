@@ -1,0 +1,10 @@
+# textdomain: cavesfantastiques
+Travel journal of the fantastic caves=
+Travel Journal=
+Caves friandises and Paléocaves=
+[fr|en]=
+Open the travel journal of the fantastic caves (fr or en forces the language)=
+You must be in game to read the journal.=
+Previous page=
+Next page=
+Open the travel journal=

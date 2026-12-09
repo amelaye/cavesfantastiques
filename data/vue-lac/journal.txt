@@ -1,0 +1,27 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Server]: Server: Maximum lag peaked at 2.22097 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « vue » : départ
+ACTION[Server]: [cfsim] zone 257 × 109 × 283 = 7.9 millions de nœuds
+ACTION[Server]: [cfsim] génération de (-2238,-1976,1889) à (-1982,-1868,2171)
+ACTION[Emerge-0]: [cfsim] génération : 10 % (2448 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 30 % (2448 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 50 % (2448 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 70 % (2448 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (2448 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 10.5 s (2448 blocs de 16³)
+ACTION[Server]: [cfsim] écrit noeuds.bin.z (701 Ko, 15484 Ko décompressé)
+ACTION[Server]: [cfsim] écrit lumiere.bin.z (193 Ko, 7742 Ko décompressé)
+ACTION[Server]: [cfsim] écrit param2.bin.z (9 Ko, 7742 Ko décompressé)
+ACTION[Server]: [cfsim] créatures : friandises:jelly_ring=9 friandises:gummy_bear=6 friandises:gingerbread_hopper=6 friandises:sweetish_fish=5
+ACTION[Server]: [cfsim] écrit vue.json (14 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : zone de 257 × 109 × 283 exportée, 26 créatures
+WARNING[Server]: Server: Maximum lag peaked at 9.93994 (steplen=0.09)

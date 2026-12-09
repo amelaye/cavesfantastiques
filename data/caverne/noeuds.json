@@ -1,0 +1,338 @@
+{
+	"comptes" : 
+	[
+		{
+			"n" : 5795726,
+			"name" : "everness:mineral_sandstone"
+		},
+		{
+			"n" : 2741223,
+			"name" : "air"
+		},
+		{
+			"n" : 714867,
+			"name" : "default:stone"
+		},
+		{
+			"n" : 381885,
+			"name" : "default:water_source"
+		},
+		{
+			"n" : 340083,
+			"name" : "everness:mineral_lava_stone_dry"
+		},
+		{
+			"n" : 322509,
+			"name" : "paleocave:ambersol_light"
+		},
+		{
+			"n" : 113678,
+			"name" : "default:stone_with_coal"
+		},
+		{
+			"n" : 111863,
+			"name" : "default:silver_sand"
+		},
+		{
+			"n" : 106574,
+			"name" : "default:stone_with_iron"
+		},
+		{
+			"n" : 85589,
+			"name" : "default:sand"
+		},
+		{
+			"n" : 68672,
+			"name" : "default:dirt"
+		},
+		{
+			"n" : 44835,
+			"name" : "default:stone_with_copper"
+		},
+		{
+			"n" : 32506,
+			"name" : "default:stone_with_tin"
+		},
+		{
+			"n" : 22248,
+			"name" : "everness:forsaken_tundra_cobble"
+		},
+		{
+			"n" : 22018,
+			"name" : "paleocave:primordial_grass"
+		},
+		{
+			"n" : 21797,
+			"name" : "paleocave:ambersol_glow_11"
+		},
+		{
+			"n" : 20172,
+			"name" : "paleocave:ambersol_glow_10"
+		},
+		{
+			"n" : 17728,
+			"name" : "paleocave:ambersol_glow_12"
+		},
+		{
+			"n" : 16147,
+			"name" : "paleocave:ambersol_glow_9"
+		},
+		{
+			"n" : 14879,
+			"name" : "default:stone_with_gold"
+		},
+		{
+			"n" : 13674,
+			"name" : "paleotest:metasequoia_leaves"
+		},
+		{
+			"n" : 13318,
+			"name" : "paleocave:archaic_vine"
+		},
+		{
+			"n" : 13096,
+			"name" : "default:gravel"
+		},
+		{
+			"n" : 11369,
+			"name" : "default:stone_with_mese"
+		},
+		{
+			"n" : 10122,
+			"name" : "paleocave:ambersol_beam"
+		},
+		{
+			"n" : 9856,
+			"name" : "paleocave:ambersol_glow_13"
+		},
+		{
+			"n" : 9702,
+			"name" : "paleocave:amber"
+		},
+		{
+			"n" : 8208,
+			"name" : "default:clay"
+		},
+		{
+			"n" : 7737,
+			"name" : "paleotest:fossil_block"
+		},
+		{
+			"n" : 7375,
+			"name" : "default:stone_with_diamond"
+		},
+		{
+			"n" : 5516,
+			"name" : "everness:mineral_lava_stone"
+		},
+		{
+			"n" : 3901,
+			"name" : "everness:quartz_ore"
+		},
+		{
+			"n" : 3033,
+			"name" : "paleocave:archaic_vine_end"
+		},
+		{
+			"n" : 2996,
+			"name" : "paleotest:metasequoia_tree"
+		},
+		{
+			"n" : 1840,
+			"name" : "default:lava_source"
+		},
+		{
+			"n" : 1560,
+			"name" : "everness:stone_with_pyrite"
+		},
+		{
+			"n" : 1548,
+			"name" : "everness:coral_desert_stone"
+		},
+		{
+			"n" : 1361,
+			"name" : "default:fern_2"
+		},
+		{
+			"n" : 1342,
+			"name" : "default:cobble"
+		},
+		{
+			"n" : 1332,
+			"name" : "default:junglegrass"
+		},
+		{
+			"n" : 1310,
+			"name" : "paleotest:horsetail_3"
+		},
+		{
+			"n" : 1202,
+			"name" : "default:fern_3"
+		},
+		{
+			"n" : 1089,
+			"name" : "default:fern_1"
+		},
+		{
+			"n" : 1073,
+			"name" : "default:mossycobble"
+		},
+		{
+			"n" : 898,
+			"name" : "paleotest:cycad_3"
+		},
+		{
+			"n" : 888,
+			"name" : "default:sand_with_kelp"
+		},
+		{
+			"n" : 595,
+			"name" : "everness:mineral_sandstone_brick"
+		},
+		{
+			"n" : 441,
+			"name" : "default:grass_3"
+		},
+		{
+			"n" : 440,
+			"name" : "default:grass_5"
+		},
+		{
+			"n" : 361,
+			"name" : "default:mese"
+		},
+		{
+			"n" : 330,
+			"name" : "everness:bone"
+		},
+		{
+			"n" : 202,
+			"name" : "everness:coral_desert_stone_with_moss"
+		},
+		{
+			"n" : 147,
+			"name" : "paleocave:ambersol"
+		},
+		{
+			"n" : 121,
+			"name" : "paleotest:metasequoia_wood"
+		},
+		{
+			"n" : 77,
+			"name" : "everness:stair_mineral_sandstone_brick"
+		},
+		{
+			"n" : 55,
+			"name" : "everness:moss_block"
+		},
+		{
+			"n" : 50,
+			"name" : "default:water_flowing"
+		},
+		{
+			"n" : 47,
+			"name" : "everness:slab_mineral_sandstone_brick"
+		},
+		{
+			"n" : 44,
+			"name" : "paleocave:stair_bone"
+		},
+		{
+			"n" : 25,
+			"name" : "paleocave:micro_bone"
+		},
+		{
+			"n" : 22,
+			"name" : "everness:panel_mineral_sandstone_brick"
+		},
+		{
+			"n" : 22,
+			"name" : "everness:slab_mineral_sandstone_brick_quarter"
+		},
+		{
+			"n" : 21,
+			"name" : "default:chest"
+		},
+		{
+			"n" : 18,
+			"name" : "stairs:slab_metasequoia_wood"
+		},
+		{
+			"n" : 16,
+			"name" : "paleocave:slab_bone_quarter"
+		},
+		{
+			"n" : 16,
+			"name" : "stairs:stair_metasequoia_wood"
+		},
+		{
+			"n" : 14,
+			"name" : "paleocave:panel_bone"
+		},
+		{
+			"n" : 10,
+			"name" : "everness:micro_mineral_sandstone_brick"
+		},
+		{
+			"n" : 10,
+			"name" : "everness:slab_mineral_sandstone"
+		},
+		{
+			"n" : 10,
+			"name" : "paleocave:slab_bone"
+		},
+		{
+			"n" : 9,
+			"name" : "everness:stair_mineral_sandstone"
+		},
+		{
+			"n" : 9,
+			"name" : "moreblocks:stair_cobble"
+		},
+		{
+			"n" : 6,
+			"name" : "paleocave:cave_painting_brachiosaurus"
+		},
+		{
+			"n" : 6,
+			"name" : "everness:slab_mineral_sandstone_brick_three_quarter"
+		},
+		{
+			"n" : 6,
+			"name" : "everness:slab_mineral_sandstone_quarter"
+		},
+		{
+			"n" : 6,
+			"name" : "everness:micro_mineral_sandstone"
+		},
+		{
+			"n" : 5,
+			"name" : "paleocave:cave_painting_mosasaurus"
+		},
+		{
+			"n" : 5,
+			"name" : "paleocave:cave_painting_triceratops"
+		},
+		{
+			"n" : 5,
+			"name" : "paleocave:cave_painting_tyrannosaurus"
+		},
+		{
+			"n" : 5,
+			"name" : "bones:bones"
+		}
+	],
+	"zone" : 
+	[
+		{
+			"x" : 1705,
+			"y" : -2450,
+			"z" : -6032
+		},
+		{
+			"x" : 1985,
+			"y" : -2310,
+			"z" : -5752
+		}
+	]
+}

@@ -1,0 +1,3090 @@
+{
+ "cave": "paleocaves",
+ "nom": "Paléocaves",
+ "mod": "paleocave",
+ "sources": [
+  "data/inventaire/*.json",
+  "data/nourriture/nourriture.json",
+  "data/creatures/creatures.json",
+  "data/butins/butins.json",
+  "data/caverne/*.json",
+  "code : Friandises/mobs.lua, Prehistocave/src/spawning.lua, paleotest/mobs/*.lua"
+ ],
+ "releve": {
+  "date": "2026-12-09 22:19:20",
+  "luanti": "Luanti 5.18.0 (OSX)",
+  "seed": "42",
+  "mapgen": "v7",
+  "mapgen_limit": 10000,
+  "args": "demi=140;axe=xz",
+  "mods": {
+   "cavesfantastiques": "-",
+   "friandises": "39a0ff8",
+   "paleocave": "8a16696",
+   "paleotest": "-",
+   "farming": "-",
+   "mobs": "-",
+   "mobkit": "-",
+   "mob_core": "-",
+   "moreblocks": "-",
+   "unified_inventory": "-",
+   "everness": "-"
+  }
+ },
+ "geographie": {
+  "nombre": 4,
+  "carte": "±10000",
+  "caves": [
+   {
+    "x": 1845,
+    "z": -5892,
+    "mer": -2400,
+    "de": -2450,
+    "a": -2310,
+    "rayon": 209,
+    "volcan": [
+     1807,
+     -5860
+    ]
+   },
+   {
+    "x": -1891,
+    "z": 1206,
+    "mer": -3040,
+    "de": -3090,
+    "a": -2950,
+    "rayon": 209,
+    "volcan": [
+     -1927,
+     1241
+    ]
+   },
+   {
+    "x": 8057,
+    "z": 1988,
+    "mer": -4080,
+    "de": -4130,
+    "a": -3990,
+    "rayon": 209,
+    "volcan": [
+     8101,
+     2011
+    ]
+   },
+   {
+    "x": 8051,
+    "z": -8734,
+    "mer": -4720,
+    "de": -4770,
+    "a": -4630,
+    "rayon": 209,
+    "volcan": [
+     8092,
+     -8705
+    ]
+   }
+  ],
+  "profondeur": [
+   -4770,
+   -2310
+  ],
+  "cave_relevee": {
+   "niveau": 1,
+   "centre": {
+    "x": 1845,
+    "y": -2400,
+    "z": -5892
+   },
+   "zone": [
+    {
+     "x": 1705,
+     "y": -2450,
+     "z": -6032
+    },
+    {
+     "x": 1985,
+     "y": -2310,
+     "z": -5752
+    }
+   ]
+  },
+  "commande": "/paleocave"
+ },
+ "observe": {
+  "reperes": {
+   "bones:bones": {
+    "nombre": 5,
+    "nom_fr": "Os",
+    "nom_en": "Bones"
+   },
+   "default:chest": {
+    "nombre": 21,
+    "nom_fr": "Coffre",
+    "nom_en": "Chest"
+   },
+   "everness:bone": {
+    "nombre": 330,
+    "nom_fr": "Os",
+    "nom_en": "Bone"
+   },
+   "paleocave:ambersol": {
+    "nombre": 147,
+    "nom_fr": "Ambersol",
+    "nom_en": "Ambersol"
+   },
+   "paleocave:cave_painting_brachiosaurus": {
+    "nombre": 6,
+    "nom_fr": "Peinture rupestre de brachiosaure",
+    "nom_en": "Brachiosaurus Cave Painting"
+   },
+   "paleocave:cave_painting_mosasaurus": {
+    "nombre": 5,
+    "nom_fr": "Peinture rupestre de mosasaure",
+    "nom_en": "Mosasaurus Cave Painting"
+   },
+   "paleocave:cave_painting_triceratops": {
+    "nombre": 5,
+    "nom_fr": "Peinture rupestre de tricératops",
+    "nom_en": "Triceratops Cave Painting"
+   },
+   "paleocave:cave_painting_tyrannosaurus": {
+    "nombre": 5,
+    "nom_fr": "Peinture rupestre de tyrannosaure",
+    "nom_en": "Tyrannosaurus Cave Painting"
+   }
+  },
+  "noeuds": [
+   {
+    "name": "paleocave:ambersol_light",
+    "nombre": 322509,
+    "nom_fr": "Lumière d'ambersol",
+    "icone": "paleocave__ambersol_light.png"
+   },
+   {
+    "name": "paleocave:primordial_grass",
+    "nombre": 22018,
+    "nom_fr": "Herbe primordiale",
+    "icone": "paleocave__primordial_grass.png"
+   },
+   {
+    "name": "paleocave:ambersol_glow_11",
+    "nombre": 21797,
+    "nom_fr": "Lueur d'ambersol",
+    "icone": "paleocave__ambersol_glow_11.png"
+   },
+   {
+    "name": "paleocave:ambersol_glow_10",
+    "nombre": 20172,
+    "nom_fr": "Lueur d'ambersol",
+    "icone": "paleocave__ambersol_glow_10.png"
+   },
+   {
+    "name": "paleocave:ambersol_glow_12",
+    "nombre": 17728,
+    "nom_fr": "Lueur d'ambersol",
+    "icone": "paleocave__ambersol_glow_12.png"
+   },
+   {
+    "name": "paleocave:ambersol_glow_9",
+    "nombre": 16147,
+    "nom_fr": "Lueur d'ambersol",
+    "icone": "paleocave__ambersol_glow_9.png"
+   },
+   {
+    "name": "paleocave:archaic_vine",
+    "nombre": 13318,
+    "nom_fr": "Vigne archaïque",
+    "icone": "paleocave__archaic_vine.png"
+   },
+   {
+    "name": "paleocave:ambersol_beam",
+    "nombre": 10122,
+    "nom_fr": "Rayon d'ambersol",
+    "icone": "paleocave__ambersol_beam.png"
+   },
+   {
+    "name": "paleocave:ambersol_glow_13",
+    "nombre": 9856,
+    "nom_fr": "Lueur d'ambersol",
+    "icone": "paleocave__ambersol_glow_13.png"
+   },
+   {
+    "name": "paleocave:amber",
+    "nombre": 9702,
+    "nom_fr": "Ambre",
+    "icone": "paleocave__amber.png"
+   },
+   {
+    "name": "paleocave:archaic_vine_end",
+    "nombre": 3033,
+    "nom_fr": "Vigne archaïque",
+    "icone": "paleocave__archaic_vine_end.png"
+   },
+   {
+    "name": "paleocave:ambersol",
+    "nombre": 147,
+    "nom_fr": "Ambersol",
+    "icone": "paleocave__ambersol.png"
+   },
+   {
+    "name": "paleocave:stair_bone",
+    "nombre": 44,
+    "nom_fr": "Escaliers en Os",
+    "icone": "paleocave__stair_bone.png"
+   },
+   {
+    "name": "paleocave:micro_bone",
+    "nombre": 25,
+    "nom_fr": "Microbloc en Os",
+    "icone": "paleocave__micro_bone.png"
+   },
+   {
+    "name": "paleocave:slab_bone_quarter",
+    "nombre": 16,
+    "nom_fr": "Demi-dalle en Os (4/16)",
+    "icone": "paleocave__slab_bone_quarter.png"
+   },
+   {
+    "name": "paleocave:panel_bone",
+    "nombre": 14,
+    "nom_fr": "Barre en Os",
+    "icone": "paleocave__panel_bone.png"
+   },
+   {
+    "name": "paleocave:slab_bone",
+    "nombre": 10,
+    "nom_fr": "Demi-dalle en Os (8/16)",
+    "icone": "paleocave__slab_bone.png"
+   },
+   {
+    "name": "paleocave:cave_painting_brachiosaurus",
+    "nombre": 6,
+    "nom_fr": "Peinture rupestre de brachiosaure",
+    "icone": "paleocave__cave_painting_brachiosaurus.png"
+   },
+   {
+    "name": "paleocave:cave_painting_mosasaurus",
+    "nombre": 5,
+    "nom_fr": "Peinture rupestre de mosasaure",
+    "icone": "paleocave__cave_painting_mosasaurus.png"
+   },
+   {
+    "name": "paleocave:cave_painting_triceratops",
+    "nombre": 5,
+    "nom_fr": "Peinture rupestre de tricératops",
+    "icone": "paleocave__cave_painting_triceratops.png"
+   },
+   {
+    "name": "paleocave:cave_painting_tyrannosaurus",
+    "nombre": 5,
+    "nom_fr": "Peinture rupestre de tyrannosaure",
+    "icone": "paleocave__cave_painting_tyrannosaurus.png"
+   }
+  ]
+ },
+ "creatures": [
+  {
+   "name": "paleotest:velociraptor",
+   "nom_fr": "Vélociraptor",
+   "nom_en": "Velociraptor",
+   "pv": 22,
+   "degats": 3,
+   "portee": 2,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 18,
+     "walk": 1
+    },
+    "distance": 4.4,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 0,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__velociraptor.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 5,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_velociraptor_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 3,
+    "groupe": [
+     2,
+     3
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 9
+  },
+  {
+   "name": "paleotest:stegosaurus",
+   "nom_fr": "Stégosaure",
+   "nom_en": "Stegosaurus",
+   "pv": 62,
+   "degats": 12,
+   "portee": 5,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "flowers:tulip",
+    "etat": {
+     "food": 0,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__stegosaurus.png",
+   "aliments": [
+    {
+     "name": "default:grass_3",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_3.png"
+    },
+    {
+     "name": "default:grass_5",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_5.png"
+    },
+    {
+     "name": "default:dry_grass_2",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_2.png"
+    },
+    {
+     "name": "default:dry_grass_3",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_3.png"
+    },
+    {
+     "name": "default:dry_grass_4",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_4.png"
+    },
+    {
+     "name": "default:dry_grass_5",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_5.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 15,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "plantes",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_stegosaurus_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 4,
+    "groupe": [
+     1,
+     2
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 11
+  },
+  {
+   "name": "paleotest:triceratops",
+   "nom_fr": "Tricératops",
+   "nom_en": "Triceratops",
+   "pv": 64,
+   "degats": 12,
+   "portee": 6,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "flowers:tulip",
+    "etat": {
+     "food": 0,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__triceratops.png",
+   "aliments": [
+    {
+     "name": "default:grass_3",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_3.png"
+    },
+    {
+     "name": "default:grass_5",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_5.png"
+    },
+    {
+     "name": "default:dry_grass_2",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_2.png"
+    },
+    {
+     "name": "default:dry_grass_3",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_3.png"
+    },
+    {
+     "name": "default:dry_grass_4",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_4.png"
+    },
+    {
+     "name": "default:dry_grass_5",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_5.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 15,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "plantes",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_triceratops_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 4,
+    "groupe": [
+     1,
+     3
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 13
+  },
+  {
+   "name": "paleotest:carnotaurus",
+   "nom_fr": "Carnotaure",
+   "nom_en": "Carnotaurus",
+   "pv": 46,
+   "degats": 8,
+   "portee": 3,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 4,
+     "walk": 16
+    },
+    "distance": 6.8,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 0,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__carnotaurus.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 15,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_carnotaurus_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 2,
+    "groupe": [
+     1,
+     1
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 4
+  },
+  {
+   "name": "paleotest:tyrannosaurus",
+   "nom_fr": "Tyrannosaure",
+   "nom_en": "Tyrannosaurus",
+   "pv": 82,
+   "degats": 16,
+   "portee": 5,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 15,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__tyrannosaurus.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 25,
+    "apprivoisable_en_nourrissant": "non",
+    "empreinte": true,
+    "naissance": "œuf",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_tyrannosaurus_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 1,
+    "groupe": [
+     1,
+     1
+    ],
+    "max": 1
+   },
+   "placees_dans_la_zone_relevee": 0
+  },
+  {
+   "name": "paleotest:brachiosaurus",
+   "nom_fr": "Brachiosaure",
+   "nom_en": "Brachiosaurus",
+   "pv": 200,
+   "degats": 100,
+   "portee": 6,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleocave:archaic_vine_end",
+    "etat": {
+     "food": 20,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__brachiosaurus.png",
+   "aliments": [
+    {
+     "name": "farming:kiwi_leaves",
+     "nom_fr": "Kiwi Leaves",
+     "nom_en": "Kiwi Leaves",
+     "icone": "farming__kiwi_leaves.png"
+    },
+    {
+     "name": "default:jungleleaves",
+     "nom_fr": "Feuilles d'arbre de la jungle",
+     "nom_en": "Jungle Tree Leaves",
+     "icone": "default__jungleleaves.png"
+    },
+    {
+     "name": "ethereal:bananaleaves",
+     "nom_fr": "Feuilles de banane",
+     "nom_en": "Banana Leaves",
+     "icone": "ethereal__bananaleaves.png"
+    },
+    {
+     "name": "everness:palm_leaves",
+     "nom_fr": "Palm Tree Leaves",
+     "nom_en": "Palm Tree Leaves",
+     "icone": "everness__palm_leaves.png"
+    },
+    {
+     "name": "everness:mese_leaves",
+     "nom_fr": "Mese Tree Leaves",
+     "nom_en": "Mese Tree Leaves",
+     "icone": "everness__mese_leaves.png"
+    },
+    {
+     "name": "everness:baobab_leaves",
+     "nom_fr": "Feuilles de Baobab",
+     "nom_en": "Baobab Tree Leaves",
+     "icone": "everness__baobab_leaves.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 4,
+     "max": 6,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 25,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "feuillages",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_brachiosaurus_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 1,
+    "groupe": [
+     1,
+     2
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 0
+  },
+  {
+   "name": "paleotest:sarcosuchus",
+   "nom_fr": "Sarcosuchus",
+   "nom_en": "Sarcosuchus",
+   "pv": 70,
+   "degats": 12,
+   "portee": 4,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 16,
+     "walk": 3
+    },
+    "distance": 4.3,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 15,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__sarcosuchus.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:reptile_meat_raw",
+     "nom_fr": "Viande de reptile crue",
+     "nom_en": "Raw Reptile Meat",
+     "icone": "paleotest__reptile_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 25,
+    "apprivoisable_en_nourrissant": "non",
+    "empreinte": true,
+    "naissance": "œuf",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_sarcosuchus_fg_male.png",
+   "apparition": {
+    "milieu": "rivages",
+    "poids": 8,
+    "groupe": [
+     1,
+     2
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 11
+  },
+  {
+   "name": "paleotest:spinosaurus",
+   "nom_fr": "Spinosaure",
+   "nom_en": "Spinosaurus",
+   "pv": 86,
+   "degats": 10,
+   "portee": 5,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_cooked",
+    "etat": {
+     "food": 15,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__spinosaurus.png",
+   "aliments": [
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:mammal_meat_cooked",
+     "nom_fr": "Viande de mammifère cuite",
+     "nom_en": "Cooked Mammal Meat",
+     "icone": "paleotest__mammal_meat_cooked.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:dinosaur_meat_raw",
+     "nom_fr": "Viande de dinosaure crue",
+     "nom_en": "Raw Dinosaur Meat",
+     "icone": "paleotest__dinosaur_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 25,
+    "apprivoisable_en_nourrissant": "non",
+    "empreinte": true,
+    "naissance": "œuf",
+    "regime": "poisson",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_spinosaurus_fg_male.png",
+   "apparition": {
+    "milieu": "rivages",
+    "poids": 5,
+    "groupe": [
+     1,
+     1
+    ],
+    "max": 1
+   },
+   "placees_dans_la_zone_relevee": 5
+  },
+  {
+   "name": "paleotest:plesiosaurus",
+   "nom_fr": "Plésiosaure",
+   "nom_en": "Plesiosaurus",
+   "pv": 30,
+   "degats": 2,
+   "portee": 5,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "default:water_source",
+   "comportement_simule": {
+    "animations": {
+     "run": 20
+    },
+    "distance": 57.7,
+    "duree": 20,
+    "hauteur_max": 4.3,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_cooked",
+    "etat": {
+     "food": 5,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__plesiosaurus.png",
+   "aliments": [
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:mammal_meat_cooked",
+     "nom_fr": "Viande de mammifère cuite",
+     "nom_en": "Cooked Mammal Meat",
+     "icone": "paleotest__mammal_meat_cooked.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:reptile_meat_raw",
+     "nom_fr": "Viande de reptile crue",
+     "nom_en": "Raw Reptile Meat",
+     "icone": "paleotest__reptile_meat_raw.png",
+     "min": 1,
+     "max": 2,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "non",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "poisson",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_plesiosaurus_fg_male.png",
+   "apparition": {
+    "milieu": "mers profondes",
+    "poids": 4,
+    "groupe": [
+     2,
+     3
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 7
+  },
+  {
+   "name": "paleotest:dunkleosteus",
+   "nom_fr": "Dunkleosteus",
+   "nom_en": "Dunkleosteus",
+   "pv": 45,
+   "degats": 6,
+   "portee": 3,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "default:water_source",
+   "comportement_simule": {
+    "animations": {
+     "run": 20
+    },
+    "distance": 7.7,
+    "duree": 20,
+    "hauteur_max": 4.5,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_cooked",
+    "etat": {
+     "food": 0,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__dunkleosteus.png",
+   "aliments": [
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:mammal_meat_cooked",
+     "nom_fr": "Viande de mammifère cuite",
+     "nom_en": "Cooked Mammal Meat",
+     "icone": "paleotest__mammal_meat_cooked.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:fish_meat_raw",
+     "nom_fr": "Chair de poisson crue",
+     "nom_en": "Raw Fish Meat",
+     "icone": "paleotest__fish_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "non",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "poisson",
+    "defend_son_maitre": false
+   },
+   "dessin": null,
+   "apparition": {
+    "milieu": "mers profondes",
+    "poids": 3,
+    "groupe": [
+     1,
+     2
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 5
+  },
+  {
+   "name": "paleotest:mosasaurus",
+   "nom_fr": "Mosasaure",
+   "nom_en": "Mosasaurus",
+   "pv": 70,
+   "degats": 18,
+   "portee": 6,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "default:water_source",
+   "comportement_simule": {
+    "animations": {
+     "run": 20
+    },
+    "distance": 58.6,
+    "duree": 20,
+    "hauteur_max": 1.9,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 20,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__mosasaurus.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:reptile_meat_raw",
+     "nom_fr": "Viande de reptile crue",
+     "nom_en": "Raw Reptile Meat",
+     "icone": "paleotest__reptile_meat_raw.png",
+     "min": 3,
+     "max": 5,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 25,
+    "apprivoisable_en_nourrissant": "non",
+    "empreinte": true,
+    "naissance": "vivante",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_mosasaurus_fg_male.png",
+   "apparition": {
+    "milieu": "mers profondes",
+    "poids": 1,
+    "groupe": [
+     1,
+     1
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 1
+  },
+  {
+   "name": "paleotest:pteranodon",
+   "nom_fr": "Ptéranodon",
+   "nom_en": "Pteranodon",
+   "pv": 16,
+   "degats": 1,
+   "portee": 2,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "air",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 15,
+     "walk": 4
+    },
+    "distance": 5.3,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_cooked",
+    "etat": {
+     "food": 5,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__pteranodon.png",
+   "aliments": [
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "nom_en": "Cooked Reptile Meat",
+     "icone": "paleotest__reptile_meat_cooked.png"
+    },
+    {
+     "name": "paleotest:mammal_meat_cooked",
+     "nom_fr": "Viande de mammifère cuite",
+     "nom_en": "Cooked Mammal Meat",
+     "icone": "paleotest__mammal_meat_cooked.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:reptile_meat_raw",
+     "nom_fr": "Viande de reptile crue",
+     "nom_en": "Raw Reptile Meat",
+     "icone": "paleotest__reptile_meat_raw.png",
+     "min": 1,
+     "max": 1,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "poisson",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_pteranodon_fg_male.png",
+   "apparition": {
+    "milieu": "sous les hauts plafonds",
+    "poids": 3,
+    "groupe": [
+     2,
+     3
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 8
+  },
+  {
+   "name": "paleotest:quetzalcoatlus",
+   "nom_fr": "Quetzalcoatlus",
+   "nom_en": "Quetzalcoatlus",
+   "pv": 52,
+   "degats": 8,
+   "portee": 6,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "air",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "fly": 1,
+     "stand": 16,
+     "walk": 2
+    },
+    "distance": 8.4,
+    "duree": 20,
+    "hauteur_max": 1.8,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 10,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__quetzalcoatlus.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:reptile_meat_raw",
+     "nom_fr": "Viande de reptile crue",
+     "nom_en": "Raw Reptile Meat",
+     "icone": "paleotest__reptile_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 20,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "œuf",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_quetzalcoatlus_fg_male.png",
+   "apparition": {
+    "milieu": "sous les hauts plafonds",
+    "poids": 2,
+    "groupe": [
+     1,
+     1
+    ],
+    "max": 1
+   },
+   "placees_dans_la_zone_relevee": 1
+  },
+  {
+   "name": "paleotest:mammoth",
+   "nom_fr": "Mammouth",
+   "nom_en": "Mammoth",
+   "pv": 62,
+   "degats": 12,
+   "portee": 6,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "flowers:tulip",
+    "etat": {
+     "food": 10,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__mammoth.png",
+   "aliments": [
+    {
+     "name": "default:grass_3",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_3.png"
+    },
+    {
+     "name": "default:grass_5",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_5.png"
+    },
+    {
+     "name": "default:dry_grass_2",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_2.png"
+    },
+    {
+     "name": "default:dry_grass_3",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_3.png"
+    },
+    {
+     "name": "default:dry_grass_4",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_4.png"
+    },
+    {
+     "name": "default:dry_grass_5",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_5.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:mammal_meat_raw",
+     "nom_fr": "Viande de mammifère crue",
+     "nom_en": "Raw Mammal Meat",
+     "icone": "paleotest__mammal_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 15,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "plantes",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_mammoth_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 2,
+    "groupe": [
+     2,
+     3
+    ],
+    "max": 4
+   },
+   "placees_dans_la_zone_relevee": 11
+  },
+  {
+   "name": "paleotest:elasmotherium",
+   "nom_fr": "Élasmothérium",
+   "nom_en": "Elasmotherium",
+   "pv": 58,
+   "degats": 12,
+   "portee": 6,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 20
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "flowers:tulip",
+    "etat": {
+     "food": 10,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__elasmotherium.png",
+   "aliments": [
+    {
+     "name": "default:grass_3",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_3.png"
+    },
+    {
+     "name": "default:grass_5",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_5.png"
+    },
+    {
+     "name": "default:dry_grass_2",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_2.png"
+    },
+    {
+     "name": "default:dry_grass_3",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_3.png"
+    },
+    {
+     "name": "default:dry_grass_4",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_4.png"
+    },
+    {
+     "name": "default:dry_grass_5",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_5.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:mammal_meat_raw",
+     "nom_fr": "Viande de mammifère crue",
+     "nom_en": "Raw Mammal Meat",
+     "icone": "paleotest__mammal_meat_raw.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 15,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "plantes",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_elasmotherium_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 1,
+    "groupe": [
+     1,
+     2
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 1
+  },
+  {
+   "name": "paleotest:procoptodon",
+   "nom_fr": "Procoptodon",
+   "nom_en": "Procoptodon",
+   "pv": 38,
+   "degats": 5,
+   "portee": 4,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 15,
+     "walk": 4
+    },
+    "distance": 6.9,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "flowers:tulip",
+    "etat": {
+     "food": 5,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__procoptodon.png",
+   "aliments": [
+    {
+     "name": "default:grass_3",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_3.png"
+    },
+    {
+     "name": "default:grass_5",
+     "nom_fr": "Herbe",
+     "nom_en": "Grass",
+     "icone": "default__grass_5.png"
+    },
+    {
+     "name": "default:dry_grass_2",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_2.png"
+    },
+    {
+     "name": "default:dry_grass_3",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_3.png"
+    },
+    {
+     "name": "default:dry_grass_4",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_4.png"
+    },
+    {
+     "name": "default:dry_grass_5",
+     "nom_fr": "Herbe de la savane",
+     "nom_en": "Savanna Grass",
+     "icone": "default__dry_grass_5.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:mammal_meat_raw",
+     "nom_fr": "Viande de mammifère crue",
+     "nom_en": "Raw Mammal Meat",
+     "icone": "paleotest__mammal_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "plantes",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_procoptodon_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 2,
+    "groupe": [
+     1,
+     3
+    ],
+    "max": null
+   },
+   "placees_dans_la_zone_relevee": 2
+  },
+  {
+   "name": "paleotest:dire_wolf",
+   "nom_fr": "Loup sinistre",
+   "nom_en": "Dire_wolf",
+   "pv": 32,
+   "degats": 4,
+   "portee": 3,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 15,
+     "walk": 4
+    },
+    "distance": 6.9,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 5,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__dire_wolf.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:mammal_meat_raw",
+     "nom_fr": "Viande de mammifère crue",
+     "nom_en": "Raw Mammal Meat",
+     "icone": "paleotest__mammal_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": null,
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 1,
+    "groupe": [
+     2,
+     4
+    ],
+    "max": 4
+   },
+   "placees_dans_la_zone_relevee": 6
+  },
+  {
+   "name": "paleotest:smilodon",
+   "nom_fr": "Smilodon",
+   "nom_en": "Smilodon",
+   "pv": 37,
+   "degats": 6,
+   "portee": 3,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 17,
+     "walk": 2
+    },
+    "distance": 5.2,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 5,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__smilodon.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:mammal_meat_raw",
+     "nom_fr": "Viande de mammifère crue",
+     "nom_en": "Raw Mammal Meat",
+     "icone": "paleotest__mammal_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_smilodon_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 1,
+    "groupe": [
+     1,
+     2
+    ],
+    "max": 2
+   },
+   "placees_dans_la_zone_relevee": 3
+  },
+  {
+   "name": "paleotest:thylacoleo",
+   "nom_fr": "Thylacoléo",
+   "nom_en": "Thylacoleo",
+   "pv": 32,
+   "degats": 6,
+   "portee": 5,
+   "passif": null,
+   "type": null,
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "1-1": 1,
+     "stand": 17,
+     "walk": 2
+    },
+    "distance": 5.9,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 10,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "paleotest:dinosaur_meat_raw",
+    "etat": {
+     "food": 5,
+     "hp": 10,
+     "tamed": false
+    },
+    "repas": 20
+   },
+   "portrait": "paleotest__thylacoleo.png",
+   "aliments": [
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meat_raw",
+     "nom_fr": "Viande crue",
+     "nom_en": "Raw Meat",
+     "icone": "mobs__meat_raw.png"
+    },
+    {
+     "name": "mobs:meatblock_raw",
+     "nom_fr": "Raw Meat Block",
+     "nom_en": "Raw Meat Block",
+     "icone": "mobs__meatblock_raw.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "paleotest:mammal_meat_raw",
+     "nom_fr": "Viande de mammifère crue",
+     "nom_en": "Raw Mammal Meat",
+     "icone": "paleotest__mammal_meat_raw.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "repas_pour_apprivoiser": 10,
+    "apprivoisable_en_nourrissant": "petits seulement",
+    "empreinte": false,
+    "naissance": "vivante",
+    "regime": "viande",
+    "defend_son_maitre": true
+   },
+   "dessin": "paleotest_thylacoleo_fg_male.png",
+   "apparition": {
+    "milieu": "terre ferme",
+    "poids": 1,
+    "groupe": [
+     1,
+     1
+    ],
+    "max": 2
+   },
+   "placees_dans_la_zone_relevee": 2
+  }
+ ],
+ "coffres": {
+  "ruines": {
+   "coffres": 500,
+   "objets": [
+    {
+     "max": 5,
+     "min": 2,
+     "moyenne": 3.5,
+     "name": "paleotest:dinosaur_meat_cooked",
+     "nom_fr": "Viande de dinosaure cuite",
+     "presence": 60.8,
+     "icone": "paleotest__dinosaur_meat_cooked.png",
+     "nom_en": "Cooked Dinosaur Meat"
+    },
+    {
+     "max": 12,
+     "min": 4,
+     "moyenne": 8.2,
+     "name": "default:torch",
+     "nom_fr": "Torche",
+     "presence": 51.6,
+     "icone": "default__torch.png",
+     "nom_en": "Torch"
+    },
+    {
+     "max": 8,
+     "min": 3,
+     "moyenne": 5.5,
+     "name": "default:coal_lump",
+     "nom_fr": "Morceau de charbon",
+     "presence": 45.8,
+     "icone": "default__coal_lump.png",
+     "nom_en": "Coal Lump"
+    },
+    {
+     "max": 5,
+     "min": 2,
+     "moyenne": 3.6,
+     "name": "paleocave:amber",
+     "nom_fr": "Ambre",
+     "presence": 45.8,
+     "icone": "paleocave__amber.png",
+     "nom_en": "Amber"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "default:flint",
+     "nom_fr": "Silex",
+     "presence": 32.2,
+     "icone": "default__flint.png",
+     "nom_en": "Flint"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 1.9,
+     "name": "paleotest:seeds_cycad",
+     "nom_fr": "Graines de cycas",
+     "presence": 32,
+     "icone": "paleotest__seeds_cycad.png",
+     "nom_en": "Cycad Seeds"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 2.5,
+     "name": "paleotest:reptile_meat_cooked",
+     "nom_fr": "Viande de reptile cuite",
+     "presence": 27,
+     "icone": "paleotest__reptile_meat_cooked.png",
+     "nom_en": "Cooked Reptile Meat"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_spinosaurus",
+     "nom_fr": "Œuf de spinosaure",
+     "presence": 23.6,
+     "icone": "paleotest__egg_spinosaurus.png",
+     "nom_en": "Spinosaurus Egg"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.1,
+     "name": "paleotest:seeds_horsetail",
+     "nom_fr": "Spores de prêle",
+     "presence": 23.6,
+     "icone": "paleotest__seeds_horsetail.png",
+     "nom_en": "Horsetail Spores"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_sarcosuchus",
+     "nom_fr": "Œuf de sarcosuchus",
+     "presence": 23.4,
+     "icone": "paleotest__egg_sarcosuchus.png",
+     "nom_en": "Sarcosuchus Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_quetzalcoatlus",
+     "nom_fr": "Œuf de quetzalcoatlus",
+     "presence": 23.2,
+     "icone": "paleotest__egg_quetzalcoatlus.png",
+     "nom_en": "Quetzalcoatlus Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_triceratops",
+     "nom_fr": "Œuf de tricératops",
+     "presence": 22.6,
+     "icone": "paleotest__egg_triceratops.png",
+     "nom_en": "Triceratops Egg"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 2.5,
+     "name": "paleotest:mammal_meat_cooked",
+     "nom_fr": "Viande de mammifère cuite",
+     "presence": 22.6,
+     "icone": "paleotest__mammal_meat_cooked.png",
+     "nom_en": "Cooked Mammal Meat"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_velociraptor",
+     "nom_fr": "Œuf de vélociraptor",
+     "presence": 22.4,
+     "icone": "paleotest__egg_velociraptor.png",
+     "nom_en": "Velociraptor Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_tyrannosaurus",
+     "nom_fr": "Œuf de tyrannosaure",
+     "presence": 22.2,
+     "icone": "paleotest__egg_tyrannosaurus.png",
+     "nom_en": "Tyrannosaurus Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:egg_brachiosaurus",
+     "nom_fr": "Œuf de brachiosaure",
+     "presence": 20.4,
+     "icone": "paleotest__egg_brachiosaurus.png",
+     "nom_en": "Brachiosaurus Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_carnotaurus",
+     "nom_fr": "Œuf de carnotaure",
+     "presence": 20.2,
+     "icone": "paleotest__egg_carnotaurus.png",
+     "nom_en": "Carnotaurus Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_pteranodon",
+     "nom_fr": "Œuf de ptéranodon",
+     "presence": 20,
+     "icone": "paleotest__egg_pteranodon.png",
+     "nom_en": "Pteranodon Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:egg_stegosaurus",
+     "nom_fr": "Œuf de stégosaure",
+     "presence": 19,
+     "icone": "paleotest__egg_stegosaurus.png",
+     "nom_en": "Stegosaurus Egg"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:sword_stone",
+     "nom_fr": "Épée en pierre",
+     "presence": 16,
+     "icone": "default__sword_stone.png",
+     "nom_en": "Stone Sword"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 4.1,
+     "name": "everness:bone",
+     "nom_fr": "Os",
+     "presence": 14.4,
+     "icone": "everness__bone.png",
+     "nom_en": "Bone"
+    },
+    {
+     "max": 8,
+     "min": 3,
+     "moyenne": 5.7,
+     "name": "default:steel_ingot",
+     "nom_fr": "Lingot d'acier",
+     "presence": 11,
+     "icone": "default__steel_ingot.png",
+     "nom_en": "Steel Ingot"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 1.9,
+     "name": "paleotest:fossil",
+     "nom_fr": "Fossile",
+     "presence": 11,
+     "icone": "paleotest__fossil.png",
+     "nom_en": "Fossil"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 4.1,
+     "name": "default:bronze_ingot",
+     "nom_fr": "Lingot de bronze",
+     "presence": 9,
+     "icone": "default__bronze_ingot.png",
+     "nom_en": "Bronze Ingot"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "paleotest:plant_fossil",
+     "nom_fr": "Fossile végétal",
+     "presence": 8.2,
+     "icone": "paleotest__plant_fossil.png",
+     "nom_en": "Plant Fossil"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "default:mese_crystal",
+     "nom_fr": "Cristal de Mese",
+     "presence": 8,
+     "icone": "default__mese_crystal.png",
+     "nom_en": "Mese Crystal"
+    },
+    {
+     "max": 5,
+     "min": 2,
+     "moyenne": 3.8,
+     "name": "default:gold_ingot",
+     "nom_fr": "Lingot d'or",
+     "presence": 7,
+     "icone": "default__gold_ingot.png",
+     "nom_en": "Gold Ingot"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:whip",
+     "nom_fr": "Fouet",
+     "presence": 6.8,
+     "icone": "paleotest__whip.png",
+     "nom_en": "Whip"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:sword_steel",
+     "nom_fr": "Épée en acier",
+     "presence": 6.4,
+     "icone": "default__sword_steel.png",
+     "nom_en": "Steel Sword"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:sword_bronze",
+     "nom_fr": "Épée en bronze",
+     "presence": 6.2,
+     "icone": "default__sword_bronze.png",
+     "nom_en": "Bronze Sword"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "paleotest:ancient_bones",
+     "nom_fr": "Os anciens",
+     "presence": 5.8,
+     "icone": "paleotest__ancient_bones.png",
+     "nom_en": "Ancient Bones"
+    },
+    {
+     "max": 4,
+     "min": 2,
+     "moyenne": 3,
+     "name": "paleocave:ambersol",
+     "nom_fr": "Ambersol",
+     "presence": 5.8,
+     "icone": "paleocave__ambersol.png",
+     "nom_en": "Ambersol"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:field_guide",
+     "nom_fr": "Guide de terrain préhistorique",
+     "presence": 5.6,
+     "icone": "paleotest__field_guide.png",
+     "nom_en": "Prehistoric Field Guide"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:dna_cultivator",
+     "nom_fr": "Cultivateur d'ADN",
+     "presence": 5.2,
+     "icone": "paleotest__dna_cultivator.png",
+     "nom_en": "DNA Cultivator"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "default:diamond",
+     "nom_fr": "Diamant",
+     "presence": 5.2,
+     "icone": "default__diamond.png",
+     "nom_en": "Diamond"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "paleotest:fossilized_horsetail_spores",
+     "nom_fr": "Spores de prêle fossilisées",
+     "presence": 4.8,
+     "icone": "paleotest__fossilized_horsetail_spores.png",
+     "nom_en": "Fossilized Horsetail Spores"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:pick_steel",
+     "nom_fr": "Pioche en acier",
+     "presence": 4.8,
+     "icone": "default__pick_steel.png",
+     "nom_en": "Steel Pickaxe"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 4.3,
+     "name": "default:obsidian_shard",
+     "nom_fr": "Tesson d'obsidienne",
+     "presence": 4.6,
+     "icone": "default__obsidian_shard.png",
+     "nom_en": "Obsidian Shard"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "paleotest:dna_pteranodon",
+     "nom_fr": "ADN de ptéranodon",
+     "presence": 4.4,
+     "icone": "paleotest__dna_pteranodon.png",
+     "nom_en": "Pteranodon DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:pursuit_ball",
+     "nom_fr": "Balle de poursuite",
+     "presence": 4.2,
+     "icone": "paleotest__pursuit_ball.png",
+     "nom_en": "Pursuit Ball"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "paleotest:fossil_analyzer",
+     "nom_fr": "Analyseur de fossiles",
+     "presence": 4,
+     "icone": "paleotest__fossil_analyzer.png",
+     "nom_en": "Fossil Analyzer"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "paleotest:dna_carnotaurus",
+     "nom_fr": "ADN de carnotaure",
+     "presence": 3.8,
+     "icone": "paleotest__dna_carnotaurus.png",
+     "nom_en": "Carnotaurus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "paleotest:dna_dire_wolf",
+     "nom_fr": "ADN de loup sinistre",
+     "presence": 3.8,
+     "icone": "paleotest__dna_dire_wolf.png",
+     "nom_en": "Dire Wolf DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "paleotest:dna_velociraptor",
+     "nom_fr": "ADN de vélociraptor",
+     "presence": 3.8,
+     "icone": "paleotest__dna_velociraptor.png",
+     "nom_en": "Velociraptor DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "paleotest:dna_elasmotherium",
+     "nom_fr": "ADN d'élasmothérium",
+     "presence": 3.8,
+     "icone": "paleotest__dna_elasmotherium.png",
+     "nom_en": "Elasmotherium DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1.1,
+     "name": "default:sword_diamond",
+     "nom_fr": "Épée en diamant",
+     "presence": 3.6,
+     "icone": "default__sword_diamond.png",
+     "nom_en": "Diamond Sword"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.4,
+     "name": "paleotest:dna_triceratops",
+     "nom_fr": "ADN de tricératops",
+     "presence": 3.6,
+     "icone": "paleotest__dna_triceratops.png",
+     "nom_en": "Triceratops DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "paleotest:dna_sarcosuchus",
+     "nom_fr": "ADN de sarcosuchus",
+     "presence": 3.6,
+     "icone": "paleotest__dna_sarcosuchus.png",
+     "nom_en": "Sarcosuchus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "paleotest:dna_smilodon",
+     "nom_fr": "ADN de smilodon",
+     "presence": 3.4,
+     "icone": "paleotest__dna_smilodon.png",
+     "nom_en": "Smilodon DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:syringe_dire_wolf",
+     "nom_fr": "Seringue de loup sinistre",
+     "presence": 3.4,
+     "icone": "paleotest__syringe_dire_wolf.png",
+     "nom_en": "Dire Wolf Syringe"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "paleotest:dna_spinosaurus",
+     "nom_fr": "ADN de spinosaure",
+     "presence": 3.4,
+     "icone": "paleotest__dna_spinosaurus.png",
+     "nom_en": "Spinosaurus DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:syringe_smilodon",
+     "nom_fr": "Seringue de smilodon",
+     "presence": 3.4,
+     "icone": "paleotest__syringe_smilodon.png",
+     "nom_en": "Smilodon Syringe"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.3,
+     "name": "paleotest:dna_stegosaurus",
+     "nom_fr": "ADN de stégosaure",
+     "presence": 3.4,
+     "icone": "paleotest__dna_stegosaurus.png",
+     "nom_en": "Stegosaurus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.7,
+     "name": "paleotest:fossilized_cycad_seeds",
+     "nom_fr": "Graines de cycas fossilisées",
+     "presence": 3.2,
+     "icone": "paleotest__fossilized_cycad_seeds.png",
+     "nom_en": "Fossilized Cycad Seeds"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.4,
+     "name": "paleotest:dna_thylacoleo",
+     "nom_fr": "ADN de thylacoléo",
+     "presence": 3.2,
+     "icone": "paleotest__dna_thylacoleo.png",
+     "nom_en": "Thylacoleo DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.3,
+     "name": "paleotest:dna_mosasaurus",
+     "nom_fr": "ADN de mosasaure",
+     "presence": 3.2,
+     "icone": "paleotest__dna_mosasaurus.png",
+     "nom_en": "Mosasaurus DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:metasequoia_sapling_petrified",
+     "nom_fr": "Pousse de métaséquoia pétrifiée",
+     "presence": 3,
+     "icone": "paleotest__metasequoia_sapling_petrified.png",
+     "nom_en": "Petrified Metasequoia Sapling"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:syringe_elasmotherium",
+     "nom_fr": "Seringue d'élasmothérium",
+     "presence": 3,
+     "icone": "paleotest__syringe_elasmotherium.png",
+     "nom_en": "Elasmotherium Syringe"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:syringe_procoptodon",
+     "nom_fr": "Seringue de procoptodon",
+     "presence": 3,
+     "icone": "paleotest__syringe_procoptodon.png",
+     "nom_en": "Procoptodon Syringe"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.4,
+     "name": "paleotest:dna_brachiosaurus",
+     "nom_fr": "ADN de brachiosaure",
+     "presence": 2.8,
+     "icone": "paleotest__dna_brachiosaurus.png",
+     "nom_en": "Brachiosaurus DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:sac_plesiosaurus",
+     "nom_fr": "Sac embryonnaire de plésiosaure",
+     "presence": 2.8,
+     "icone": "paleotest__sac_plesiosaurus.png",
+     "nom_en": "Plesiosaurus Embryonic Sac"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:sword_mese",
+     "nom_fr": "Épée en Mese",
+     "presence": 2.8,
+     "icone": "default__sword_mese.png",
+     "nom_en": "Mese Sword"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:sac_mosasaurus",
+     "nom_fr": "Sac embryonnaire de mosasaure",
+     "presence": 2.8,
+     "icone": "paleotest__sac_mosasaurus.png",
+     "nom_en": "Mosasaurus Embryonic Sac"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "paleotest:dna_procoptodon",
+     "nom_fr": "ADN de procoptodon",
+     "presence": 2.6,
+     "icone": "paleotest__dna_procoptodon.png",
+     "nom_en": "Procoptodon DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "default:goldblock",
+     "nom_fr": "Bloc d'or",
+     "presence": 2.6,
+     "icone": "default__goldblock.png",
+     "nom_en": "Gold Block"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "paleotest:dna_tyrannosaurus",
+     "nom_fr": "ADN de tyrannosaure",
+     "presence": 2.4,
+     "icone": "paleotest__dna_tyrannosaurus.png",
+     "nom_en": "Tyrannosaurus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "paleotest:dna_quetzalcoatlus",
+     "nom_fr": "ADN de quetzalcoatlus",
+     "presence": 2.4,
+     "icone": "paleotest__dna_quetzalcoatlus.png",
+     "nom_en": "Quetzalcoatlus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.3,
+     "name": "paleotest:dna_plesiosaurus",
+     "nom_fr": "ADN de plésiosaure",
+     "presence": 2.4,
+     "icone": "paleotest__dna_plesiosaurus.png",
+     "nom_en": "Plesiosaurus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.4,
+     "name": "paleotest:dna_dunkleosteus",
+     "nom_fr": "ADN de dunkleosteus",
+     "presence": 2.2,
+     "icone": "paleotest__dna_dunkleosteus.png",
+     "nom_en": "Dunkleosteus DNA"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.3,
+     "name": "paleotest:dna_mammoth",
+     "nom_fr": "ADN de mammouth",
+     "presence": 2,
+     "icone": "paleotest__dna_mammoth.png",
+     "nom_en": "Mammoth DNA"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:sac_dunkleosteus",
+     "nom_fr": "Sac embryonnaire de dunkleosteus",
+     "presence": 2,
+     "icone": "paleotest__sac_dunkleosteus.png",
+     "nom_en": "Dunkleosteus Embryonic Sac"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:syringe_mammoth",
+     "nom_fr": "Seringue de mammouth",
+     "presence": 2,
+     "icone": "paleotest__syringe_mammoth.png",
+     "nom_en": "Mammoth Syringe"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "paleotest:syringe_thylacoleo",
+     "nom_fr": "Seringue de thylacoléo",
+     "presence": 1.8,
+     "icone": "paleotest__syringe_thylacoleo.png",
+     "nom_en": "Thylacoleo Syringe"
+    }
+   ],
+   "piles_moyennes": 8.4
+  }
+ },
+ "blocs": [
+  {
+   "name": "paleocave:limestone_brick",
+   "nom_fr": "Briques de calcaire",
+   "nom_en": "Limestone Brick",
+   "icone": "paleocave__limestone_brick.png",
+   "categorie": "Calcaire",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": null,
+   "formes": 50
+  },
+  {
+   "name": "paleocave:limestone",
+   "nom_fr": "Calcaire",
+   "nom_en": "Limestone",
+   "icone": "paleocave__limestone.png",
+   "categorie": "Calcaire",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": null,
+   "formes": 49
+  },
+  {
+   "name": "paleocave:ambersol",
+   "nom_fr": "Ambersol",
+   "nom_en": "Ambersol",
+   "icone": "paleocave__ambersol.png",
+   "categorie": "Ambre et lumière",
+   "lumiere": 14,
+   "mange_pv": null,
+   "observe": 147,
+   "formes": null
+  },
+  {
+   "name": "paleocave:amber",
+   "nom_fr": "Ambre",
+   "nom_en": "Amber",
+   "icone": "paleocave__amber.png",
+   "categorie": "Ambre et lumière",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 9702,
+   "formes": null
+  },
+  {
+   "name": "paleocave:cave_painting_brachiosaurus",
+   "nom_fr": "Peinture rupestre de brachiosaure",
+   "nom_en": "Brachiosaurus Cave Painting",
+   "icone": "paleocave__cave_painting_brachiosaurus.png",
+   "categorie": "Peintures rupestres",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 6,
+   "formes": null
+  },
+  {
+   "name": "paleocave:cave_painting_mosasaurus",
+   "nom_fr": "Peinture rupestre de mosasaure",
+   "nom_en": "Mosasaurus Cave Painting",
+   "icone": "paleocave__cave_painting_mosasaurus.png",
+   "categorie": "Peintures rupestres",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 5,
+   "formes": null
+  },
+  {
+   "name": "paleocave:cave_painting_triceratops",
+   "nom_fr": "Peinture rupestre de tricératops",
+   "nom_en": "Triceratops Cave Painting",
+   "icone": "paleocave__cave_painting_triceratops.png",
+   "categorie": "Peintures rupestres",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 5,
+   "formes": null
+  },
+  {
+   "name": "paleocave:cave_painting_tyrannosaurus",
+   "nom_fr": "Peinture rupestre de tyrannosaure",
+   "nom_en": "Tyrannosaurus Cave Painting",
+   "icone": "paleocave__cave_painting_tyrannosaurus.png",
+   "categorie": "Peintures rupestres",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 5,
+   "formes": null
+  },
+  {
+   "name": "paleocave:primordial_grass",
+   "nom_fr": "Herbe primordiale",
+   "nom_en": "Primordial Grass",
+   "icone": "paleocave__primordial_grass.png",
+   "categorie": "Flore primordiale",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 22018,
+   "formes": null
+  },
+  {
+   "name": "paleocave:archaic_vine",
+   "nom_fr": "Vigne archaïque",
+   "nom_en": "Archaic Vine",
+   "icone": "paleocave__archaic_vine.png",
+   "categorie": "Flore primordiale",
+   "lumiere": null,
+   "mange_pv": null,
+   "observe": 13318,
+   "formes": null
+  }
+ ],
+ "objets": [],
+ "formes": {
+  "limestone_brick": 50,
+  "limestone": 49
+ },
+ "recettes": [
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "paleocave:limestone",
+      "nom_fr": "Calcaire",
+      "nom_en": "Limestone",
+      "icone": "paleocave__limestone.png"
+     },
+     {
+      "name": "paleocave:limestone",
+      "nom_fr": "Calcaire",
+      "nom_en": "Limestone",
+      "icone": "paleocave__limestone.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "paleocave:limestone",
+      "nom_fr": "Calcaire",
+      "nom_en": "Limestone",
+      "icone": "paleocave__limestone.png"
+     },
+     {
+      "name": "paleocave:limestone",
+      "nom_fr": "Calcaire",
+      "nom_en": "Limestone",
+      "icone": "paleocave__limestone.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "paleocave:limestone_brick",
+    "nom_fr": "Briques de calcaire",
+    "nom_en": "Limestone Brick",
+    "icone": "paleocave__limestone_brick.png",
+    "nombre": 4
+   }
+  }
+ ]
+}

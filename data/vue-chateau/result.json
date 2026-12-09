@@ -1,0 +1,17 @@
+{
+	"args" : 
+	{
+		"creatures" : "1",
+		"sortie" : "vue-chateau",
+		"x1" : "-2158",
+		"x2" : "-1748",
+		"y1" : "-1976",
+		"y2" : "-1868",
+		"z1" : "2017",
+		"z2" : "2171"
+	},
+	"duree_s" : 29.199999999999999,
+	"message" : "zone de 411 \u00d7 109 \u00d7 155 export\u00e9e, 35 cr\u00e9atures",
+	"ok" : true,
+	"scenario" : "vue"
+}

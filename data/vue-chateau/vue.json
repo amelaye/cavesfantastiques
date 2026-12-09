@@ -1,0 +1,1002 @@
+{
+	"creatures" : 
+	[
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -2145,
+				"y" : -1945.49,
+				"z" : 2016
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_toasted.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.6499999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -2141,
+				"y" : -1945.49,
+				"z" : 2017
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_classic.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.8100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -2132,
+				"y" : -1945.49,
+				"z" : 2027
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_classic.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.5499999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -2134,
+				"y" : -1945.49,
+				"z" : 2029
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_golden.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.5600000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -2004,
+				"y" : -1945.49,
+				"z" : 2017
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_classic.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.48
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -2005,
+				"y" : -1945.49,
+				"z" : 2019
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_toasted.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -1943,
+				"y" : -1920.49,
+				"z" : 2072
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_toasted.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.4299999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -1947,
+				"y" : -1920.49,
+				"z" : 2069
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_golden.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.96
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -1934,
+				"y" : -1920.49,
+				"z" : 2065
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_toasted.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.7800000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -1928,
+				"y" : -1920.49,
+				"z" : 2068
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_golden.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.3999999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -1934,
+				"y" : -1920.49,
+				"z" : 2073
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_toasted.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.1399999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.01,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.94999999999999996,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_gingerbread_hopper.b3d",
+			"name" : "friandises:gingerbread_hopper",
+			"pos" : 
+			{
+				"x" : -1932,
+				"y" : -1920.49,
+				"z" : 2073
+			},
+			"texture" : "friandises_mob_gingerbread_hopper_toasted.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.2000000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2072,
+				"y" : -1947.8,
+				"z" : 2106
+			},
+			"texture" : "friandises_mob_sweetish_fish_green.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 2.9300000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2072,
+				"y" : -1947.8,
+				"z" : 2058
+			},
+			"texture" : "friandises_mob_sweetish_fish_red.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 5.5800000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2152,
+				"y" : -1947.8,
+				"z" : 2022
+			},
+			"texture" : "friandises_mob_sweetish_fish_blue.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 2.4100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2083,
+				"y" : -1947.8,
+				"z" : 2107
+			},
+			"texture" : "friandises_mob_sweetish_fish_orange.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 0.089999999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2114,
+				"y" : -1947.8,
+				"z" : 2017
+			},
+			"texture" : "friandises_mob_sweetish_fish_yellow.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 3.9500000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2089,
+				"y" : -1947.8,
+				"z" : 2102
+			},
+			"texture" : "friandises_mob_sweetish_fish_green.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 0.029999999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2071,
+				"y" : -1947.8,
+				"z" : 2070
+			},
+			"texture" : "friandises_mob_sweetish_fish_yellow.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 0.95999999999999996
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				0,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "friandises_sweetish_fish.b3d",
+			"name" : "friandises:sweetish_fish",
+			"pos" : 
+			{
+				"x" : -2115,
+				"y" : -1947.8,
+				"z" : 2085
+			},
+			"texture" : "friandises_mob_sweetish_fish_green.png",
+			"visual_size" : 
+			{
+				"x" : 0.5,
+				"y" : 0.5
+			},
+			"yaw" : 3.25
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.01,
+				-0.5,
+				0.5,
+				1.3,
+				0.5
+			],
+			"mesh" : "friandises_gummy_bear.b3d",
+			"name" : "friandises:gummy_bear",
+			"pos" : 
+			{
+				"x" : -2074,
+				"y" : -1945.49,
+				"z" : 2084
+			},
+			"texture" : "friandises_mob_gummy_bear_green.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.1899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.01,
+				-0.5,
+				0.5,
+				1.3,
+				0.5
+			],
+			"mesh" : "friandises_gummy_bear.b3d",
+			"name" : "friandises:gummy_bear",
+			"pos" : 
+			{
+				"x" : -2079,
+				"y" : -1930.49,
+				"z" : 2079
+			},
+			"texture" : "friandises_mob_gummy_bear_yellow.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.27
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.01,
+				-0.5,
+				0.5,
+				1.3,
+				0.5
+			],
+			"mesh" : "friandises_gummy_bear.b3d",
+			"name" : "friandises:gummy_bear",
+			"pos" : 
+			{
+				"x" : -1898,
+				"y" : -1920.49,
+				"z" : 2114
+			},
+			"texture" : "friandises_mob_gummy_bear_green.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.23
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.01,
+				-0.5,
+				0.5,
+				1.3,
+				0.5
+			],
+			"mesh" : "friandises_gummy_bear.b3d",
+			"name" : "friandises:gummy_bear",
+			"pos" : 
+			{
+				"x" : -1900,
+				"y" : -1935.49,
+				"z" : 2101
+			},
+			"texture" : "friandises_mob_gummy_bear_blue.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.8799999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.01,
+				-0.5,
+				0.5,
+				1.3,
+				0.5
+			],
+			"mesh" : "friandises_gummy_bear.b3d",
+			"name" : "friandises:gummy_bear",
+			"pos" : 
+			{
+				"x" : -2002,
+				"y" : -1945.49,
+				"z" : 2079
+			},
+			"texture" : "friandises_mob_gummy_bear_red.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 6.0300000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.01,
+				-0.5,
+				0.5,
+				1.3,
+				0.5
+			],
+			"mesh" : "friandises_gummy_bear.b3d",
+			"name" : "friandises:gummy_bear",
+			"pos" : 
+			{
+				"x" : -1888,
+				"y" : -1911.49,
+				"z" : 2106
+			},
+			"texture" : "friandises_mob_gummy_bear_yellow.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.6899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -2123,
+				"y" : -1945.49,
+				"z" : 2062
+			},
+			"texture" : "friandises_mob_jelly_ring_yellow.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.7200000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -2123,
+				"y" : -1945.49,
+				"z" : 2060
+			},
+			"texture" : "friandises_mob_jelly_ring_pink.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.89000000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -2124,
+				"y" : -1941.49,
+				"z" : 2060
+			},
+			"texture" : "friandises_mob_jelly_ring_blue.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.0800000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -2128,
+				"y" : -1943.49,
+				"z" : 2058
+			},
+			"texture" : "friandises_mob_jelly_ring_pink.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.4699999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -2124,
+				"y" : -1945.49,
+				"z" : 2057
+			},
+			"texture" : "friandises_mob_jelly_ring_blue.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.5899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -2127,
+				"y" : -1942.49,
+				"z" : 2058
+			},
+			"texture" : "friandises_mob_jelly_ring_green.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.02
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -1940,
+				"y" : -1906.49,
+				"z" : 2067
+			},
+			"texture" : "friandises_mob_jelly_ring_pink.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.58999999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -1940,
+				"y" : -1904.49,
+				"z" : 2068
+			},
+			"texture" : "friandises_mob_jelly_ring_red.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.14999999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.45000000000000001,
+				-0.01,
+				-0.45000000000000001,
+				0.45000000000000001,
+				0.34999999999999998,
+				0.45000000000000001
+			],
+			"mesh" : "friandises_jelly_ring.obj",
+			"name" : "friandises:jelly_ring",
+			"pos" : 
+			{
+				"x" : -1941,
+				"y" : -1907.49,
+				"z" : 2065
+			},
+			"texture" : "friandises_mob_jelly_ring_red.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.5800000000000001
+		}
+	],
+	"creatures_posees_par_la_sonde" : true,
+	"names" : 
+	[
+		"default:stone",
+		"default:gravel",
+		"default:stone_with_copper",
+		"default:stone_with_gold",
+		"default:silver_sand",
+		"default:stone_with_coal",
+		"default:stone_with_mese",
+		"default:stone_with_iron",
+		"default:stone_with_diamond",
+		"air",
+		"default:stone_with_tin",
+		"friandises:chocolate_block",
+		"friandises:rock_candy_yellow",
+		"friandises:rock_candy_purple",
+		"friandises:cookie_block",
+		"friandises:rock_candy_orange",
+		"friandises:frosting_chocolate",
+		"friandises:rock_candy_pink",
+		"paleotest:fossil_block",
+		"friandises:cake_layer",
+		"friandises:frosting_vanilla",
+		"friandises:rock_candy_blue",
+		"friandises:rock_candy_green",
+		"friandises:purple_soda_source",
+		"friandises:gingerbread_block",
+		"friandises:chocolate_block_frosted",
+		"friandises:gingerbread_bricks",
+		"friandises:gingerbread_man_spawn",
+		"friandises:peppermint",
+		"friandises:sprinkles",
+		"moreblocks:clean_glass",
+		"friandises:gingerbread_bricks_frosted",
+		"friandises:slope_frosting_vanilla",
+		"friandises:candy_cane_block",
+		"friandises:lollipop_bunch",
+		"friandises:ice_cream_vanilla",
+		"friandises:ice_cream_sweetberry",
+		"friandises:ice_cream_chocolate",
+		"friandises:regalisse_log",
+		"friandises:wafer_block",
+		"friandises:sundrop",
+		"friandises:cavity_light",
+		"friandises:gingerbread_chest_loot",
+		"friandises:regalisse_vine_end",
+		"friandises:regalisse_vine",
+		"friandises:hard_candy_pink",
+		"friandises:chocolate_block_chiseled",
+		"farming:sugar_cube",
+		"friandises:hard_candy_purple",
+		"friandises:sweet_puff",
+		"friandises:lollipop_stick",
+		"friandises:hard_candy_yellow",
+		"friandises:dough_block",
+		"friandises:hard_candy_blue",
+		"friandises:hard_candy_green",
+		"friandises:frosting_pink",
+		"friandises:peppermint_block",
+		"default:mossycobble",
+		"default:cobble",
+		"friandises:gingerbread_chest_treasure",
+		"friandises:hard_candy_orange",
+		"moreblocks:stair_cobble",
+		"friandises:purple_soda_flowing",
+		"friandises:bottle_cap"
+	],
+	"ordre" : "x puis y puis z",
+	"p1" : 
+	{
+		"x" : -2158,
+		"y" : -1976,
+		"z" : 2017
+	},
+	"p2" : 
+	{
+		"x" : -1748,
+		"y" : -1868,
+		"z" : 2171
+	},
+	"taille" : 
+	[
+		411,
+		109,
+		155
+	]
+}

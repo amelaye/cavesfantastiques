@@ -1,0 +1,2089 @@
+{
+	"creatures" : 
+	[
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.5,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_dire_wolf.b3d",
+			"name" : "paleotest:dire_wolf",
+			"pos" : 
+			{
+				"x" : 1995,
+				"y" : -2396,
+				"z" : -5855
+			},
+			"texture" : "paleotest_dire_wolf_white.png",
+			"visual_size" : 
+			{
+				"x" : 8,
+				"y" : 8
+			},
+			"yaw" : 0.79000000000000004
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.5,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_dire_wolf.b3d",
+			"name" : "paleotest:dire_wolf",
+			"pos" : 
+			{
+				"x" : 1998,
+				"y" : -2395,
+				"z" : -5854
+			},
+			"texture" : "paleotest_dire_wolf_white.png",
+			"visual_size" : 
+			{
+				"x" : 8,
+				"y" : 8
+			},
+			"yaw" : 5.3300000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.5,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.40000000000000002,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_dire_wolf.b3d",
+			"name" : "paleotest:dire_wolf",
+			"pos" : 
+			{
+				"x" : 1994,
+				"y" : -2396,
+				"z" : -5854
+			},
+			"texture" : "paleotest_dire_wolf_white.png",
+			"visual_size" : 
+			{
+				"x" : 8,
+				"y" : 8
+			},
+			"yaw" : 1.03
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_elasmotherium.b3d",
+			"name" : "paleotest:elasmotherium",
+			"pos" : 
+			{
+				"x" : 1979,
+				"y" : -2394,
+				"z" : -5892
+			},
+			"texture" : "paleotest_elasmotherium_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 0.56000000000000005
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1860,
+				"y" : -2386,
+				"z" : -5923
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 5.6399999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1861,
+				"y" : -2385,
+				"z" : -5925
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 0.38
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1918,
+				"y" : -2392,
+				"z" : -5917
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 1.6899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1921,
+				"y" : -2392,
+				"z" : -5916
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 2.8900000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1921,
+				"y" : -2392,
+				"z" : -5917
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 4.0899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1966,
+				"y" : -2396,
+				"z" : -5880
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 1.04
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1967,
+				"y" : -2396,
+				"z" : -5881
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 2.1600000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1963,
+				"y" : -2396,
+				"z" : -5877
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 3.23
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1981,
+				"y" : -2398,
+				"z" : -5847
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 1.47
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1979,
+				"y" : -2397,
+				"z" : -5848
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 5.4900000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.2,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_mammoth.b3d",
+			"name" : "paleotest:mammoth",
+			"pos" : 
+			{
+				"x" : 1984,
+				"y" : -2397,
+				"z" : -5850
+			},
+			"texture" : "paleotest_mammoth_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 2.1899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.59999999999999998,
+				-0.80000000000000004,
+				-0.59999999999999998,
+				0.59999999999999998,
+				0.59999999999999998,
+				0.59999999999999998
+			],
+			"mesh" : "paleotest_procoptodon.b3d",
+			"name" : "paleotest:procoptodon",
+			"pos" : 
+			{
+				"x" : 1944,
+				"y" : -2395,
+				"z" : -5871
+			},
+			"texture" : "paleotest_procoptodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 13,
+				"y" : 13
+			},
+			"yaw" : 5.1900000000000004
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.59999999999999998,
+				-0.80000000000000004,
+				-0.59999999999999998,
+				0.59999999999999998,
+				0.59999999999999998,
+				0.59999999999999998
+			],
+			"mesh" : "paleotest_procoptodon.b3d",
+			"name" : "paleotest:procoptodon",
+			"pos" : 
+			{
+				"x" : 1945,
+				"y" : -2395,
+				"z" : -5868
+			},
+			"texture" : "paleotest_procoptodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 13,
+				"y" : 13
+			},
+			"yaw" : 5.6799999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.55000000000000004,
+				-0.5,
+				0.5,
+				0.40000000000000002,
+				0.5
+			],
+			"mesh" : "paleotest_smilodon.b3d",
+			"name" : "paleotest:smilodon",
+			"pos" : 
+			{
+				"x" : 1811,
+				"y" : -2397,
+				"z" : -5984
+			},
+			"texture" : "paleotest_smilodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 10,
+				"y" : 10
+			},
+			"yaw" : 3.0699999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.55000000000000004,
+				-0.5,
+				0.5,
+				0.40000000000000002,
+				0.5
+			],
+			"mesh" : "paleotest_smilodon.b3d",
+			"name" : "paleotest:smilodon",
+			"pos" : 
+			{
+				"x" : 2009,
+				"y" : -2397,
+				"z" : -5865
+			},
+			"texture" : "paleotest_smilodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 10,
+				"y" : 10
+			},
+			"yaw" : 3.6699999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.45000000000000001,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_thylacoleo.b3d",
+			"name" : "paleotest:thylacoleo",
+			"pos" : 
+			{
+				"x" : 1922,
+				"y" : -2395,
+				"z" : -5816
+			},
+			"texture" : "paleotest_thylacoleo_male.png",
+			"visual_size" : 
+			{
+				"x" : 8,
+				"y" : 8
+			},
+			"yaw" : 6.0199999999999996
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1499999999999999,
+				-0.29999999999999999,
+				-1.1499999999999999,
+				1.1499999999999999,
+				1,
+				1.1499999999999999
+			],
+			"mesh" : "paleotest_dunkleosteus.b3d",
+			"name" : "paleotest:dunkleosteus",
+			"pos" : 
+			{
+				"x" : 1928,
+				"y" : -2413,
+				"z" : -5984
+			},
+			"texture" : "paleotest_dunkleosteus.png",
+			"visual_size" : 
+			{
+				"x" : 25,
+				"y" : 25
+			},
+			"yaw" : 0.52000000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.8,
+				-1,
+				-1.8,
+				1.8,
+				1.8,
+				1.8
+			],
+			"mesh" : "paleotest_mosasaurus.b3d",
+			"name" : "paleotest:mosasaurus",
+			"pos" : 
+			{
+				"x" : 1945,
+				"y" : -2414,
+				"z" : -5966
+			},
+			"texture" : "paleotest_mosasaurus_female.png",
+			"visual_size" : 
+			{
+				"x" : 45,
+				"y" : 45
+			},
+			"yaw" : 2.8100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.40000000000000002,
+				-0.5,
+				0.5,
+				0.40000000000000002,
+				0.5
+			],
+			"mesh" : "paleotest_plesiosaurus.b3d",
+			"name" : "paleotest:plesiosaurus",
+			"pos" : 
+			{
+				"x" : 1930,
+				"y" : -2410,
+				"z" : -5960
+			},
+			"texture" : "paleotest_plesiosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 10,
+				"y" : 10
+			},
+			"yaw" : 3.8700000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.40000000000000002,
+				-0.5,
+				0.5,
+				0.40000000000000002,
+				0.5
+			],
+			"mesh" : "paleotest_plesiosaurus.b3d",
+			"name" : "paleotest:plesiosaurus",
+			"pos" : 
+			{
+				"x" : 1933,
+				"y" : -2410,
+				"z" : -5958
+			},
+			"texture" : "paleotest_plesiosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 10,
+				"y" : 10
+			},
+			"yaw" : 3.3100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.40000000000000002,
+				-0.5,
+				0.5,
+				0.40000000000000002,
+				0.5
+			],
+			"mesh" : "paleotest_plesiosaurus.b3d",
+			"name" : "paleotest:plesiosaurus",
+			"pos" : 
+			{
+				"x" : 1773,
+				"y" : -2412,
+				"z" : -5811
+			},
+			"texture" : "paleotest_plesiosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 10,
+				"y" : 10
+			},
+			"yaw" : 2.3199999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.5,
+				-0.40000000000000002,
+				-0.5,
+				0.5,
+				0.40000000000000002,
+				0.5
+			],
+			"mesh" : "paleotest_plesiosaurus.b3d",
+			"name" : "paleotest:plesiosaurus",
+			"pos" : 
+			{
+				"x" : 1770,
+				"y" : -2412,
+				"z" : -5808
+			},
+			"texture" : "paleotest_plesiosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 10,
+				"y" : 10
+			},
+			"yaw" : 3.4100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-1.3,
+				-1.1000000000000001,
+				1.1000000000000001,
+				0.94999999999999996,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_carnotaurus.b3d",
+			"name" : "paleotest:carnotaurus",
+			"pos" : 
+			{
+				"x" : 1863,
+				"y" : -2386,
+				"z" : -5922
+			},
+			"texture" : "paleotest_carnotaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 5.7800000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-1.3,
+				-1.1000000000000001,
+				1.1000000000000001,
+				0.94999999999999996,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_carnotaurus.b3d",
+			"name" : "paleotest:carnotaurus",
+			"pos" : 
+			{
+				"x" : 1862,
+				"y" : -2382,
+				"z" : -5949
+			},
+			"texture" : "paleotest_carnotaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 5.6799999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-1.3,
+				-1.1000000000000001,
+				1.1000000000000001,
+				0.94999999999999996,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_carnotaurus.b3d",
+			"name" : "paleotest:carnotaurus",
+			"pos" : 
+			{
+				"x" : 1957,
+				"y" : -2397,
+				"z" : -5896
+			},
+			"texture" : "paleotest_carnotaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 0.58999999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-1.3,
+				-1.1000000000000001,
+				1.1000000000000001,
+				0.94999999999999996,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_carnotaurus.b3d",
+			"name" : "paleotest:carnotaurus",
+			"pos" : 
+			{
+				"x" : 1945,
+				"y" : -2393,
+				"z" : -5922
+			},
+			"texture" : "paleotest_carnotaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 22,
+				"y" : 22
+			},
+			"yaw" : 4.3600000000000003
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.5,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_pteranodon.b3d",
+			"name" : "paleotest:pteranodon",
+			"pos" : 
+			{
+				"x" : 1887,
+				"y" : -2386,
+				"z" : -5918
+			},
+			"texture" : "paleotest_pteranodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 11,
+				"y" : 11
+			},
+			"yaw" : 5.0300000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.5,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_pteranodon.b3d",
+			"name" : "paleotest:pteranodon",
+			"pos" : 
+			{
+				"x" : 1909,
+				"y" : -2396,
+				"z" : -5899
+			},
+			"texture" : "paleotest_pteranodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 11,
+				"y" : 11
+			},
+			"yaw" : 3.8500000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.5,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_pteranodon.b3d",
+			"name" : "paleotest:pteranodon",
+			"pos" : 
+			{
+				"x" : 1912,
+				"y" : -2397,
+				"z" : -5901
+			},
+			"texture" : "paleotest_pteranodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 11,
+				"y" : 11
+			},
+			"yaw" : 1.79
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.5,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_pteranodon.b3d",
+			"name" : "paleotest:pteranodon",
+			"pos" : 
+			{
+				"x" : 1909,
+				"y" : -2395,
+				"z" : -5902
+			},
+			"texture" : "paleotest_pteranodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 11,
+				"y" : 11
+			},
+			"yaw" : 4.5300000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.5,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_pteranodon.b3d",
+			"name" : "paleotest:pteranodon",
+			"pos" : 
+			{
+				"x" : 1931,
+				"y" : -2397,
+				"z" : -5860
+			},
+			"texture" : "paleotest_pteranodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 11,
+				"y" : 11
+			},
+			"yaw" : 3.4300000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.29999999999999999,
+				-0.29999999999999999,
+				-0.29999999999999999,
+				0.29999999999999999,
+				0.5,
+				0.29999999999999999
+			],
+			"mesh" : "paleotest_pteranodon.b3d",
+			"name" : "paleotest:pteranodon",
+			"pos" : 
+			{
+				"x" : 1931,
+				"y" : -2397,
+				"z" : -5861
+			},
+			"texture" : "paleotest_pteranodon_male.png",
+			"visual_size" : 
+			{
+				"x" : 11,
+				"y" : 11
+			},
+			"yaw" : 4.6200000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.90000000000000002,
+				-0.65000000000000002,
+				-0.90000000000000002,
+				0.90000000000000002,
+				1.8,
+				0.90000000000000002
+			],
+			"mesh" : "paleotest_quetzalcoatlus.b3d",
+			"name" : "paleotest:quetzalcoatlus",
+			"pos" : 
+			{
+				"x" : 1970,
+				"y" : -2396,
+				"z" : -5886
+			},
+			"texture" : "paleotest_quetzalcoatlus_male.png",
+			"visual_size" : 
+			{
+				"x" : 24,
+				"y" : 24
+			},
+			"yaw" : 1.0900000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1906,
+				"y" : -2403,
+				"z" : -5963
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 3.23
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1842,
+				"y" : -2395,
+				"z" : -5905
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 1.1899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1870,
+				"y" : -2401,
+				"z" : -5825
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 5.9299999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1869,
+				"y" : -2401,
+				"z" : -5822
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 0.70999999999999996
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1834,
+				"y" : -2403,
+				"z" : -5798
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 2.02
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1833,
+				"y" : -2403,
+				"z" : -5795
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 4.7000000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.1000000000000001,
+				-0.40000000000000002,
+				-1.1000000000000001,
+				1.1000000000000001,
+				1.2,
+				1.1000000000000001
+			],
+			"mesh" : "paleotest_sarcosuchus.b3d",
+			"name" : "paleotest:sarcosuchus",
+			"pos" : 
+			{
+				"x" : 1844,
+				"y" : -2401,
+				"z" : -5816
+			},
+			"texture" : "paleotest_sarcosuchus_female.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 1.5800000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.3,
+				-1.3,
+				-1.3,
+				1.3,
+				1.8,
+				1.3
+			],
+			"mesh" : "paleotest_spinosaurus.b3d",
+			"name" : "paleotest:spinosaurus",
+			"pos" : 
+			{
+				"x" : 1779,
+				"y" : -2403,
+				"z" : -5970
+			},
+			"texture" : "paleotest_spinosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 32,
+				"y" : 32
+			},
+			"yaw" : 5.0899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.3,
+				-1.3,
+				-1.3,
+				1.3,
+				1.8,
+				1.3
+			],
+			"mesh" : "paleotest_spinosaurus.b3d",
+			"name" : "paleotest:spinosaurus",
+			"pos" : 
+			{
+				"x" : 1969,
+				"y" : -2396,
+				"z" : -5915
+			},
+			"texture" : "paleotest_spinosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 32,
+				"y" : 32
+			},
+			"yaw" : 2.6200000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.3,
+				-1.3,
+				-1.3,
+				1.3,
+				1.8,
+				1.3
+			],
+			"mesh" : "paleotest_spinosaurus.b3d",
+			"name" : "paleotest:spinosaurus",
+			"pos" : 
+			{
+				"x" : 1841,
+				"y" : -2402,
+				"z" : -5809
+			},
+			"texture" : "paleotest_spinosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 32,
+				"y" : 32
+			},
+			"yaw" : 2.3999999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.3,
+				-1.3,
+				-1.3,
+				1.3,
+				1.8,
+				1.3
+			],
+			"mesh" : "paleotest_spinosaurus.b3d",
+			"name" : "paleotest:spinosaurus",
+			"pos" : 
+			{
+				"x" : 1892,
+				"y" : -2398,
+				"z" : -5843
+			},
+			"texture" : "paleotest_spinosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 32,
+				"y" : 32
+			},
+			"yaw" : 3.1600000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1853,
+				"y" : -2386,
+				"z" : -5961
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 5.2000000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1853,
+				"y" : -2386,
+				"z" : -5962
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 1.1000000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1866,
+				"y" : -2398,
+				"z" : -5850
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 0.94999999999999996
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1959,
+				"y" : -2392,
+				"z" : -5809
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 0.040000000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1974,
+				"y" : -2398,
+				"z" : -5832
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 1.6100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1975,
+				"y" : -2398,
+				"z" : -5835
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 3.9199999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_stegosaurus.b3d",
+			"name" : "paleotest:stegosaurus",
+			"pos" : 
+			{
+				"x" : 1980,
+				"y" : -2397,
+				"z" : -5808
+			},
+			"texture" : "paleotest_stegosaurus_male.png",
+			"visual_size" : 
+			{
+				"x" : 19,
+				"y" : 19
+			},
+			"yaw" : 1.1899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1864,
+				"y" : -2390,
+				"z" : -5901
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 4.4500000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1849,
+				"y" : -2389,
+				"z" : -5935
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 4.8099999999999996
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1850,
+				"y" : -2388,
+				"z" : -5938
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 4.3499999999999996
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1849,
+				"y" : -2389,
+				"z" : -5933
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 3.6200000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1904,
+				"y" : -2395,
+				"z" : -5897
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 3.46
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1906,
+				"y" : -2396,
+				"z" : -5896
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 1.77
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1904,
+				"y" : -2396,
+				"z" : -5895
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 1.46
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1890,
+				"y" : -2387,
+				"z" : -5910
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 3.46
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1924,
+				"y" : -2397,
+				"z" : -5850
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 1.3400000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1890,
+				"y" : -2398,
+				"z" : -5849
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 1.6200000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1967,
+				"y" : -2397,
+				"z" : -5824
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 4.1500000000000004
+		},
+		{
+			"collisionbox" : 
+			[
+				-1.2,
+				-1.1000000000000001,
+				-1.2,
+				1.2,
+				1.3999999999999999,
+				1.2
+			],
+			"mesh" : "paleotest_triceratops.b3d",
+			"name" : "paleotest:triceratops",
+			"pos" : 
+			{
+				"x" : 1964,
+				"y" : -2397,
+				"z" : -5826
+			},
+			"texture" : "paleotest_triceratops_male.png",
+			"visual_size" : 
+			{
+				"x" : 23,
+				"y" : 23
+			},
+			"yaw" : 1.8
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1853,
+				"y" : -2395,
+				"z" : -5974
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 0.40000000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1851,
+				"y" : -2394,
+				"z" : -5972
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 3.3399999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1854,
+				"y" : -2393,
+				"z" : -5972
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 2.1600000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1943,
+				"y" : -2396,
+				"z" : -5882
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 6.1799999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1946,
+				"y" : -2396,
+				"z" : -5879
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 3.2999999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 2002,
+				"y" : -2394,
+				"z" : -5871
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 0.58999999999999997
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 2005,
+				"y" : -2396,
+				"z" : -5872
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 2.21
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1969,
+				"y" : -2398,
+				"z" : -5857
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 3.8300000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.20000000000000001,
+				-0.25,
+				-0.20000000000000001,
+				0.20000000000000001,
+				0.25,
+				0.20000000000000001
+			],
+			"mesh" : "paleotest_velociraptor.b3d",
+			"name" : "paleotest:velociraptor",
+			"pos" : 
+			{
+				"x" : 1968,
+				"y" : -2397,
+				"z" : -5857
+			},
+			"texture" : "paleotest_velociraptor_male.png",
+			"visual_size" : 
+			{
+				"x" : 4,
+				"y" : 4
+			},
+			"yaw" : 1.8
+		}
+	],
+	"creatures_posees_par_la_sonde" : false,
+	"names" : 
+	[
+		"air",
+		"default:stone",
+		"everness:stone_with_pyrite",
+		"everness:quartz_ore",
+		"default:stone_with_copper",
+		"default:stone_with_iron",
+		"default:stone_with_coal",
+		"paleotest:fossil_block",
+		"everness:mineral_sandstone",
+		"default:stone_with_tin",
+		"default:stone_with_gold",
+		"default:stone_with_mese",
+		"default:silver_sand",
+		"default:gravel",
+		"everness:coral_desert_stone",
+		"default:stone_with_diamond",
+		"everness:coral_desert_stone_with_moss",
+		"everness:moss_block",
+		"default:sand",
+		"default:sand_with_kelp",
+		"default:water_source",
+		"default:clay",
+		"default:dirt",
+		"paleocave:primordial_grass",
+		"default:fern_3",
+		"default:junglegrass",
+		"paleotest:horsetail_3",
+		"default:fern_2",
+		"paleocave:ambersol_glow_13",
+		"paleocave:ambersol_glow_12",
+		"paleocave:ambersol_glow_11",
+		"paleocave:ambersol_glow_10",
+		"paleocave:ambersol_glow_9",
+		"paleocave:ambersol_light",
+		"default:fern_1",
+		"paleocave:archaic_vine_end",
+		"paleocave:archaic_vine",
+		"paleotest:metasequoia_leaves",
+		"paleotest:cycad_3",
+		"default:grass_3",
+		"default:mese",
+		"paleotest:metasequoia_tree",
+		"paleocave:amber",
+		"paleocave:ambersol_beam",
+		"default:grass_5",
+		"paleocave:ambersol",
+		"default:chest",
+		"everness:lumabus_vine_2",
+		"paleocave:cave_painting_mosasaurus",
+		"everness:flowered_vine_2",
+		"paleocave:cave_painting_triceratops",
+		"default:lava_flowing",
+		"default:lava_source",
+		"default:cobble",
+		"default:mossycobble",
+		"everness:lumabus_vine_1",
+		"everness:flowered_vine_1",
+		"moreblocks:stair_cobble",
+		"paleocave:cave_painting_tyrannosaurus",
+		"everness:bone",
+		"paleocave:stair_bone",
+		"paleocave:micro_bone",
+		"paleocave:panel_bone",
+		"paleocave:slab_bone_quarter",
+		"everness:stair_mineral_sandstone",
+		"everness:mineral_sandstone_brick",
+		"everness:stair_mineral_sandstone_brick",
+		"everness:panel_mineral_sandstone_brick",
+		"everness:slab_mineral_sandstone_brick",
+		"stairs:stair_metasequoia_wood",
+		"paleotest:metasequoia_wood",
+		"everness:slab_mineral_sandstone_quarter",
+		"paleocave:cave_painting_brachiosaurus",
+		"bones:bones",
+		"stairs:slab_metasequoia_wood",
+		"paleocave:slab_bone",
+		"everness:slab_mineral_sandstone_brick_quarter",
+		"everness:mineral_lava_stone_dry",
+		"everness:forsaken_tundra_cobble",
+		"everness:slab_mineral_sandstone",
+		"everness:micro_mineral_sandstone",
+		"default:water_flowing",
+		"everness:mineral_lava_stone",
+		"everness:slab_mineral_sandstone_brick_three_quarter",
+		"everness:micro_mineral_sandstone_brick"
+	],
+	"ordre" : "x puis y puis z",
+	"p1" : 
+	{
+		"x" : 1628,
+		"y" : -2450,
+		"z" : -5986
+	},
+	"p2" : 
+	{
+		"x" : 2062,
+		"y" : -2310,
+		"z" : -5675
+	},
+	"taille" : 
+	[
+		435,
+		141,
+		312
+	]
+}

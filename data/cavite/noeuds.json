@@ -1,0 +1,288 @@
+{
+	"comptes" : 
+	[
+		{
+			"n" : 7272864,
+			"name" : "default:stone"
+		},
+		{
+			"n" : 4477122,
+			"name" : "air"
+		},
+		{
+			"n" : 1186572,
+			"name" : "friandises:chocolate_block"
+		},
+		{
+			"n" : 645520,
+			"name" : "friandises:cake_layer"
+		},
+		{
+			"n" : 361034,
+			"name" : "friandises:cookie_block"
+		},
+		{
+			"n" : 188412,
+			"name" : "friandises:frosting_vanilla"
+		},
+		{
+			"n" : 173579,
+			"name" : "friandises:frosting_chocolate"
+		},
+		{
+			"n" : 122962,
+			"name" : "default:stone_with_coal"
+		},
+		{
+			"n" : 122281,
+			"name" : "default:silver_sand"
+		},
+		{
+			"n" : 121464,
+			"name" : "default:gravel"
+		},
+		{
+			"n" : 118543,
+			"name" : "default:stone_with_iron"
+		},
+		{
+			"n" : 49456,
+			"name" : "default:stone_with_copper"
+		},
+		{
+			"n" : 48965,
+			"name" : "friandises:cavity_light"
+		},
+		{
+			"n" : 36643,
+			"name" : "default:stone_with_tin"
+		},
+		{
+			"n" : 31265,
+			"name" : "friandises:purple_soda_source"
+		},
+		{
+			"n" : 29146,
+			"name" : "friandises:chocolate_block_frosted"
+		},
+		{
+			"n" : 16064,
+			"name" : "default:stone_with_gold"
+		},
+		{
+			"n" : 14011,
+			"name" : "friandises:rock_candy_yellow"
+		},
+		{
+			"n" : 13361,
+			"name" : "default:stone_with_mese"
+		},
+		{
+			"n" : 12743,
+			"name" : "friandises:rock_candy_green"
+		},
+		{
+			"n" : 11373,
+			"name" : "friandises:rock_candy_orange"
+		},
+		{
+			"n" : 10894,
+			"name" : "friandises:rock_candy_blue"
+		},
+		{
+			"n" : 9700,
+			"name" : "friandises:rock_candy_purple"
+		},
+		{
+			"n" : 8691,
+			"name" : "paleotest:fossil_block"
+		},
+		{
+			"n" : 8255,
+			"name" : "friandises:rock_candy_pink"
+		},
+		{
+			"n" : 7575,
+			"name" : "default:cobble"
+		},
+		{
+			"n" : 7522,
+			"name" : "friandises:wafer_block"
+		},
+		{
+			"n" : 5676,
+			"name" : "default:stone_with_diamond"
+		},
+		{
+			"n" : 5245,
+			"name" : "default:mossycobble"
+		},
+		{
+			"n" : 4739,
+			"name" : "friandises:dough_block"
+		},
+		{
+			"n" : 3832,
+			"name" : "friandises:ice_cream_chocolate"
+		},
+		{
+			"n" : 3815,
+			"name" : "friandises:ice_cream_vanilla"
+		},
+		{
+			"n" : 3412,
+			"name" : "friandises:ice_cream_sweetberry"
+		},
+		{
+			"n" : 2198,
+			"name" : "moreblocks:clean_glass"
+		},
+		{
+			"n" : 1599,
+			"name" : "friandises:regalisse_log"
+		},
+		{
+			"n" : 992,
+			"name" : "friandises:frosting_pink"
+		},
+		{
+			"n" : 963,
+			"name" : "friandises:candy_cane_block"
+		},
+		{
+			"n" : 789,
+			"name" : "farming:sugar_cube"
+		},
+		{
+			"n" : 761,
+			"name" : "friandises:gingerbread_bricks"
+		},
+		{
+			"n" : 672,
+			"name" : "friandises:gingerbread_block"
+		},
+		{
+			"n" : 573,
+			"name" : "friandises:regalisse_vine"
+		},
+		{
+			"n" : 518,
+			"name" : "friandises:slope_frosting_vanilla"
+		},
+		{
+			"n" : 458,
+			"name" : "friandises:chocolate_block_chiseled"
+		},
+		{
+			"n" : 385,
+			"name" : "friandises:regalisse_vine_end"
+		},
+		{
+			"n" : 351,
+			"name" : "default:lava_flowing"
+		},
+		{
+			"n" : 337,
+			"name" : "friandises:gingerbread_bricks_frosted"
+		},
+		{
+			"n" : 261,
+			"name" : "friandises:lollipop_stick"
+		},
+		{
+			"n" : 236,
+			"name" : "friandises:sweet_puff"
+		},
+		{
+			"n" : 234,
+			"name" : "friandises:sundrop"
+		},
+		{
+			"n" : 227,
+			"name" : "friandises:sprinkles"
+		},
+		{
+			"n" : 206,
+			"name" : "friandises:peppermint"
+		},
+		{
+			"n" : 181,
+			"name" : "friandises:hard_candy_green"
+		},
+		{
+			"n" : 181,
+			"name" : "friandises:hard_candy_purple"
+		},
+		{
+			"n" : 145,
+			"name" : "moreblocks:stair_cobble"
+		},
+		{
+			"n" : 143,
+			"name" : "friandises:hard_candy_yellow"
+		},
+		{
+			"n" : 130,
+			"name" : "friandises:purple_soda_flowing"
+		},
+		{
+			"n" : 124,
+			"name" : "friandises:hard_candy_orange"
+		},
+		{
+			"n" : 122,
+			"name" : "friandises:hard_candy_pink"
+		},
+		{
+			"n" : 116,
+			"name" : "friandises:lollipop_bunch"
+		},
+		{
+			"n" : 92,
+			"name" : "friandises:hard_candy_blue"
+		},
+		{
+			"n" : 55,
+			"name" : "friandises:bottle_cap"
+		},
+		{
+			"n" : 53,
+			"name" : "default:lava_source"
+		},
+		{
+			"n" : 14,
+			"name" : "friandises:peppermint_block"
+		},
+		{
+			"n" : 12,
+			"name" : "friandises:gingerbread_chest_loot"
+		},
+		{
+			"n" : 6,
+			"name" : "friandises:gingerbread_man_spawn"
+		},
+		{
+			"n" : 4,
+			"name" : "default:chest"
+		},
+		{
+			"n" : 3,
+			"name" : "friandises:gingerbread_chest_treasure"
+		}
+	],
+	"zones" : 
+	[
+		[
+			{
+				"x" : -2238,
+				"y" : -1976,
+				"z" : 1889
+			},
+			{
+				"x" : -1748,
+				"y" : -1868,
+				"z" : 2171
+			}
+		]
+	]
+}

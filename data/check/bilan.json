@@ -1,0 +1,250 @@
+{
+	"__builtin" : 
+	{
+		"abm" : 0,
+		"entites" : 2,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 0
+	},
+	"beds" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 4,
+		"objets" : 0
+	},
+	"binoculars" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 1
+	},
+	"boats" : 
+	{
+		"abm" : 0,
+		"entites" : 1,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 1
+	},
+	"bones" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 1,
+		"objets" : 0
+	},
+	"bucket" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 4
+	},
+	"butterflies" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 6,
+		"objets" : 0
+	},
+	"carts" : 
+	{
+		"abm" : 0,
+		"entites" : 1,
+		"lbm" : 0,
+		"noeuds" : 3,
+		"objets" : 1
+	},
+	"default" : 
+	{
+		"abm" : 6,
+		"entites" : 0,
+		"lbm" : 6,
+		"noeuds" : 160,
+		"objets" : 46
+	},
+	"doors" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 4,
+		"noeuds" : 31,
+		"objets" : 4
+	},
+	"dye" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 15
+	},
+	"ethereal" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 11,
+		"objets" : 1
+	},
+	"farming" : 
+	{
+		"abm" : 2,
+		"entites" : 1,
+		"lbm" : 1,
+		"noeuds" : 296,
+		"objets" : 145
+	},
+	"fire" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 2,
+		"objets" : 1
+	},
+	"fireflies" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 3,
+		"objets" : 1
+	},
+	"flowers" : 
+	{
+		"abm" : 2,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 12,
+		"objets" : 0
+	},
+	"friandises" : 
+	{
+		"abm" : 7,
+		"entites" : 5,
+		"lbm" : 4,
+		"noeuds" : 100,
+		"objets" : 19
+	},
+	"keys" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 2
+	},
+	"map" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 1
+	},
+	"mob_core" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 2
+	},
+	"mobs" : 
+	{
+		"abm" : 1,
+		"entites" : 1,
+		"lbm" : 0,
+		"noeuds" : 9,
+		"objets" : 11
+	},
+	"moreblocks" : 
+	{
+		"abm" : 1,
+		"entites" : 0,
+		"lbm" : 2,
+		"noeuds" : 3875,
+		"objets" : 1
+	},
+	"paleocave" : 
+	{
+		"abm" : 1,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 211,
+		"objets" : 0
+	},
+	"paleotest" : 
+	{
+		"abm" : 0,
+		"entites" : 30,
+		"lbm" : 0,
+		"noeuds" : 23,
+		"objets" : 76
+	},
+	"screwdriver" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 1
+	},
+	"stairs" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 12,
+		"objets" : 0
+	},
+	"tnt" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 4,
+		"objets" : 1
+	},
+	"vessels" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 4,
+		"objets" : 1
+	},
+	"walls" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 3,
+		"objets" : 0
+	},
+	"wool" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 750,
+		"objets" : 0
+	},
+	"xpanes" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 2,
+		"noeuds" : 12,
+		"objets" : 1
+	}
+}

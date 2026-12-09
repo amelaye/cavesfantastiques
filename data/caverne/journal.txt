@@ -1,0 +1,72 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 8.21217 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « caverne » : départ
+ACTION[Server]: [cfsim] écrit cavernes.json (10 Ko)
+ACTION[Server]: [cfsim] caverne 1 : (1845, -5892), mer à -2400, de -2450 à -2310, volcan (1807, -5860)
+ACTION[Server]: [cfsim] caverne 2 : (-1891, 1206), mer à -3040, de -3090 à -2950, volcan (-1927, 1241)
+ACTION[Server]: [cfsim] caverne 3 : (8057, 1988), mer à -4080, de -4130 à -3990, volcan (8101, 2011)
+ACTION[Server]: [cfsim] caverne 4 : (8051, -8734), mer à -4720, de -4770 à -4630, volcan (8092, -8705)
+ACTION[Server]: [cfsim] écrit table_creatures.json (6 Ko)
+ACTION[Server]: [cfsim] écrit caverne.json (3 Ko)
+ACTION[Server]: [cfsim] génération de (1705,-2450,-6032) à (1985,-2310,-5752)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:thylacoleo')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:stegosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:smilodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:spinosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:triceratops')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:pteranodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:dire_wolf')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:sarcosuchus')
+WARNING[Server]: Deprecated call to set_bone_position, use set_bone_override instead (at /Users/amelaye/Documents/CavesFantastiques/.deps/mods/paleotest/mobs/sarcosuchus.lua:246)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:velociraptor')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:mosasaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:plesiosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:dunkleosteus')
+ACTION[Emerge-0]: [cfsim] génération : 10 % (3420 blocs)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:mammoth')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:carnotaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:elasmotherium')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:quetzalcoatlus')
+ACTION[Emerge-0]: [cfsim] génération : 30 % (3420 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 50 % (3420 blocs)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:procoptodon')
+ACTION[Emerge-0]: [cfsim] génération : 70 % (3420 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (3420 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 32.1 s (3420 blocs de 16³)
+ACTION[Server]: [cfsim] écrit coupe_z.json (168 Ko)
+ACTION[Server]: [cfsim] écrit coupe_x.json (167 Ko)
+ACTION[Server]: [cfsim] écrit carte.json (637 Ko)
+ACTION[Server]: [cfsim] écrit noeuds.json (6 Ko)
+ACTION[Server]: [cfsim] nœuds : everness:mineral_sandstone=5795726 air=2741223 default:stone=714867 default:water_source=381885 everness:mineral_lava_stone_dry=340083 paleocave:ambersol_light=322509 default:stone_with_coal=113678 default:silver_sand=111863 default:stone_with_iron=106574 default:sand=85589 default:dirt=68672 default:stone_with_copper=44835 default:stone_with_tin=32506 everness:forsaken_tundra_cobble=22248 paleocave:primordial_grass=22018 paleocave:ambersol_glow_11=21797 paleocave:ambersol_glow_10=20172 paleocave:ambersol_glow_12=17728 paleocave:ambersol_glow_9=16147 default:stone_with_gold=14879 paleotest:metasequoia_leaves=13674 paleocave:archaic_vine=13318 default:gravel=13096 default:stone_with_mese=11369 paleocave:ambersol_beam=10122
+ACTION[Server]: [cfsim] écrit reperes.json (43 Ko)
+ACTION[Server]: [cfsim] écrit creatures.json (8 Ko)
+ACTION[Server]: [cfsim]   paleotest:smilodon : 3/3
+ACTION[Server]: [cfsim]   paleotest:thylacoleo : 2/2
+ACTION[Server]: [cfsim]   paleotest:dunkleosteus : 5/5
+ACTION[Server]: [cfsim]   paleotest:mosasaurus : 1/1
+ACTION[Server]: [cfsim]   paleotest:plesiosaurus : 7/7
+ACTION[Server]: [cfsim]   paleotest:carnotaurus : 4/4
+ACTION[Server]: [cfsim]   paleotest:pteranodon : 8/8
+ACTION[Server]: [cfsim]   paleotest:quetzalcoatlus : 1/1
+ACTION[Server]: [cfsim]   paleotest:sarcosuchus : 11/11
+ACTION[Server]: [cfsim]   paleotest:spinosaurus : 5/5
+ACTION[Server]: [cfsim]   paleotest:stegosaurus : 11/11
+ACTION[Server]: [cfsim]   paleotest:triceratops : 13/13
+ACTION[Server]: [cfsim]   paleotest:velociraptor : 9/9
+ACTION[Server]: [cfsim]   paleotest:dire_wolf : 6/6
+ACTION[Server]: [cfsim]   paleotest:elasmotherium : 1/1
+ACTION[Server]: [cfsim]   paleotest:mammoth : 11/11
+ACTION[Server]: [cfsim]   paleotest:procoptodon : 2/2
+ACTION[Server]: [cfsim] créatures placées : 100
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : caverne 1, zone ±140 autour de (1845,-2400,-5892)
+WARNING[Server]: Server: Maximum lag peaked at 6.28017 (steplen=0.09)

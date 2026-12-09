@@ -1,0 +1,3788 @@
+[
+	{
+		"items" : 
+		[
+			"default:book",
+			"default:coal_lump"
+		],
+		"method" : "normal",
+		"output" : "cavesfantastiques:carnet",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone",
+			"paleocave:panel_bone",
+			"paleocave:panel_bone",
+			"paleocave:panel_bone"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_half",
+			"paleocave:slope_bone_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer",
+			"paleocave:slope_bone_inner"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_half_raised",
+			"paleocave:slope_bone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_cut",
+			"paleocave:slope_bone_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_cut",
+			"paleocave:slope_bone_cut"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half_raised"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_cut_half",
+			"paleocave:slope_bone_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone",
+			"paleocave:slope_bone"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_three_quarter",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_15",
+			"paleocave:slab_bone_1"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_14",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone",
+			"paleocave:slab_bone"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:candy_cane_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:candy_cane 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"default:apple",
+			"farming:sugar",
+			"farming:sugar",
+			"default:stick"
+		],
+		"method" : "normal",
+		"output" : "friandises:caramel_apple",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:chocolate_piece",
+			"friandises:chocolate_piece",
+			"friandises:chocolate_piece",
+			"friandises:chocolate_piece"
+		],
+		"method" : "normal",
+		"output" : "friandises:chocolate_block",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:chocolate_block_polished",
+			"friandises:chocolate_block_polished"
+		],
+		"method" : "normal",
+		"output" : "friandises:chocolate_block_chiseled 2",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"friandises:frosting_pink",
+			"friandises:frosting_pink",
+			"friandises:chocolate_block",
+			"friandises:chocolate_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:chocolate_block_frosted 4",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:chocolate_block",
+			"friandises:chocolate_block",
+			"friandises:chocolate_block",
+			"friandises:chocolate_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:chocolate_block_polished 4",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:chocolate_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:chocolate_piece 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla",
+			"friandises:chocolate_block",
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_chocolate 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_half",
+			"friandises:slope_frosting_vanilla_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer",
+			"friandises:slope_frosting_vanilla_inner"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_half_raised",
+			"friandises:slope_frosting_vanilla_inner_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_cut",
+			"friandises:slope_frosting_vanilla_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_cut",
+			"friandises:slope_frosting_vanilla_cut"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half_raised"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_cut_half",
+			"friandises:slope_frosting_vanilla_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla",
+			"friandises:slope_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_three_quarter",
+			"friandises:slab_frosting_vanilla_quarter"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_15",
+			"friandises:slab_frosting_vanilla_1"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_14",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla",
+			"friandises:slab_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:sweetish_fish_candy"
+		],
+		"method" : "cooking",
+		"output" : "friandises:gelatin",
+		"time" : 5,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:gelatin_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:gelatin 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:gelatin",
+			"friandises:gelatin",
+			"friandises:gelatin",
+			"friandises:gelatin"
+		],
+		"method" : "normal",
+		"output" : "friandises:gelatin_block",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:dough_block"
+		],
+		"method" : "cooking",
+		"output" : "friandises:gingerbread_block",
+		"time" : 8,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"1" : "friandises:gingerbread_block",
+			"2" : "friandises:gingerbread_block",
+			"3" : "friandises:gingerbread_block",
+			"4" : "friandises:gingerbread_block",
+			"6" : "friandises:gingerbread_block",
+			"7" : "friandises:gingerbread_block",
+			"8" : "friandises:gingerbread_block",
+			"9" : "friandises:gingerbread_block"
+		},
+		"method" : "normal",
+		"output" : "friandises:gingerbread_chest",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"friandises:gingerbread_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:gingerbread_man 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:sugar_cube",
+			"dye:blue"
+		],
+		"method" : "normal",
+		"output" : "friandises:hard_candy_blue",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:sugar_cube",
+			"dye:green"
+		],
+		"method" : "normal",
+		"output" : "friandises:hard_candy_green",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:sugar_cube",
+			"dye:orange"
+		],
+		"method" : "normal",
+		"output" : "friandises:hard_candy_orange",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:sugar_cube",
+			"dye:pink"
+		],
+		"method" : "normal",
+		"output" : "friandises:hard_candy_pink",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:sugar_cube",
+			"dye:violet"
+		],
+		"method" : "normal",
+		"output" : "friandises:hard_candy_purple",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:sugar_cube",
+			"dye:yellow"
+		],
+		"method" : "normal",
+		"output" : "friandises:hard_candy_yellow",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:ice_cream_sweetberry",
+			"friandises:wafer_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:ice_cream_cone 2",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"friandises:ice_cream_chocolate",
+			"friandises:wafer_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:ice_cream_cone 2",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"friandises:ice_cream_vanilla",
+			"friandises:wafer_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:ice_cream_cone 2",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"friandises:gelatin",
+			"farming:sugar"
+		],
+		"method" : "normal",
+		"output" : "friandises:jelly_ring_candy 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla_right_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla_alt"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla_outer"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla_inner"
+		],
+		"method" : "normal",
+		"output" : "friandises:micro_frosting_vanilla 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:panel_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "friandises:frosting_vanilla",
+			"3" : "friandises:frosting_vanilla",
+			"4" : "friandises:frosting_vanilla"
+		},
+		"method" : "normal",
+		"output" : "friandises:panel_frosting_vanilla 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "friandises:frosting_vanilla",
+			"3" : "friandises:frosting_vanilla",
+			"4" : "friandises:frosting_vanilla"
+		},
+		"method" : "normal",
+		"output" : "friandises:panel_frosting_vanilla 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:peppermint_block"
+		],
+		"method" : "normal",
+		"output" : "friandises:peppermint 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:peppermint",
+			"friandises:peppermint",
+			"friandises:peppermint",
+			"friandises:peppermint"
+		],
+		"method" : "normal",
+		"output" : "friandises:peppermint_block",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:bucket_purple_soda",
+			"vessels:glass_bottle",
+			"vessels:glass_bottle",
+			"vessels:glass_bottle"
+		],
+		"method" : "normal",
+		"output" : "friandises:purple_soda_bottle 3",
+		"replacements" : 
+		[
+			[
+				"friandises:bucket_purple_soda",
+				"bucket:bucket_empty"
+			]
+		],
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_cut_half",
+			"friandises:slope_frosting_vanilla_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_half",
+			"friandises:slope_frosting_vanilla_inner_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla",
+			"friandises:stair_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla",
+			"friandises:frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_three_quarter",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_14",
+			"friandises:slab_frosting_vanilla_1"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1",
+			"friandises:slab_frosting_vanilla_1"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2",
+			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla",
+			"friandises:slab_frosting_vanilla_quarter"
+		],
+		"method" : "normal",
+		"output" : "friandises:slab_frosting_vanilla_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla",
+			"friandises:slope_frosting_vanilla_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slope_frosting_vanilla_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half",
+			"friandises:slope_frosting_vanilla_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slope_frosting_vanilla_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla",
+			"friandises:slope_frosting_vanilla_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slope_frosting_vanilla_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla",
+			"friandises:slope_frosting_vanilla_inner_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slope_frosting_vanilla_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla",
+			"friandises:slope_frosting_vanilla_outer_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:slope_frosting_vanilla_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla",
+			"friandises:panel_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla",
+			"friandises:slab_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "friandises:frosting_vanilla",
+			"5" : "friandises:frosting_vanilla",
+			"6" : "friandises:frosting_vanilla",
+			"7" : "friandises:frosting_vanilla",
+			"8" : "friandises:frosting_vanilla",
+			"9" : "friandises:frosting_vanilla"
+		},
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "friandises:frosting_vanilla",
+			"4" : "friandises:frosting_vanilla",
+			"5" : "friandises:frosting_vanilla",
+			"7" : "friandises:frosting_vanilla",
+			"8" : "friandises:frosting_vanilla",
+			"9" : "friandises:frosting_vanilla"
+		},
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "friandises:panel_frosting_vanilla",
+			"3" : "friandises:panel_frosting_vanilla"
+		},
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "friandises:panel_frosting_vanilla",
+			"4" : "friandises:panel_frosting_vanilla"
+		},
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"friandises:panel_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla",
+			"friandises:micro_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:micro_frosting_vanilla",
+			"friandises:slab_frosting_vanilla"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:stair_frosting_vanilla_half"
+		],
+		"method" : "normal",
+		"output" : "friandises:stair_frosting_vanilla_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_half",
+			"paleocave:slope_limestone_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer",
+			"paleocave:slope_limestone_inner"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_half_raised",
+			"paleocave:slope_limestone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_cut",
+			"paleocave:slope_limestone_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_cut",
+			"paleocave:slope_limestone_cut"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_cut_half",
+			"paleocave:slope_limestone_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone",
+			"paleocave:slope_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_three_quarter",
+			"paleocave:slab_limestone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_15",
+			"paleocave:slab_limestone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_14",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone",
+			"paleocave:slab_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:limestone",
+			"paleocave:limestone",
+			"paleocave:limestone",
+			"paleocave:limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick 4",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_half",
+			"paleocave:slope_limestone_brick_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer",
+			"paleocave:slope_limestone_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_half_raised",
+			"paleocave:slope_limestone_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_cut",
+			"paleocave:slope_limestone_brick_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_cut",
+			"paleocave:slope_limestone_brick_cut"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_cut_half",
+			"paleocave:slope_limestone_brick_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick",
+			"paleocave:slope_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_three_quarter",
+			"paleocave:slab_limestone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_15",
+			"paleocave:slab_limestone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_14",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick",
+			"paleocave:slab_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"4" : "paleocave:limestone_brick",
+			"5" : "paleocave:limestone_brick",
+			"6" : "paleocave:limestone_brick",
+			"7" : "paleocave:limestone_brick",
+			"8" : "paleocave:limestone_brick",
+			"9" : "paleocave:limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone_right_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone_alt"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone_outer"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone_inner"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_bone 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_right_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_alt"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_outer"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_inner"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick_right_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick_alt"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick_outer"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "paleocave:micro_limestone_brick 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:panel_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "everness:bone",
+			"3" : "everness:bone",
+			"4" : "everness:bone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:panel_bone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "everness:bone",
+			"3" : "everness:bone",
+			"4" : "everness:bone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:panel_bone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:panel_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleocave:limestone",
+			"3" : "paleocave:limestone",
+			"4" : "paleocave:limestone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:panel_limestone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:limestone",
+			"3" : "paleocave:limestone",
+			"4" : "paleocave:limestone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:panel_limestone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:panel_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleocave:limestone_brick",
+			"3" : "paleocave:limestone_brick",
+			"4" : "paleocave:limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:panel_limestone_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:limestone_brick",
+			"3" : "paleocave:limestone_brick",
+			"4" : "paleocave:limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:panel_limestone_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_cut_half",
+			"paleocave:slope_bone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_half",
+			"paleocave:slope_bone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone",
+			"paleocave:stair_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone",
+			"paleocave:panel_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone",
+			"paleocave:panel_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"everness:bone",
+			"everness:bone",
+			"everness:bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_three_quarter",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_14",
+			"paleocave:slab_bone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1",
+			"paleocave:slab_bone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2",
+			"paleocave:slab_bone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_bone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_cut_half",
+			"paleocave:slope_limestone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_half",
+			"paleocave:slope_limestone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone",
+			"paleocave:stair_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:limestone",
+			"paleocave:limestone",
+			"paleocave:limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_three_quarter",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_14",
+			"paleocave:slab_limestone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_cut_half",
+			"paleocave:slope_limestone_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_half",
+			"paleocave:slope_limestone_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick",
+			"paleocave:stair_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:limestone_brick",
+			"paleocave:limestone_brick",
+			"paleocave:limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_three_quarter",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_14",
+			"paleocave:slab_limestone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1",
+			"paleocave:slab_limestone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2",
+			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick",
+			"paleocave:slab_limestone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1",
+			"paleocave:slab_limestone_1"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2",
+			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone",
+			"paleocave:slab_limestone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slab_limestone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone",
+			"paleocave:slope_bone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_bone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half",
+			"paleocave:slope_bone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_bone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone",
+			"paleocave:slope_bone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_bone_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone",
+			"paleocave:slope_bone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_bone_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone",
+			"paleocave:slope_bone_outer_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_bone_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick",
+			"paleocave:slope_limestone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half",
+			"paleocave:slope_limestone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick",
+			"paleocave:slope_limestone_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_brick_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick",
+			"paleocave:slope_limestone_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_brick_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick",
+			"paleocave:slope_limestone_brick_outer_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_brick_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone",
+			"paleocave:slope_limestone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half",
+			"paleocave:slope_limestone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone",
+			"paleocave:slope_limestone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone",
+			"paleocave:slope_limestone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone",
+			"paleocave:slope_limestone_outer_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:slope_limestone_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone",
+			"paleocave:panel_bone",
+			"paleocave:panel_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone",
+			"paleocave:slab_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "everness:bone",
+			"5" : "everness:bone",
+			"6" : "everness:bone",
+			"7" : "everness:bone",
+			"8" : "everness:bone",
+			"9" : "everness:bone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_bone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "everness:bone",
+			"4" : "everness:bone",
+			"5" : "everness:bone",
+			"7" : "everness:bone",
+			"8" : "everness:bone",
+			"9" : "everness:bone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_bone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleocave:panel_bone",
+			"3" : "paleocave:panel_bone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:panel_bone",
+			"4" : "paleocave:panel_bone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone",
+			"paleocave:micro_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_bone",
+			"paleocave:slab_bone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_bone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_bone_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone",
+			"paleocave:panel_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone",
+			"paleocave:slab_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "paleocave:limestone",
+			"5" : "paleocave:limestone",
+			"6" : "paleocave:limestone",
+			"7" : "paleocave:limestone",
+			"8" : "paleocave:limestone",
+			"9" : "paleocave:limestone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:limestone",
+			"4" : "paleocave:limestone",
+			"5" : "paleocave:limestone",
+			"7" : "paleocave:limestone",
+			"8" : "paleocave:limestone",
+			"9" : "paleocave:limestone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleocave:panel_limestone",
+			"3" : "paleocave:panel_limestone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:panel_limestone",
+			"4" : "paleocave:panel_limestone"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick",
+			"paleocave:panel_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick",
+			"paleocave:slab_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "paleocave:limestone_brick",
+			"5" : "paleocave:limestone_brick",
+			"6" : "paleocave:limestone_brick",
+			"7" : "paleocave:limestone_brick",
+			"8" : "paleocave:limestone_brick",
+			"9" : "paleocave:limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:limestone_brick",
+			"4" : "paleocave:limestone_brick",
+			"5" : "paleocave:limestone_brick",
+			"7" : "paleocave:limestone_brick",
+			"8" : "paleocave:limestone_brick",
+			"9" : "paleocave:limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleocave:panel_limestone_brick",
+			"3" : "paleocave:panel_limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleocave:panel_limestone_brick",
+			"4" : "paleocave:panel_limestone_brick"
+		},
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick",
+			"paleocave:micro_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone_brick",
+			"paleocave:slab_limestone_brick"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_brick_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:panel_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone",
+			"paleocave:micro_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:micro_limestone",
+			"paleocave:slab_limestone"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:stair_limestone_half"
+		],
+		"method" : "normal",
+		"output" : "paleocave:stair_limestone_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleotest:dinosaur_meat_cooked"
+		],
+		"method" : "cooking",
+		"output" : "paleotest:dinosaur_meat_raw",
+		"time" : 5,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"default:steel_ingot",
+			"default:steel_ingot",
+			"default:steel_ingot",
+			"default:glass",
+			"bucket:bucket_water",
+			"default:glass",
+			"default:steel_ingot",
+			"default:bronze_ingot",
+			"default:steel_ingot"
+		],
+		"method" : "normal",
+		"output" : "paleotest:dna_cultivator",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "default:steelblock",
+			"2" : "default:steelblock",
+			"5" : "default:steelblock",
+			"6" : "default:steelblock"
+		},
+		"method" : "normal",
+		"output" : "paleotest:electric_fence_wires 16",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "group:color_red",
+			"2" : "default:glass",
+			"3" : "group:color_red",
+			"5" : "bucket:bucket_empty",
+			"8" : "default:steelblock"
+		},
+		"method" : "normal",
+		"output" : "paleotest:feeder_carnivore",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "group:color_green",
+			"2" : "default:glass",
+			"3" : "group:color_green",
+			"5" : "bucket:bucket_empty",
+			"8" : "default:steelblock"
+		},
+		"method" : "normal",
+		"output" : "paleotest:feeder_herbivore",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "group:color_blue",
+			"2" : "default:glass",
+			"3" : "group:color_blue",
+			"5" : "bucket:bucket_empty",
+			"8" : "default:steelblock"
+		},
+		"method" : "normal",
+		"output" : "paleotest:feeder_piscivore",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleotest:metasequoia_wood",
+			"group:stick",
+			"paleotest:metasequoia_wood",
+			"paleotest:metasequoia_wood",
+			"group:stick",
+			"paleotest:metasequoia_wood"
+		],
+		"method" : "normal",
+		"output" : "paleotest:fence_metasequoia 4",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "paleotest:metasequoia_wood",
+			"2" : "paleotest:metasequoia_wood",
+			"5" : "paleotest:metasequoia_wood",
+			"6" : "paleotest:metasequoia_wood"
+		},
+		"method" : "normal",
+		"output" : "paleotest:fence_rail_metasequoia 16",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"4" : "group:fossil",
+			"7" : "default:book",
+			"8" : "group:color_blue"
+		},
+		"method" : "normal",
+		"output" : "paleotest:field_guide",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleotest:fish_meat_cooked"
+		],
+		"method" : "cooking",
+		"output" : "paleotest:fish_meat_raw",
+		"time" : 5,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"default:steel_ingot",
+			"default:steel_ingot",
+			"default:steel_ingot",
+			"default:steel_ingot",
+			"default:copper_ingot",
+			"default:steel_ingot",
+			"default:bronze_ingot",
+			"default:bronze_ingot",
+			"default:bronze_ingot"
+		],
+		"method" : "normal",
+		"output" : "paleotest:fossil_analyzer",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleotest:mammal_meat_cooked"
+		],
+		"method" : "cooking",
+		"output" : "paleotest:mammal_meat_raw",
+		"time" : 5,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleotest:metasequoia_tree"
+		],
+		"method" : "normal",
+		"output" : "paleotest:metasequoia_wood 4",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"stairs:slab_metasequoia_wood",
+			"stairs:slab_metasequoia_wood"
+		],
+		"method" : "normal",
+		"output" : "paleotest:metasequoia_wood",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"stairs:stair_metasequoia_wood",
+			"stairs:stair_metasequoia_wood",
+			"stairs:stair_metasequoia_wood",
+			"stairs:stair_metasequoia_wood"
+		],
+		"method" : "normal",
+		"output" : "paleotest:metasequoia_wood 3",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"farming:string",
+			"wool:pink",
+			"farming:string",
+			"wool:pink",
+			"farming:cotton",
+			"wool:pink",
+			"farming:string",
+			"wool:pink",
+			"farming:string"
+		],
+		"method" : "normal",
+		"output" : "paleotest:pursuit_ball",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleotest:reptile_meat_cooked"
+		],
+		"method" : "cooking",
+		"output" : "paleotest:reptile_meat_raw",
+		"time" : 5,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"wool:white",
+			"default:wood",
+			"wool:white",
+			"wool:white",
+			"default:wood",
+			"wool:white",
+			"default:tree",
+			"default:tree",
+			"default:tree"
+		],
+		"method" : "normal",
+		"output" : "paleotest:scratching_post",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"4" : "default:steelblock",
+			"5" : "default:steelblock",
+			"6" : "default:steelblock",
+			"7" : "default:steelblock",
+			"8" : "default:steelblock",
+			"9" : "default:steelblock"
+		},
+		"method" : "normal",
+		"output" : "paleotest:steel 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"3" : "farming:cotton",
+			"5" : "default:stick",
+			"6" : "farming:cotton",
+			"7" : "default:stick",
+			"9" : "farming:cotton"
+		},
+		"method" : "normal",
+		"output" : "paleotest:whip",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"paleotest:metasequoia_wood",
+			"paleotest:metasequoia_wood",
+			"paleotest:metasequoia_wood"
+		],
+		"method" : "normal",
+		"output" : "stairs:slab_metasequoia_wood 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleotest:metasequoia_wood",
+			"4" : "paleotest:metasequoia_wood",
+			"6" : "paleotest:metasequoia_wood",
+			"7" : "paleotest:metasequoia_wood",
+			"8" : "paleotest:metasequoia_wood",
+			"9" : "paleotest:metasequoia_wood"
+		},
+		"method" : "normal",
+		"output" : "stairs:stair_inner_metasequoia_wood 7",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"3" : "paleotest:metasequoia_wood",
+			"5" : "paleotest:metasequoia_wood",
+			"6" : "paleotest:metasequoia_wood",
+			"7" : "paleotest:metasequoia_wood",
+			"8" : "paleotest:metasequoia_wood",
+			"9" : "paleotest:metasequoia_wood"
+		},
+		"method" : "normal",
+		"output" : "stairs:stair_metasequoia_wood 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "paleotest:metasequoia_wood",
+			"4" : "paleotest:metasequoia_wood",
+			"5" : "paleotest:metasequoia_wood",
+			"6" : "paleotest:metasequoia_wood"
+		},
+		"method" : "normal",
+		"output" : "stairs:stair_outer_metasequoia_wood 6",
+		"type" : "normal",
+		"width" : 3
+	}
+]

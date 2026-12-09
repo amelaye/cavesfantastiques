@@ -1,0 +1,11 @@
+{
+	"args" : 
+	{
+		"axe" : "xz",
+		"mode" : "complete"
+	},
+	"duree_s" : 37.5,
+	"message" : "cavit\u00e9 (-1993,-1922,2030) (complete)",
+	"ok" : true,
+	"scenario" : "cavite"
+}

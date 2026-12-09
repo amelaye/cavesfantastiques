@@ -1,0 +1,21 @@
+{
+  "scenario": "vue",
+  "args": "x1=-2158;y1=-1976;z1=2017;x2=-1748;y2=-1868;z2=2171;creatures=1;sortie=vue-chateau",
+  "ok": true,
+  "date": "2026-12-09 20:53:52",
+  "duree_s": 34,
+  "luanti": "Luanti 5.18.0 (OSX)",
+  "seed": "42",
+  "mapgen": "v7",
+  "mapgen_limit": 10000,
+  "mods": {
+    "friandises": {"role": "etudie", "rev": "39a0ff8", "path": "/Users/amelaye/Documents/Friandises"},
+    "paleocave": {"role": "etudie", "rev": "87ebbd0", "path": "/Users/amelaye/Documents/Prehistocave"},
+    "paleotest": {"role": "contenu", "rev": "-", "path": "/Users/amelaye/Documents/CavesFantastiques/.deps/mods/paleotest"},
+    "farming": {"role": "dep", "rev": "-", "path": "/Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming"},
+    "mobs": {"role": "dep", "rev": "-", "path": "/Users/amelaye/Documents/CavesFantastiques/.deps/mods/mobs"},
+    "mobkit": {"role": "dep", "rev": "-", "path": "/Users/amelaye/Documents/CavesFantastiques/.deps/mods/mobkit"},
+    "mob_core": {"role": "dep", "rev": "-", "path": "/Users/amelaye/Documents/CavesFantastiques/.deps/mods/mob_core"},
+    "moreblocks": {"role": "option", "rev": "-", "path": "/Users/amelaye/Documents/CavesFantastiques/.deps/mods/moreblocks"}
+  }
+}

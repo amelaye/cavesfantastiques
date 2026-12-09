@@ -1,0 +1,11 @@
+{
+	"args" : 
+	{
+		"axe" : "xz",
+		"demi" : "140"
+	},
+	"duree_s" : 49,
+	"message" : "caverne 1, zone \u00b1140 autour de (1845,-2400,-5892)",
+	"ok" : true,
+	"scenario" : "caverne"
+}

@@ -1,0 +1,17 @@
+{
+	"args" : 
+	{
+		"creatures" : "1",
+		"sortie" : "vue-lac",
+		"x1" : "-2238",
+		"x2" : "-1982",
+		"y1" : "-1976",
+		"y2" : "-1868",
+		"z1" : "1889",
+		"z2" : "2171"
+	},
+	"duree_s" : 25.800000000000001,
+	"message" : "zone de 257 \u00d7 109 \u00d7 283 export\u00e9e, 26 cr\u00e9atures",
+	"ok" : true,
+	"scenario" : "vue"
+}

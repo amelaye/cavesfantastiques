@@ -1,0 +1,228 @@
+<title>Carnet des Caves fantastiques</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Kalam:wght@300;400;700&family=Reenie+Beanie&display=swap">
+<style>
+/* Mise en page : un carnet de voyage ouvert sur une seule colonne de papier quadrillé ; photos tirées sur papier
+   photo et scotchées de travers, schémas de recettes au crayon, notes de marge au stylo bleu. */
+:root {
+  --table: #d9cbb0;          /* le bureau sous le carnet */
+  --papier: #f4ecd9;         /* la page */
+  --carreau: rgba(70, 105, 160, .11);
+  --encre: #36281e;          /* encre sépia du texte */
+  --crayon: #5a5046;         /* traits de crayon des schémas */
+  --stylo: #1f448c;          /* stylo bleu des légendes et des notes */
+  --friandise: #c2386f;
+  --paleo: #47772f;
+  --photo: #fbf9f3;          /* bord blanc des tirages */
+  --scotch: rgba(238, 224, 168, .66);
+  --ombre: rgba(70, 45, 20, .25);
+  --f-titre: "Caveat Brush", "Kalam", "Segoe Print", cursive;
+  --f-texte: "Kalam", "Segoe Print", "Comic Sans MS", cursive;
+  --f-note: "Reenie Beanie", "Kalam", cursive;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --table: #15120f; --papier: #2a241e; --carreau: rgba(170, 190, 230, .07); --encre: #ecdfc6; --crayon: #c3b5a1;
+    --stylo: #a3bdf5; --friandise: #f28db6; --paleo: #a4d389; --photo: #ece4d4; --scotch: rgba(214, 192, 120, .36);
+    --ombre: rgba(0, 0, 0, .55); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --table: #15120f; --papier: #2a241e; --carreau: rgba(170, 190, 230, .07); --encre: #ecdfc6; --crayon: #c3b5a1;
+  --stylo: #a3bdf5; --friandise: #f28db6; --paleo: #a4d389; --photo: #ece4d4; --scotch: rgba(214, 192, 120, .36);
+  --ombre: rgba(0, 0, 0, .55); color-scheme: dark;
+}
+
+/* une langue à la fois : FR par défaut, EN avec data-langue="en" */
+body [lang="en"] { display: none !important; }
+:root[data-langue="en"] body [lang="en"] { display: revert !important; }
+:root[data-langue="en"] body [lang="fr"] { display: none !important; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--table); color: var(--encre); font-family: var(--f-texte); font-size: 1.06rem;
+  line-height: 1.6; padding-block: 28px 60px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.page {
+  max-width: 1060px; margin: 0 auto; background-color: var(--papier);
+  background-image: linear-gradient(var(--carreau) 1px, transparent 1px), linear-gradient(90deg, var(--carreau) 1px, transparent 1px);
+  background-size: 22px 22px; padding: 44px clamp(16px, 5vw, 64px) 70px; border-radius: 3px 10px 6px 4px;
+  box-shadow: 0 2px 0 var(--ombre), 0 18px 40px var(--ombre); position: relative;
+}
+.page::before { /* reliure */
+  content: ""; position: absolute; left: 14px; top: 30px; bottom: 30px; width: 10px;
+  background: radial-gradient(circle, var(--table) 4px, transparent 5px) 0 0 / 10px 28px repeat-y; opacity: .8;
+}
+h1, h2, h3, h4 { font-family: var(--f-titre); font-weight: 400; text-wrap: balance; margin: 0; line-height: 1.15; }
+p { margin: .5em 0; max-width: 68ch; }
+strong, b { font-weight: 700; }
+code { font-family: var(--f-texte); font-weight: 700; color: var(--stylo); }
+
+/* couverture */
+.couverture { display: grid; gap: 6px; margin-bottom: 26px; position: relative; padding-right: 120px; }
+.couverture h1 { font-size: clamp(2.6rem, 7vw, 4.4rem); }
+.couverture .sous { font-family: var(--f-note); font-size: 1.7rem; color: var(--stylo); margin: 0; transform: rotate(-1deg); }
+.langues {
+  position: absolute; top: 0; right: 0; display: flex; gap: 4px; font-family: var(--f-titre); font-size: 1.3rem;
+}
+.langues button {
+  font: inherit; color: var(--encre); background: transparent; border: 2px solid var(--crayon); padding: 2px 12px;
+  border-radius: 14px 4px 12px 5px; cursor: pointer;
+}
+.langues button[aria-pressed="true"] { background: var(--encre); color: var(--papier); }
+.langues button:focus-visible { outline: 3px solid var(--stylo); outline-offset: 2px; }
+
+/* sommaire en onglets */
+.sommaire { display: flex; flex-wrap: wrap; gap: 18px; padding: 0; margin: 0 0 30px; list-style: none; }
+.onglet { border-left: 6px solid var(--teinte); padding: 4px 16px 6px; background: color-mix(in srgb, var(--teinte) 10%, transparent); border-radius: 0 12px 10px 0; }
+.onglet > a { font-family: var(--f-titre); font-size: 1.8rem; color: var(--teinte); text-decoration: none; }
+.onglet ul { list-style: none; padding: 0; margin: 0; display: flex; gap: 12px; flex-wrap: wrap; }
+.onglet ul a { color: var(--encre); font-size: .95rem; }
+
+/* chapitres */
+.chapitre { margin-top: 56px; }
+.titre-chapitre { border-bottom: 3px solid var(--teinte); border-radius: 0 0 40% 8% / 0 0 6px 3px; padding-bottom: 4px; margin-bottom: 18px; }
+.titre-chapitre .num { font-family: var(--f-note); font-size: 1.6rem; color: var(--teinte); margin: 0; }
+.titre-chapitre h2 { font-size: clamp(2.4rem, 6vw, 3.6rem); color: var(--teinte); }
+h3 { font-size: 2.1rem; margin: 46px 0 10px; display: inline-block; position: relative; }
+h3::after { /* soulignement au feutre */
+  content: ""; position: absolute; left: -4px; right: -10px; bottom: 2px; height: 10px; z-index: -1;
+  background: var(--teinte); opacity: .22; border-radius: 40% 60% 50% 45%; transform: rotate(-1deg);
+}
+h4 { font-size: 1.45rem; margin: 18px 0 4px; }
+.petit { font-size: .92rem; color: var(--crayon); }
+
+/* notes de marge au stylo bleu */
+.note {
+  font-family: var(--f-note); color: var(--stylo); font-size: 1.55rem; line-height: 1.15; max-width: 34ch;
+  margin: 10px 0 10px 18px; transform: rotate(-1.5deg); padding-left: 22px; position: relative;
+}
+.note::before { content: "↳"; position: absolute; left: 0; top: 0; }
+
+.deux { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.recit, .album { min-width: 0; }
+.album { display: grid; gap: 26px; padding-top: 8px; }
+
+/* photos scotchées */
+.photo {
+  margin: 0; background: var(--photo); padding: 10px 10px 8px; box-shadow: 0 3px 8px var(--ombre);
+  transform: rotate(var(--tilt, 0deg)); position: relative; max-width: 100%;
+}
+.photo img { display: block; width: 100%; height: auto; }
+.photo figcaption { font-family: var(--f-note); color: #1f448c; font-size: 1.32rem; line-height: 1.1; padding: 8px 4px 2px; }
+.photo::before, .photo::after {
+  content: ""; position: absolute; width: 92px; height: 26px; background: var(--scotch); top: -12px;
+  box-shadow: 0 1px 2px var(--ombre); clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 2% 96%, 0 50%);
+}
+.photo::before { left: -16px; transform: rotate(-32deg); }
+.photo::after { right: -16px; transform: rotate(29deg); }
+.releves { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 30px; margin-top: 30px; align-items: start; }
+
+.terrain {
+  border: 2px dashed var(--crayon); border-radius: 10px 4px 12px 6px; padding: 10px 16px; margin: 18px 0;
+  transform: rotate(.4deg); background: color-mix(in srgb, var(--papier) 70%, transparent);
+}
+.terrain p { margin: .15em 0; }
+
+/* structures et coffres */
+.structures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 4px 28px; }
+.structure h4 { color: var(--teinte); }
+.reperes ul, .butin { list-style: none; padding: 0; margin: 4px 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.reperes li, .butin li { display: flex; align-items: center; gap: 6px; }
+.coffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 24px; margin-top: 16px; }
+.coffre { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .98rem; }
+th { font-family: var(--f-titre); font-weight: 400; font-size: 1.2rem; text-align: left; border-bottom: 2px solid var(--crayon); }
+td { border-bottom: 1px solid color-mix(in srgb, var(--crayon) 35%, transparent); padding: 2px 6px 2px 0; vertical-align: middle; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* créatures */
+.betes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 470px), 1fr)); gap: 34px 30px; margin-top: 18px; }
+.bete { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 18px; align-items: start; }
+.polaroid {
+  background: var(--photo); padding: 8px 8px 4px; box-shadow: 0 3px 8px var(--ombre); transform: rotate(var(--tilt));
+  position: relative;
+}
+.polaroid > img:first-child { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; background: #e8e2d6; }
+.polaroid::before {
+  content: ""; position: absolute; width: 70px; height: 22px; background: var(--scotch); top: -10px; left: 50%;
+  transform: translateX(-50%) rotate(-3deg); clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 2% 96%, 0 50%);
+}
+.croquis { position: absolute; right: -18px; bottom: 26px; width: 74px; height: 74px; transform: rotate(8deg); background: var(--photo); padding: 3px; box-shadow: 0 2px 5px var(--ombre); }
+.nom-bete { font-family: var(--f-titre); font-size: 1.35rem; color: #36281e; text-align: center; margin: 4px 0 0; }
+.fiche-bete { min-width: 0; }
+.fiche-bete h4 { font-size: 1.25rem; color: var(--teinte); margin: 10px 0 0; }
+.fiche-bete p { margin: .2em 0; }
+.stats { display: flex; flex-wrap: wrap; gap: 4px 16px; font-weight: 700; }
+.qte { font-family: var(--f-note); font-size: 1.3rem; color: var(--stylo); }
+
+/* blocs */
+.famille h4 { color: var(--teinte); }
+.blocs { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 6px 16px; }
+.blocs li { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.bn { min-width: 0; }
+.miam, .lum, .formes { font-family: var(--f-note); font-size: 1.25rem; color: var(--stylo); white-space: nowrap; }
+
+/* recettes au crayon */
+.recettes { display: flex; flex-wrap: wrap; gap: 22px 30px; margin-top: 14px; }
+.recette { margin: 0; transform: rotate(var(--tilt)); color: var(--crayon); max-width: 100%; }
+.recette svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.recette figcaption { color: var(--encre); font-size: .98rem; margin-top: -4px; padding-left: 14px; }
+.recette .type { font-family: var(--f-note); font-size: 1.15rem; color: var(--stylo); }
+.schema .qte { font-family: var(--f-note); font-size: 22px; fill: var(--stylo); stroke: none; }
+.schema .flamme { fill: #e2702c; stroke: #a8431a; stroke-width: 1; opacity: .85; }
+
+img.ico, .ico, .px, image.px { image-rendering: pixelated; image-rendering: crisp-edges; }
+.ico { flex: none; }
+.ico.vide { display: inline-block; border: 1px dashed var(--crayon); border-radius: 4px; }
+.ico.gros { filter: drop-shadow(0 1px 0 var(--ombre)); }
+
+.fin { margin-top: 60px; font-family: var(--f-note); font-size: 1.4rem; color: var(--stylo); text-align: right; transform: rotate(-1deg); }
+
+@media (max-width: 760px) {
+  .deux, .releves { grid-template-columns: minmax(0, 1fr); }
+  .bete { grid-template-columns: minmax(0, 1fr); }
+  .polaroid { max-width: 220px; }
+  .couverture { padding-right: 0; padding-top: 44px; }
+  .page::before { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+html { scroll-behavior: smooth; }
+</style>
+
+<div class="page">
+  <header class="couverture">
+    <div class="langues" role="group" aria-label="Langue / Language">
+      <button type="button" id="btn-fr" data-langue="fr" aria-pressed="true">FR</button>
+      <button type="button" id="btn-en" data-langue="en" aria-pressed="false">EN</button>
+    </div>
+    <h1><span lang="fr">Carnet de voyage</span><span lang="en">Travel journal</span></h1>
+    <p class="sous"><span lang="fr">Deux caves fantastiques sous la carte de Luanti : les Caves friandises et les Paléocaves.</span><span lang="en">Two fantastic caves beneath the Luanti map: the Caves friandises and the Paléocaves.</span></p>
+  </header>
+  <ul class="sommaire">{{SOMMAIRE}}</ul>
+  {{CHAPITRES}}
+  <p class="fin"><span lang="fr">Relevés faits dans le vrai moteur Luanti 5.18, graine 42. Chaque chiffre vient du jeu.</span><span lang="en">Surveyed in the real Luanti 5.18 engine, seed 42. Every number comes from the game.</span></p>
+</div>
+<script>
+(function () {
+  var root = document.documentElement, lang = "fr";
+  try { lang = localStorage.getItem("carnet-langue") || lang; } catch (e) {}
+  if (location.hash === "#en" || location.hash === "#fr") lang = location.hash.slice(1);
+  function set(l) {
+    root.setAttribute("data-langue", l);
+    root.setAttribute("lang", l);
+    document.querySelectorAll(".langues button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-langue") === l ? "true" : "false");
+    });
+    try { localStorage.setItem("carnet-langue", l); } catch (e) {}
+  }
+  document.querySelectorAll(".langues button").forEach(function (b) {
+    b.addEventListener("click", function () { set(b.getAttribute("data-langue")); });
+  });
+  set(lang);
+})();
+</script>

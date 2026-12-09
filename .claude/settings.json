@@ -1,0 +1,54 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.claude/sim/sim.sh *)",
+      "Bash(.claude/sim/deps.sh *)",
+      "Bash(python3 .claude/outils/*)",
+      "Bash(node .claude/outils/*)",
+      "Bash(luacheck *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/session_start.sh",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/garde_mods.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/lint_lua.sh",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/carnet_auto.sh",
+            "timeout": 240,
+            "statusMessage": "Régénération du carnet en jeu..."
+          }
+        ]
+      }
+    ]
+  }
+}

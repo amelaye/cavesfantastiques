@@ -1,0 +1,59 @@
+[
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "close opened chests on load",
+		"mod_origin" : "friandises",
+		"name" : "friandises:close_gingerbread_chest_open",
+		"nodenames" : 
+		[
+			"friandises:gingerbread_chest_open"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Stock gingerbread chests",
+		"mod_origin" : "friandises",
+		"name" : "friandises:stock_gingerbread_chests",
+		"nodenames" : 
+		[
+			"friandises:gingerbread_chest_loot",
+			"friandises:gingerbread_chest_treasure"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Sweetish fish of the lakes",
+		"mod_origin" : "friandises",
+		"name" : "friandises:sweetish_fish_lakes",
+		"nodenames" : 
+		[
+			"friandises:purple_soda_source"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Gingerbread men of the towns",
+		"mod_origin" : "friandises",
+		"name" : "friandises:gingerbread_men",
+		"nodenames" : 
+		[
+			"friandises:gingerbread_man_spawn"
+		],
+		"run_at_every_load" : true
+	}
+]

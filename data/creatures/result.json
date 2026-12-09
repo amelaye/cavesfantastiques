@@ -1,0 +1,10 @@
+{
+	"args" : 
+	{
+		"duree" : "20"
+	},
+	"duree_s" : 27.600000000000001,
+	"message" : "23 cr\u00e9atures simul\u00e9es 20 s",
+	"ok" : true,
+	"scenario" : "creatures"
+}

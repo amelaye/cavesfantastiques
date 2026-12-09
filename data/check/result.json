@@ -1,0 +1,10 @@
+{
+	"args" : 
+	{
+		"attente" : "3"
+	},
+	"duree_s" : 7.7000000000000002,
+	"message" : "chargement OK",
+	"ok" : true,
+	"scenario" : "check"
+}

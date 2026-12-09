@@ -1,0 +1,30 @@
+[
+	{
+		"description_en" : "Show the nearest candy cavity",
+		"description_fr" : "Affiche la caverne de bonbons la plus proche",
+		"mod" : "friandises",
+		"name" : "candycave",
+		"privs" : 
+		{
+			"teleport" : true
+		}
+	},
+	{
+		"description_en" : "Open the travel journal of the fantastic caves (fr or en forces the language)",
+		"description_fr" : "Ouvre le carnet de voyage des caves fantastiques (fr ou en force la langue)",
+		"mod" : "cavesfantastiques",
+		"name" : "carnet",
+		"params" : "[fr|en]",
+		"privs" : null
+	},
+	{
+		"description_en" : "Show the nearest primordial cavern",
+		"description_fr" : "Affiche la caverne primordiale la plus proche",
+		"mod" : "paleocave",
+		"name" : "paleocave",
+		"privs" : 
+		{
+			"teleport" : true
+		}
+	}
+]

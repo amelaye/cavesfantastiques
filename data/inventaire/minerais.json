@@ -1,0 +1,111 @@
+[
+	{
+		"clust_num_ores" : 5,
+		"clust_scarcity" : 262144,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:fossil_block",
+		"ore_type" : "scatter",
+		"wherein" : "default:stone",
+		"y_max" : 64,
+		"y_min" : -32
+	},
+	{
+		"clust_num_ores" : 5,
+		"clust_scarcity" : 4096,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:fossil_block",
+		"ore_type" : "scatter",
+		"wherein" : "default:stone",
+		"y_max" : -128,
+		"y_min" : -31000
+	},
+	{
+		"clust_num_ores" : 4,
+		"clust_scarcity" : 32768,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:fossil_block",
+		"ore_type" : "scatter",
+		"wherein" : "default:stone",
+		"y_max" : -32,
+		"y_min" : -128
+	},
+	{
+		"biomes" : 
+		[
+			"everness:mineral_waters_under"
+		],
+		"clust_num_ores" : 4,
+		"clust_scarcity" : 32768,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:fossil_block",
+		"ore_type" : "scatter",
+		"wherein" : 
+		[
+			"everness:mineral_cave_stone"
+		],
+		"y_max" : -256,
+		"y_min" : -31000
+	},
+	{
+		"biomes" : 
+		[
+			"everness:mineral_waters_under"
+		],
+		"clust_num_ores" : 5,
+		"clust_scarcity" : 4096,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:fossil_block",
+		"ore_type" : "scatter",
+		"wherein" : 
+		[
+			"everness:mineral_cave_stone"
+		],
+		"y_max" : -256,
+		"y_min" : -31000
+	},
+	{
+		"biomes" : 
+		[
+			"everness:mineral_waters_under"
+		],
+		"clust_num_ores" : 5,
+		"clust_scarcity" : 262144,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:fossil_block",
+		"ore_type" : "scatter",
+		"wherein" : 
+		[
+			"everness:mineral_cave_stone"
+		],
+		"y_max" : -256,
+		"y_min" : -31000
+	},
+	{
+		"clust_num_ores" : 4,
+		"clust_scarcity" : 32768,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:suspicious_permafrost",
+		"ore_type" : "scatter",
+		"wherein" : "default:permafrost",
+		"y_max" : 256,
+		"y_min" : -256
+	},
+	{
+		"clust_num_ores" : 5,
+		"clust_scarcity" : 32768,
+		"clust_size" : 3,
+		"fonctions" : null,
+		"ore" : "paleotest:suspicious_permafrost",
+		"ore_type" : "scatter",
+		"wherein" : "default:permafrost_with_stones",
+		"y_max" : 256,
+		"y_min" : -256
+	}
+]

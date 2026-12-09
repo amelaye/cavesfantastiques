@@ -1,0 +1,48 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 7.0515 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « vue » : départ
+ACTION[Server]: [cfsim] cavernes primordiales placées (la première en 1845, -5892)
+ACTION[Server]: [cfsim] zone 435 × 141 × 312 = 19.1 millions de nœuds
+ACTION[Server]: [cfsim] génération de (1628,-2450,-5986) à (2062,-2310,-5675)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:thylacoleo')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:stegosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:smilodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:spinosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:triceratops')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:pteranodon')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:dire_wolf')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:sarcosuchus')
+WARNING[Server]: Deprecated call to set_bone_position, use set_bone_override instead (at /Users/amelaye/Documents/CavesFantastiques/.deps/mods/paleotest/mobs/sarcosuchus.lua:246)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:velociraptor')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:mosasaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:plesiosaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:dunkleosteus')
+ACTION[Emerge-0]: [cfsim] génération : 10 % (5880 blocs)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:mammoth')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:carnotaurus')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:elasmotherium')
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:quetzalcoatlus')
+ACTION[Emerge-0]: [cfsim] génération : 30 % (5880 blocs)
+WARNING[Server]: Reading initial object properties directly from an entity definition is deprecated, move it to the 'initial_properties' table instead. (Property 'physical' in entity 'paleotest:procoptodon')
+ACTION[Emerge-0]: [cfsim] génération : 50 % (5880 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 70 % (5880 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (5880 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 42.7 s (5880 blocs de 16³)
+ACTION[Server]: [cfsim] écrit noeuds.bin.z (2323 Ko, 37377 Ko décompressé)
+ACTION[Server]: [cfsim] écrit lumiere.bin.z (453 Ko, 18689 Ko décompressé)
+ACTION[Server]: [cfsim] écrit param2.bin.z (33 Ko, 18689 Ko décompressé)
+WARNING[Server]: Server: Maximum lag peaked at 22.2697 (steplen=0.09)
+ACTION[Server]: [cfsim] créatures posées par les générateurs : 100 (après 4 s)
+ACTION[Server]: [cfsim] créatures : paleotest:triceratops=12 paleotest:mammoth=11 paleotest:velociraptor=9 paleotest:stegosaurus=7 paleotest:sarcosuchus=7 paleotest:pteranodon=6 paleotest:carnotaurus=4 paleotest:spinosaurus=4 paleotest:plesiosaurus=4 paleotest:dire_wolf=3 paleotest:procoptodon=2 paleotest:smilodon=2 paleotest:mosasaurus=1 paleotest:quetzalcoatlus=1 paleotest:elasmotherium=1 paleotest:thylacoleo=1 paleotest:dunkleosteus=1
+ACTION[Server]: [cfsim] écrit vue.json (35 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : zone de 435 × 141 × 312 exportée, 76 créatures

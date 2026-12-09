@@ -1,0 +1,16 @@
+{
+	"args" : 
+	{
+		"sortie" : "vue-volcan",
+		"x1" : "1628",
+		"x2" : "2062",
+		"y1" : "-2450",
+		"y2" : "-2310",
+		"z1" : "-5986",
+		"z2" : "-5675"
+	},
+	"duree_s" : 79.200000000000003,
+	"message" : "zone de 435 \u00d7 141 \u00d7 312 export\u00e9e, 76 cr\u00e9atures",
+	"ok" : true,
+	"scenario" : "vue"
+}

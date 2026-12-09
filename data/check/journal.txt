@@ -1,0 +1,17 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Server]: Server: Maximum lag peaked at 2.34309 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « check » : départ
+ACTION[Server]: [cfsim] friandises : 100 nœuds, 19 objets, 5 entités, 7 ABM, 4 LBM
+ACTION[Server]: [cfsim] paleocave : 211 nœuds, 0 objets, 0 entités, 1 ABM, 0 LBM
+ACTION[Server]: [cfsim] paleotest : 23 nœuds, 76 objets, 30 entités, 0 ABM, 0 LBM
+ACTION[Server]: [cfsim] écrit bilan.json (3 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : chargement OK
