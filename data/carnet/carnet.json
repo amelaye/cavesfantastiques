@@ -14,15 +14,15 @@
 			"nom" : "Caves friandises"
 		},
 		{
-			"debut" : 25,
+			"debut" : 29,
 			"mod" : "paleocave",
 			"nom" : "Pal\u00e9ocaves"
 		}
 	],
-	"doubles_pages" : 28,
+	"doubles_pages" : 31,
 	"erreurs" : null,
 	"objets_absents" : null,
-	"pages" : 56,
+	"pages" : 62,
 	"textures" : 
 	[
 		"cavesfantastiques_cadre.png",

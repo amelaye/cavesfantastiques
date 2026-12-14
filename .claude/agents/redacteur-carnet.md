@@ -11,7 +11,7 @@ Méthode :
 1. Lis la fiche et les notes de la cave, puis les images disponibles (`guide/images/`, `photos.json`).
 2. Écris ou révise `guide/textes/<cave>.fr.md` puis `guide/textes/<cave>.en.md` au format du skill `guide-carnet`,
    section par section, dans l'ordre du plan, avec les mêmes faits dans les deux langues. Les chiffres viennent des
-   fiches ; tu ne recopies pas les tableaux, `carnet.py` les ajoute.
+   fiches ; tu ne recopies pas les tableaux, `livre.py` les ajoute.
 3. `python3 .claude/outils/livre.py` (le hook le fait aussi après chaque texte), `.claude/sim/sim.sh run carnet`,
    puis `python3 .claude/outils/apercu.py data/carnet/fs_fr_NN.txt` sur les doubles pages touchées, en FR et en EN :
    regarde-les (texte coupé, blancs, chevauchements) et corrige.

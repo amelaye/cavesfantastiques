@@ -227,17 +227,13 @@ end
 function render.coffre(fs, p, r, L)
 	titre(fs, p.titre[L], r.x, r.y, 0.7, r.w)
 	hypertext(fs, r.x, r.y + 0.8, r.w, 0.6, "cfl_note", "<i>" .. p.note[L] .. "</i>", 14, BLUE)
-	local rows = #p.objets
-	local cols = rows > 15 and 2 or 1
-	local per = math.ceil(rows / cols)
-	local cw = r.w / cols
-	local rh = math.min(0.6, (r.h - 1.6) / per)
+	-- une seule colonne : 15 objets par page au plus (livre.py coupe la liste)
+	local rh = math.min(0.6, (r.h - 1.6) / math.max(#p.objets, 1))
 	for i, o in ipairs(p.objets) do
-		local c = math.floor((i - 1) / per)
-		local x, y = r.x + c * cw, r.y + 1.5 + ((i - 1) % per) * rh
-		item(fs, x, y, rh - 0.05, o.name, o[L])
-		label(fs, x + rh + 0.05, y + rh / 2, o[L])
-		label(fs, x + cw - (cols == 2 and 1.6 or 1.9), y + rh / 2, ("%s %%  %d–%d"):format(o.pct, o.min, o.max))
+		local y = r.y + 1.5 + (i - 1) * rh
+		item(fs, r.x, y, rh - 0.05, o.name, o[L])
+		label(fs, r.x + rh + 0.05, y + rh / 2, o[L])
+		label(fs, r.x + r.w - 2.0, y + rh / 2, ("%s %%  %d–%d"):format(o.pct, o.min, o.max))
 	end
 end
 
@@ -254,29 +250,30 @@ function render.creature(fs, p, r, L)
 	hypertext(fs, r.x + pw + 0.3, r.y + 1.0, r.w - pw - 0.3, 2.6, "cfl_stats", p.stats[L], 16)
 	local y = r.y + math.max(ph, 3.4) + 0.15
 	local desc = p.texte[L] ~= "" and p.texte[L] or nil
+	-- le butin en une colonne, un objet par ligne, en bas de la page : les textes au-dessus se resserrent
+	-- s'il faut lui faire de la place
+	local rows = math.max(#p.butin, 1)
+	local need = (desc and 1.95 or 0) + 2 * 1.85
+	local k = math.min(1, (r.y + r.h - 0.55 - 0.6 * rows - y) / need) -- au-dessus des flèches
 	if desc then
-		hypertext(fs, r.x, y, r.w, 1.9, "cfl_desc", desc, 15)
-		y = y + 1.95
+		hypertext(fs, r.x, y, r.w, 1.95 * k - 0.05, "cfl_desc", desc, 15)
+		y = y + 1.95 * k
 	end
 	for _, key in ipairs({"apprivoiser", "reproduction"}) do
 		titre(fs, p.titres[key][L], r.x, y, 0.5, r.w)
-		hypertext(fs, r.x, y + 0.5, r.w, 1.35, "cfl_" .. key, p[key][L], 15)
-		y = y + 1.85
+		hypertext(fs, r.x, y + 0.5, r.w, 1.85 * k - 0.5, "cfl_" .. key, p[key][L], 15)
+		y = y + 1.85 * k
 	end
 	titre(fs, p.titres.butin[L], r.x, y, 0.5, r.w)
 	y = y + 0.55
-	local x = r.x
 	for _, b in ipairs(p.butin) do
-		item(fs, x, y, 0.6, b.name, b[L])
+		item(fs, r.x, y, 0.55, b.name, b[L])
 		local txt = ("%s %d–%d"):format(b[L], b.min or 0, b.max or 0)
 		if b.chance and b.chance > 1 then
 			txt = txt .. (" (1/%d)"):format(b.chance)
 		end
-		label(fs, x + 0.68, y + 0.3, txt)
-		x = x + r.w / 2
-		if x > r.x + r.w - 1 then
-			x, y = r.x, y + 0.65
-		end
+		label(fs, r.x + 0.68, y + 0.28, txt)
+		y = y + 0.6
 	end
 end
 
@@ -290,12 +287,10 @@ function render.blocs(fs, p, r, L)
 		hypertext(fs, r.x, y, r.w, 1.5, "cfl_intro", p.intro[L], 15)
 		y = y + 1.5
 	end
-	local per = math.ceil(#p.blocs / 2)
-	local rh = math.min(0.68, (r.h - (y - r.y)) / per)
-	local cw = r.w / 2
+	-- une seule colonne : 11 blocs sous le titre, 15 sur les pages suivantes (livre.py coupe la liste)
+	local rh = math.min(0.68, (r.h - (y - r.y)) / math.max(#p.blocs, 1))
 	for i, b in ipairs(p.blocs) do
-		local c = math.floor((i - 1) / per)
-		local x, yy = r.x + c * cw, y + ((i - 1) % per) * rh
+		local x, yy = r.x, y + (i - 1) * rh
 		item(fs, x, yy, rh - 0.06, b.name, b[L])
 		local extra = {}
 		if b.pv then
@@ -326,11 +321,10 @@ function render.recettes(fs, p, r, L)
 		hypertext(fs, r.x, y, r.w, 1.3, "cfl_intro", p.intro[L], 15)
 		y = y + 1.3
 	end
-	local cw, rh = r.w / 2, (r.h - (y - r.y)) / 3
-	local cell = math.min(0.62, (rh - 0.55) / 3.2)
+	-- une seule colonne : une recette par ligne (grille, flèche, résultat, nom), 4 sous le titre, 5 ensuite
+	local rh, cell = 2.05, 0.56
 	for i, rec in ipairs(p.recettes) do
-		local c, row = (i - 1) % 2, math.floor((i - 1) / 2)
-		local x0, y0 = r.x + c * cw, y + row * rh
+		local x0, y0 = r.x, y + (i - 1) * rh
 		local g = 3 * cell + 0.16
 		if rec.type == "cuisson" then
 			image(fs, x0, y0, g, g * 240 / 220, "cavesfantastiques_four.png")
@@ -355,7 +349,8 @@ function render.recettes(fs, p, r, L)
 			label(fs, ax + 1.75, y0 + g / 2 + 0.5, "×" .. rec.nombre)
 			fs[#fs + 1] = ("style_type[label;textcolor=%s]"):format(INK)
 		end
-		hypertext(fs, x0, y0 + g + 0.02, cw - 0.1, rh - g - 0.02, "cfl_rec" .. i, rec[L], 14)
+		local tx = ax + 2.15
+		hypertext(fs, tx, y0 + g / 2 - 0.4, r.x + r.w - tx, 1.2, "cfl_rec" .. i, rec[L], 15)
 	end
 end
 

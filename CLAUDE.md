@@ -52,8 +52,7 @@ data/                               relevés du simulateur, un dossier par scén
   hooks/    session_start.sh, garde_mods.sh, lint_lua.sh, carnet_auto.sh   (branchés dans settings.json)
   sim/      sim.sh (simulateur headless), sim.conf, deps.sh, cfsim/ (sonde + scénarios)
   outils/   maj_carnet.sh (toute la chaîne), textures.py, photo.py, modele.py, vue.py, camera.mjs, donnees.py,
-            livre.py, apercu.py,
-            carnet.py + carnet_modele.html (version page web, secondaire)
+            livre.py, apercu.py
 ```
 
 ## Chaîne de fabrication

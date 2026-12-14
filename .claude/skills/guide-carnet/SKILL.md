@@ -64,5 +64,7 @@ Longueur : une structure ou une créature tient en 2 à 5 lignes ; au-delà le t
 ## Mise en page (src/livre.lua)
 formspec_version 6, livre 20 × 12,5 sous une rangée d'onglets alignés à droite ; pages : gauche x 1,55 → 9,45,
 droite x 10,55 → 19,0, hauteur 10,35. Types de page : couverture, sommaire (cliquable), texte (+ fiche, + vignettes),
-photos, structures, coffre, creature, blocs (24 par page), recettes (6 par page), blanc, fin. Un chapitre dont le mod
+photos, structures, coffre (15 objets par page), creature, blocs (11 sous le titre, puis 15 par page), recettes
+(4 sous le titre, puis 5 par page), blanc, fin. **Toutes les pages sont en une seule colonne** : en deux colonnes, les
+noms longs chevauchaient la colonne voisine en jeu (police plus grosse que dans l'aperçu). Un chapitre dont le mod
 n'est pas installé disparaît. Pas de symboles hors police du jeu (♥ ☀ ⚔ ↳) : des mots.

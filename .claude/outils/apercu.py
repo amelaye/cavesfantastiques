@@ -125,7 +125,7 @@ def main():
             parts.append(f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:{h}px;overflow:hidden;'
                          f'font:{size}px/1.25 Arial;color:{col};padding:4px;box-sizing:border-box;'
                          f'outline:1px dotted rgba(0,0,0,.08)">{hyper(f[3])}</div>')
-    page = (f'<html><body style="margin:0;background:#222">'
+    page = (f'<html><head><meta charset="utf-8"></head><body style="margin:0;background:#222">'
             f'<div style="position:relative;width:{W}px;height:{H}px">{"".join(parts)}</div></body></html>')
     tmp = os.path.splitext(out)[0] + ".html"
     with open(tmp, "w", encoding="utf-8") as fh:
@@ -133,6 +133,7 @@ def main():
     subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                     "--allow-file-access-from-files", "--virtual-time-budget=1500", f"--window-size={int(W)},{int(H)}",
                     f"--screenshot={out}", "file://" + tmp], check=True, capture_output=True)
+    os.remove(tmp)  # la page intermédiaire ne reste pas à côté de l'aperçu (data/carnet)
     print(out)
 
 

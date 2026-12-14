@@ -145,7 +145,7 @@ return {
 					h = 39,
 				},
 			},
-			page = 11,
+			page = 13,
 		}, {
 			titre = {
 				fr = {
@@ -159,7 +159,7 @@ return {
 					h = 42,
 				},
 			},
-			page = 17,
+			page = 19,
 		}, {
 			titre = {
 				fr = {
@@ -173,14 +173,14 @@ return {
 					h = 49,
 				},
 			},
-			page = 20,
+			page = 23,
 		}},
 	}, {
 		cave = "paleocaves",
 		mod = "paleocave",
 		nom = "Paléocaves",
 		couleur = "#47772f",
-		debut = 25,
+		debut = 29,
 		titre = {
 			tex = "cavesfantastiques_t_titre_palocaves_47772f_090beaba.png",
 			w = 251,
@@ -199,7 +199,7 @@ return {
 					h = 41,
 				},
 			},
-			page = 25,
+			page = 29,
 		}, {
 			titre = {
 				fr = {
@@ -213,7 +213,7 @@ return {
 					h = 40,
 				},
 			},
-			page = 29,
+			page = 33,
 		}, {
 			titre = {
 				fr = {
@@ -227,7 +227,7 @@ return {
 					h = 39,
 				},
 			},
-			page = 35,
+			page = 41,
 		}, {
 			titre = {
 				fr = {
@@ -241,7 +241,7 @@ return {
 					h = 42,
 				},
 			},
-			page = 55,
+			page = 61,
 		}, {
 			titre = {
 				fr = {
@@ -255,7 +255,7 @@ return {
 					h = 49,
 				},
 			},
-			page = 56,
+			page = 62,
 		}},
 	}},
 	pages = {{
@@ -796,7 +796,27 @@ return {
 			pct = 26.6,
 			min = 1,
 			max = 3,
-		}, {
+		}},
+		suite = false,
+	}, {
+		type = "coffre",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_coffres_de_la_tour_en_su_f489e414.png",
+				w = 515,
+				h = 50,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_candy_cane_tower_chests_43829490.png",
+				w = 385,
+				h = 49,
+			},
+		},
+		note = {
+			fr = "Sur 500 coffres fouillés : 11.5 piles en moyenne.",
+			en = "Out of 500 chests searched: 11.5 stacks on average.",
+		},
+		objets = {{
 			name = "friandises:sweetish_fish_candy",
 			fr = "Bonbon poisson",
 			en = "Sweetish Fish Candy",
@@ -888,7 +908,9 @@ return {
 			min = 1,
 			max = 1,
 		}},
-		suite = false,
+		suite = true,
+	}, {
+		type = "blanc",
 	}, {
 		type = "texte",
 		titre = {
@@ -909,7 +931,7 @@ return {
 				w = 278,
 				h = 324,
 			},
-			page = 12,
+			page = 14,
 			nom = {
 				fr = "Bonhomme en pain d'épices vivant",
 				en = "Living Gingerbread Man",
@@ -920,7 +942,7 @@ return {
 				w = 276,
 				h = 326,
 			},
-			page = 13,
+			page = 15,
 			nom = {
 				fr = "Ours en gélatine",
 				en = "Gummy Bear",
@@ -931,7 +953,7 @@ return {
 				w = 281,
 				h = 325,
 			},
-			page = 14,
+			page = 16,
 			nom = {
 				fr = "Rond de gelée",
 				en = "Jelly Ring",
@@ -942,7 +964,7 @@ return {
 				w = 280,
 				h = 329,
 			},
-			page = 15,
+			page = 17,
 			nom = {
 				fr = "Poisson en bonbon",
 				en = "Sweetish Fish",
@@ -1369,7 +1391,10 @@ return {
 			fr = "Bloc de glaçage rose",
 			en = "Block of Pink Frosting",
 			pv = 2,
-		}, {
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
 			name = "friandises:frosting_vanilla",
 			fr = "Bloc de glaçage à la vanille",
 			en = "Block of Vanilla Frosting",
@@ -1434,10 +1459,7 @@ return {
 			fr = "Sucre candi orange",
 			en = "Orange Rock Candy",
 			pv = 2,
-		}},
-	}, {
-		type = "blocs",
-		blocs = {{
+		}, {
 			name = "friandises:rock_candy_pink",
 			fr = "Sucre candi rose",
 			en = "Pink Rock Candy",
@@ -1447,7 +1469,10 @@ return {
 			fr = "Sucre candi vert",
 			en = "Green Rock Candy",
 			pv = 2,
-		}, {
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
 			name = "friandises:rock_candy_purple",
 			fr = "Sucre candi violet",
 			en = "Purple Rock Candy",
@@ -1529,7 +1554,10 @@ return {
 			en = "Lollipop Bunch",
 			pv = 1,
 			lumiere = 2,
-		}, {
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
 			name = "friandises:lollipop_stick",
 			fr = "Bâton de sucette",
 			en = "Lollipop Stick",
@@ -1565,10 +1593,7 @@ return {
 			fr = "Sucre d'orge",
 			en = "Candy Cane",
 			pv = 1,
-		}},
-	}, {
-		type = "blocs",
-		blocs = {{
+		}, {
 			name = "friandises:jelly_ring_candy",
 			fr = "Bonbon anneau",
 			en = "Jelly Ring Candy",
@@ -1650,7 +1675,10 @@ return {
 			nombre = 1,
 			fr = "Bloc de bonbon dur rose",
 			en = "Pink Hard Candy Block",
-		}, {
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
 			type = "sans forme",
 			grille = {{"farming:sugar_cube", "dye:green", ""}, {"", "", ""}, {"", "", ""}},
 			sortie = "friandises:hard_candy_green",
@@ -1664,10 +1692,7 @@ return {
 			nombre = 1,
 			fr = "Bloc de bonbon dur violet",
 			en = "Purple Hard Candy Block",
-		}},
-	}, {
-		type = "recettes",
-		recettes = {{
+		}, {
 			type = "forme",
 			grille = {{"friandises:chocolate_piece", "friandises:chocolate_piece", ""}, {"friandises:chocolate_piece", "friandises:chocolate_piece", ""}, {"", "", ""}},
 			sortie = "friandises:chocolate_block",
@@ -1688,7 +1713,10 @@ return {
 			nombre = 4,
 			fr = "Bloc de chocolat poli",
 			en = "Polished Block of Chocolate",
-		}, {
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
 			type = "forme",
 			grille = {{"friandises:chocolate_block_polished", "", ""}, {"friandises:chocolate_block_polished", "", ""}, {"", "", ""}},
 			sortie = "friandises:chocolate_block_chiseled",
@@ -1709,10 +1737,7 @@ return {
 			nombre = 1,
 			fr = "Bloc de gélatine",
 			en = "Gelatin Block",
-		}},
-	}, {
-		type = "recettes",
-		recettes = {{
+		}, {
 			type = "sans forme",
 			grille = {{"friandises:gelatin", "farming:sugar", ""}, {"", "", ""}, {"", "", ""}},
 			sortie = "friandises:jelly_ring_candy",
@@ -1726,7 +1751,10 @@ return {
 			nombre = 2,
 			fr = "Bonhomme en pain d'épices",
 			en = "Gingerbread Man",
-		}, {
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
 			type = "sans forme",
 			grille = {{"friandises:bucket_purple_soda", "vessels:glass_bottle", "vessels:glass_bottle"}, {"vessels:glass_bottle", "", ""}, {"", "", ""}},
 			sortie = "friandises:purple_soda_bottle",
@@ -1754,17 +1782,17 @@ return {
 			nombre = 2,
 			fr = "Cornet de glace",
 			en = "Ice Cream Cone",
-		}},
-	}, {
-		type = "recettes",
-		recettes = {{
+		}, {
 			type = "forme",
 			grille = {{"friandises:ice_cream_chocolate", "", ""}, {"friandises:wafer_block", "", ""}, {"", "", ""}},
 			sortie = "friandises:ice_cream_cone",
 			nombre = 2,
 			fr = "Cornet de glace",
 			en = "Ice Cream Cone",
-		}, {
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
 			type = "forme",
 			grille = {{"friandises:ice_cream_vanilla", "", ""}, {"friandises:wafer_block", "", ""}, {"", "", ""}},
 			sortie = "friandises:ice_cream_cone",
@@ -1881,7 +1909,7 @@ return {
 			image = {
 				tex = "cavesfantastiques_photo_11.png",
 				w = 695,
-				h = 411,
+				h = 368,
 			},
 			legende = {
 				fr = "Coupe de la caverne, relevée au fil de l'exploration.",
@@ -2149,7 +2177,27 @@ return {
 			pct = 22.2,
 			min = 1,
 			max = 1,
-		}, {
+		}},
+		suite = false,
+	}, {
+		type = "coffre",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_coffres_des_ruines_47772_c430617c.png",
+				w = 280,
+				h = 43,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_ruin_chests_47772f_16464dbe.png",
+				w = 183,
+				h = 41,
+			},
+		},
+		note = {
+			fr = "Sur 500 coffres fouillés : 8.4 piles en moyenne.",
+			en = "Out of 500 chests searched: 8.4 stacks on average.",
+		},
+		objets = {{
 			name = "paleotest:egg_brachiosaurus",
 			fr = "Œuf de brachiosaure",
 			en = "Brachiosaurus Egg",
@@ -2255,7 +2303,7 @@ return {
 			min = 1,
 			max = 1,
 		}},
-		suite = false,
+		suite = true,
 	}, {
 		type = "coffre",
 		titre = {
@@ -2379,7 +2427,27 @@ return {
 			pct = 3.8,
 			min = 1,
 			max = 2,
-		}, {
+		}},
+		suite = true,
+	}, {
+		type = "coffre",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_coffres_des_ruines_47772_c430617c.png",
+				w = 280,
+				h = 43,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_ruin_chests_47772f_16464dbe.png",
+				w = 183,
+				h = 41,
+			},
+		},
+		note = {
+			fr = "Sur 500 coffres fouillés : 8.4 piles en moyenne.",
+			en = "Out of 500 chests searched: 8.4 stacks on average.",
+		},
+		objets = {{
 			name = "default:sword_diamond",
 			fr = "Épée en diamant",
 			en = "Diamond Sword",
@@ -2619,7 +2687,7 @@ return {
 				w = 278,
 				h = 324,
 			},
-			page = 36,
+			page = 42,
 			nom = {
 				fr = "Vélociraptor",
 				en = "Velociraptor",
@@ -2630,7 +2698,7 @@ return {
 				w = 276,
 				h = 326,
 			},
-			page = 37,
+			page = 43,
 			nom = {
 				fr = "Stégosaure",
 				en = "Stegosaurus",
@@ -2641,7 +2709,7 @@ return {
 				w = 281,
 				h = 325,
 			},
-			page = 38,
+			page = 44,
 			nom = {
 				fr = "Tricératops",
 				en = "Triceratops",
@@ -2652,7 +2720,7 @@ return {
 				w = 280,
 				h = 329,
 			},
-			page = 39,
+			page = 45,
 			nom = {
 				fr = "Carnotaure",
 				en = "Carnotaurus",
@@ -2663,7 +2731,7 @@ return {
 				w = 278,
 				h = 324,
 			},
-			page = 40,
+			page = 46,
 			nom = {
 				fr = "Tyrannosaure",
 				en = "Tyrannosaurus",
@@ -2674,7 +2742,7 @@ return {
 				w = 276,
 				h = 326,
 			},
-			page = 41,
+			page = 47,
 			nom = {
 				fr = "Brachiosaure",
 				en = "Brachiosaurus",
@@ -2685,7 +2753,7 @@ return {
 				w = 281,
 				h = 325,
 			},
-			page = 42,
+			page = 48,
 			nom = {
 				fr = "Sarcosuchus",
 				en = "Sarcosuchus",
@@ -2696,7 +2764,7 @@ return {
 				w = 280,
 				h = 329,
 			},
-			page = 43,
+			page = 49,
 			nom = {
 				fr = "Spinosaure",
 				en = "Spinosaurus",
@@ -2707,7 +2775,7 @@ return {
 				w = 278,
 				h = 324,
 			},
-			page = 44,
+			page = 50,
 			nom = {
 				fr = "Plésiosaure",
 				en = "Plesiosaurus",
@@ -2718,7 +2786,7 @@ return {
 				w = 276,
 				h = 326,
 			},
-			page = 45,
+			page = 51,
 			nom = {
 				fr = "Dunkleosteus",
 				en = "Dunkleosteus",
@@ -2729,7 +2797,7 @@ return {
 				w = 281,
 				h = 325,
 			},
-			page = 46,
+			page = 52,
 			nom = {
 				fr = "Mosasaure",
 				en = "Mosasaurus",
@@ -2740,7 +2808,7 @@ return {
 				w = 280,
 				h = 329,
 			},
-			page = 47,
+			page = 53,
 			nom = {
 				fr = "Ptéranodon",
 				en = "Pteranodon",
@@ -2751,7 +2819,7 @@ return {
 				w = 278,
 				h = 324,
 			},
-			page = 48,
+			page = 54,
 			nom = {
 				fr = "Quetzalcoatlus",
 				en = "Quetzalcoatlus",
@@ -2762,7 +2830,7 @@ return {
 				w = 276,
 				h = 326,
 			},
-			page = 49,
+			page = 55,
 			nom = {
 				fr = "Mammouth",
 				en = "Mammoth",
@@ -2773,7 +2841,7 @@ return {
 				w = 281,
 				h = 325,
 			},
-			page = 50,
+			page = 56,
 			nom = {
 				fr = "Élasmothérium",
 				en = "Elasmotherium",
@@ -2784,7 +2852,7 @@ return {
 				w = 280,
 				h = 329,
 			},
-			page = 51,
+			page = 57,
 			nom = {
 				fr = "Procoptodon",
 				en = "Procoptodon",
@@ -2795,7 +2863,7 @@ return {
 				w = 278,
 				h = 324,
 			},
-			page = 52,
+			page = 58,
 			nom = {
 				fr = "Loup sinistre",
 				en = "Dire_wolf",
@@ -2806,7 +2874,7 @@ return {
 				w = 276,
 				h = 326,
 			},
-			page = 53,
+			page = 59,
 			nom = {
 				fr = "Smilodon",
 				en = "Smilodon",
@@ -2817,7 +2885,7 @@ return {
 				w = 281,
 				h = 325,
 			},
-			page = 54,
+			page = 60,
 			nom = {
 				fr = "Thylacoléo",
 				en = "Thylacoleo",

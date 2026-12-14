@@ -40,9 +40,22 @@ INK, BLUE = "#36281e", "#1f448c"
 
 # --------------------------------------------------------------------------- rendu par Chrome
 
+def empreinte(texte):
+    """Clé de cache : le texte ET le contenu des fichiers qu'il cite (file://...). Sans le contenu, une
+    photo refaite sous le même nom gardait l'ancien rendu en cache (photos d'une ancienne Paléocave)."""
+    h = hashlib.md5(texte.encode())
+    for chemin in sorted(set(re.findall(r"file://([^\"')\s]+)", texte))):
+        try:
+            with open(chemin, "rb") as f:
+                h.update(hashlib.md5(f.read()).digest())
+        except OSError:
+            pass
+    return h.hexdigest()
+
+
 def chrome(html, width, height, out, fonts=False):
     os.makedirs(os.path.join(WORK, "cache"), exist_ok=True)
-    key = hashlib.md5(f"{width}x{height}|{html}".encode()).hexdigest()
+    key = empreinte(f"{width}x{height}|{html}")
     cached = os.path.join(WORK, "cache", key + ".png")
     if os.path.exists(cached):
         return tx.png_read(cached)
@@ -66,7 +79,7 @@ def crop(img, x0, y0, x1, y1):
 def cached_trim(key, make, pad=4):
     """Image rognée gardée en cache sous `key` (le rognage en Python pur est lent)."""
     os.makedirs(os.path.join(WORK, "cache"), exist_ok=True)
-    path = os.path.join(WORK, "cache", hashlib.md5(key.encode()).hexdigest() + "_t.png")
+    path = os.path.join(WORK, "cache", empreinte(key) + "_t.png")
     if os.path.exists(path):
         return tx.png_read(path)
     img = trim(make(), pad)
@@ -126,7 +139,7 @@ class Titres:
         cell_w, cell_h = 1500, 230
         todo = []
         for k in keys:  # déjà rendus et rognés : en cache
-            path = os.path.join(WORK, "cache", hashlib.md5(("titre|" + repr(self.items[k])).encode()).hexdigest() + "_t.png")
+            path = os.path.join(WORK, "cache", empreinte("titre|" + repr(self.items[k])) + "_t.png")
             if os.path.exists(path):
                 out[k] = save(tx.png_read(path), k)
             else:
@@ -652,9 +665,9 @@ def build():
                                      "en": f"Out of {data['coffres']} chests searched: {data['piles_moyennes']} stacks on average."},
                             "objets": [{"name": o["name"], "fr": o["nom_fr"], "en": o["nom_en"],
                                         "pct": o["presence"], "min": o["min"], "max": o["max"]} for o in data["objets"]]})
-        for c in coffres:  # 30 objets par page au plus (deux colonnes de 15)
-            for i in range(0, len(c["objets"]), 30):
-                pages.append({"type": "coffre", **c, "objets": c["objets"][i:i + 30],
+        for c in coffres:  # une seule colonne : 15 objets par page au plus
+            for i in range(0, len(c["objets"]), 15):
+                pages.append({"type": "coffre", **c, "objets": c["objets"][i:i + 15],
                               "suite": i > 0})
         # créatures : une page chacune
         if len(pages) % 2:
@@ -698,27 +711,34 @@ def build():
                            "reproduction": title("Reproduction", "Breeding", "note", color),
                            "butin": title("Butin", "Drops", "note", color)},
             })
-        # blocs : 26 par page
+        # une seule colonne par page : les listes sont coupées en morceaux, plus courts sous le titre et l'intro
+        def morceaux(liste, premier, suivants):
+            i, n = 0, premier
+            while i < len(liste):
+                yield i, liste[i:i + n]
+                i, n = i + n, suivants
+
+        # blocs : 11 sous le titre, puis 15 par page
         if len(pages) % 2:
             pages.append({"type": "blanc"})
         chap["sections"].append({"titre": sec_title("Blocs", "Blocks"), "page": len(pages) + 1})
         blocs = [{"name": b["name"], "fr": b["nom_fr"], "en": b["nom_en"], "pv": b.get("mange_pv"),
                   "lumiere": b.get("lumiere"), "formes": b.get("formes")} for b in f["blocs"] + f["objets"]]
-        for i in range(0, len(blocs), 24):
+        for i, part in morceaux(blocs, 11, 15):
             pages.append({"type": "blocs", "titre": sec_title("Blocs", "Blocks") if i == 0 else None,
                           "intro": {"fr": md_to_ht(section(fr, "blocs")), "en": md_to_ht(section(en, "blocs"))} if i == 0 else None,
-                          "blocs": blocs[i:i + 24]})
-        # recettes : 6 par page
+                          "blocs": part})
+        # recettes : 4 sous le titre, puis 5 par page
         chap["sections"].append({"titre": sec_title("Recettes", "Recipes"), "page": len(pages) + 1})
         rec = []
         for r in f["recettes"]:
             grid = [[(c or {}).get("name") or "" for c in row] for row in r["grille"]]
             rec.append({"type": r["type"], "grille": grid, "sortie": r["sortie"]["name"],
                         "nombre": r["sortie"].get("nombre", 1), "fr": r["sortie"]["nom_fr"], "en": r["sortie"]["nom_en"]})
-        for i in range(0, len(rec), 6):
+        for i, part in morceaux(rec, 4, 5):
             pages.append({"type": "recettes", "titre": sec_title("Recettes", "Recipes") if i == 0 else None,
                           "intro": {"fr": md_to_ht(section(fr, "recettes")), "en": md_to_ht(section(en, "recettes"))} if i == 0 else None,
-                          "recettes": rec[i:i + 6]})
+                          "recettes": part})
         chapitres.append(chap)
     if len(pages) % 2:
         pages.append({"type": "fin", "note": title("Fin du carnet... pour l'instant.", "End of the journal... for now.",
