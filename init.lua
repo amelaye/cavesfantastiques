@@ -1,4 +1,4 @@
--- Caves fantastiques : le carnet de voyage des Caves friandises et des Paléocaves, livre en jeu.
+-- Caves fantastiques : le carnet de voyage des Caves friandises, des Paléocaves et des Caves patates, livre en jeu.
 cavesfantastiques = {
 	S = core.get_translator("cavesfantastiques"),
 }

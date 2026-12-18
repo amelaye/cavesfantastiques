@@ -1,0 +1,4310 @@
+{
+ "cave": "caves-patates",
+ "nom": "Caves patates",
+ "mod": "cavepatate",
+ "sources": [
+  "data/inventaire/*.json",
+  "data/nourriture/nourriture.json",
+  "data/creatures*/creatures.json",
+  "data/butins*/butins.json",
+  "data/patates/*.json",
+  "code : Friandises/mobs.lua, Prehistocave/src/spawning.lua, paleotest/mobs/*.lua, Cavepatate/src/*.lua"
+ ],
+ "releve": {
+  "date": "2026-12-18 16:10:10",
+  "luanti": "Luanti 5.18.0 (OSX)",
+  "seed": "42",
+  "mapgen": "v7",
+  "mapgen_limit": 10000,
+  "args": "mode=complete;axe=xz",
+  "mods": {
+   "cavesfantastiques": "6939161+",
+   "friandises": "39a0ff8",
+   "paleocave": "8a16696",
+   "cavepatate": "9bada45+",
+   "paleotest": "6939161+",
+   "farming": "6939161+",
+   "mobs": "6939161+",
+   "mobkit": "6939161+",
+   "mob_core": "6939161+",
+   "moreblocks": "6939161+",
+   "unified_inventory": "6939161+",
+   "everness": "6939161+"
+  }
+ },
+ "geographie": {
+  "nombre": 4,
+  "carte": "±10000",
+  "tranche": [
+   -5000,
+   -3000
+  ],
+  "profondeur": [
+   -4220,
+   -3180
+  ],
+  "largeur": [
+   240,
+   376
+  ],
+  "caves": [
+   {
+    "x": 1070,
+    "y": -3261,
+    "z": 2595,
+    "largeur": 240,
+    "profondeur_z": 348,
+    "hauteur": 162,
+    "sol": -3298,
+    "huile": -3301,
+    "hameaux": 3,
+    "arene": {
+     "x": 1048,
+     "y": -3294,
+     "z": 2568
+    }
+   },
+   {
+    "x": 6865,
+    "y": -3426,
+    "z": -2880,
+    "largeur": 354,
+    "profondeur_z": 376,
+    "hauteur": 140,
+    "sol": -3458,
+    "huile": -3461,
+    "hameaux": 3,
+    "arene": {
+     "x": 6888,
+     "y": -3460,
+     "z": -2872
+    }
+   },
+   {
+    "x": -6370,
+    "y": -3423,
+    "z": 7628,
+    "largeur": 258,
+    "profondeur_z": 292,
+    "hauteur": 152,
+    "sol": -3458,
+    "huile": -3461,
+    "hameaux": 3,
+    "arene": {
+     "x": -6392,
+     "y": -3448,
+     "z": 7688
+    }
+   },
+   {
+    "x": -8757,
+    "y": -4143,
+    "z": -5638,
+    "largeur": 264,
+    "profondeur_z": 298,
+    "hauteur": 154,
+    "sol": -4178,
+    "huile": -4181,
+    "hameaux": 3,
+    "arene": {
+     "x": -8712,
+     "y": -4174,
+     "z": -5592
+    }
+   }
+  ],
+  "cave_relevee": {
+   "centre": [
+    1070,
+    -3261,
+    2595
+   ],
+   "largeur_x": 240,
+   "largeur_z": 348,
+   "sol": -3298,
+   "niveau_de_l_huile": -3301,
+   "hameaux": [
+    {
+     "x": 1128,
+     "y": -3299,
+     "z": 2648
+    },
+    {
+     "x": 1048,
+     "y": -3299,
+     "z": 2488
+    },
+    {
+     "x": 1128,
+     "y": -3299,
+     "z": 2568
+    }
+   ],
+   "arene": {
+    "x": 1048,
+    "y": -3294,
+    "z": 2568
+   }
+  },
+  "commande": "/cavepatate"
+ },
+ "observe": {
+  "reperes": {
+   "cavepatate:fryer": {
+    "nombre": 8,
+    "nom_fr": "Friteuse",
+    "nom_en": "Fryer"
+   },
+   "cavepatate:frying_oil_source": {
+    "nombre": 32897,
+    "nom_fr": "Source d'huile de friture",
+    "nom_en": "Frying Oil Source"
+   },
+   "cavepatate:fun_fry_spawn": {
+    "nombre": 12,
+    "nom_fr": "Maison de Fun frites",
+    "nom_en": "Fun Fry home"
+   },
+   "cavepatate:germinator_spawn": {
+    "nombre": 3,
+    "nom_fr": "Terrier de Germinator",
+    "nom_en": "Germinator den"
+   },
+   "cavepatate:mighty_potato": {
+    "nombre": 25,
+    "nom_fr": "Patate vigoureuse",
+    "nom_en": "Mighty Potato"
+   },
+   "cavepatate:patatastrophe_spawn": {
+    "nombre": 4,
+    "nom_fr": "Repaire de Patatastrophe",
+    "nom_en": "Patatastrophe haunt"
+   },
+   "cavepatate:pedestal": {
+    "nombre": 13,
+    "nom_fr": "Piédestal",
+    "nom_en": "Pedestal"
+   },
+   "cavepatate:tuber_fruit": {
+    "nombre": 28,
+    "nom_fr": "Fruit de tubercule",
+    "nom_en": "Tuber Fruit"
+   },
+   "default:chest": {
+    "nombre": 35,
+    "nom_fr": "Coffre",
+    "nom_en": "Chest"
+   }
+  },
+  "noeuds": [
+   {
+    "name": "cavepatate:tuberstone",
+    "nombre": 3748129,
+    "nom_fr": "Roche-tubercule",
+    "icone": "cavepatate__tuberstone.png"
+   },
+   {
+    "name": "cavepatate:starchstone",
+    "nombre": 1251156,
+    "nom_fr": "Roche d'amidon",
+    "icone": "cavepatate__starchstone.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_blighted",
+    "nombre": 516590,
+    "nom_fr": "Roche-tubercule flétrie",
+    "icone": "cavepatate__tuberstone_blighted.png"
+   },
+   {
+    "name": "cavepatate:cave_light",
+    "nombre": 366461,
+    "nom_fr": "Lumière de cave",
+    "icone": "cavepatate__cave_light.png"
+   },
+   {
+    "name": "cavepatate:tuber_soil",
+    "nombre": 106531,
+    "nom_fr": "Terre de tubercule",
+    "icone": "cavepatate__tuber_soil.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_coal",
+    "nombre": 84679,
+    "nom_fr": "Minerai de charbon (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_coal.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_iron",
+    "nombre": 81219,
+    "nom_fr": "Minerai de fer (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_iron.png"
+   },
+   {
+    "name": "cavepatate:potato_block",
+    "nombre": 54785,
+    "nom_fr": "Bloc de patates",
+    "icone": "cavepatate__potato_block.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_copper",
+    "nombre": 33406,
+    "nom_fr": "Minerai de cuivre (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_copper.png"
+   },
+   {
+    "name": "cavepatate:frying_oil_source",
+    "nombre": 32897,
+    "nom_fr": "Source d'huile de friture",
+    "icone": "cavepatate__frying_oil_source.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_tin",
+    "nombre": 24377,
+    "nom_fr": "Minerai d'étain (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_tin.png"
+   },
+   {
+    "name": "cavepatate:potato_gratings",
+    "nombre": 22637,
+    "nom_fr": "Râpure de patate",
+    "icone": "cavepatate__potato_gratings.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_sap",
+    "nombre": 15412,
+    "nom_fr": "Minerai de sève toxique",
+    "icone": "cavepatate__tuberstone_with_sap.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_blight",
+    "nombre": 15019,
+    "nom_fr": "Minerai de patate vénéneuse",
+    "icone": "cavepatate__tuberstone_with_blight.png"
+   },
+   {
+    "name": "cavepatate:peel_turf",
+    "nombre": 14612,
+    "nom_fr": "Tourbe de pelures",
+    "icone": "cavepatate__peel_turf.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_gold",
+    "nombre": 11043,
+    "nom_fr": "Minerai d'or (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_gold.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_mese",
+    "nombre": 8519,
+    "nom_fr": "Minerai de mese (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_mese.png"
+   },
+   {
+    "name": "cavepatate:hanging_root",
+    "nombre": 7339,
+    "nom_fr": "Racine faible",
+    "icone": "cavepatate__hanging_root.png"
+   },
+   {
+    "name": "cavepatate:blighted_peel_turf",
+    "nombre": 5858,
+    "nom_fr": "Tourbe de pelures flétrie",
+    "icone": "cavepatate__blighted_peel_turf.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_with_diamond",
+    "nombre": 5544,
+    "nom_fr": "Minerai de diamant (roche-tubercule)",
+    "icone": "cavepatate__tuberstone_with_diamond.png"
+   },
+   {
+    "name": "cavepatate:baked_brick",
+    "nombre": 2612,
+    "nom_fr": "Briques de patate cuite",
+    "icone": "cavepatate__baked_brick.png"
+   },
+   {
+    "name": "cavepatate:tuber_path",
+    "nombre": 1923,
+    "nom_fr": "Sentier de tubercule",
+    "icone": "cavepatate__tuber_path.png"
+   },
+   {
+    "name": "cavepatate:peel_carpet",
+    "nombre": 1652,
+    "nom_fr": "Tapis de pelures",
+    "icone": "cavepatate__peel_carpet.png"
+   },
+   {
+    "name": "cavepatate:potato_flesh",
+    "nombre": 1634,
+    "nom_fr": "Chair de patate",
+    "icone": "cavepatate__potato_flesh.png"
+   },
+   {
+    "name": "cavepatate:blighted_potato_block",
+    "nombre": 1418,
+    "nom_fr": "Bloc de patate vénéneuse",
+    "icone": "cavepatate__blighted_potato_block.png"
+   },
+   {
+    "name": "cavepatate:tuberstone_brick",
+    "nombre": 1406,
+    "nom_fr": "Briques de tubercule",
+    "icone": "cavepatate__tuberstone_brick.png"
+   },
+   {
+    "name": "cavepatate:slope_charred_brick",
+    "nombre": 1191,
+    "nom_fr": "Pente en Briques de patate calcinée",
+    "icone": "cavepatate__slope_charred_brick.png"
+   },
+   {
+    "name": "cavepatate:tuber_planks",
+    "nombre": 1057,
+    "nom_fr": "Planches de tubercule",
+    "icone": "cavepatate__tuber_planks.png"
+   },
+   {
+    "name": "cavepatate:charred_brick",
+    "nombre": 821,
+    "nom_fr": "Briques de patate calcinée",
+    "icone": "cavepatate__charred_brick.png"
+   },
+   {
+    "name": "cavepatate:tuber_spike",
+    "nombre": 783,
+    "nom_fr": "Pointe de tubercule",
+    "icone": "cavepatate__tuber_spike.png"
+   },
+   {
+    "name": "cavepatate:tuber_flower",
+    "nombre": 564,
+    "nom_fr": "Fleur de tubercule",
+    "icone": "cavepatate__tuber_flower.png"
+   },
+   {
+    "name": "cavepatate:slope_tuber_planks",
+    "nombre": 525,
+    "nom_fr": "Pente en Planches de tubercule",
+    "icone": "cavepatate__slope_tuber_planks.png"
+   },
+   {
+    "name": "cavepatate:glow_sprout",
+    "nombre": 485,
+    "nom_fr": "Germe luisant",
+    "icone": "cavepatate__glow_sprout.png"
+   },
+   {
+    "name": "cavepatate:stale_brick",
+    "nombre": 447,
+    "nom_fr": "Briques de patate rassie",
+    "icone": "cavepatate__stale_brick.png"
+   },
+   {
+    "name": "cavepatate:peel_block",
+    "nombre": 414,
+    "nom_fr": "Bloc de pelures",
+    "icone": "cavepatate__peel_block.png"
+   },
+   {
+    "name": "cavepatate:tuber_leaves",
+    "nombre": 395,
+    "nom_fr": "Feuillage de tubercule",
+    "icone": "cavepatate__tuber_leaves.png"
+   },
+   {
+    "name": "cavepatate:tuber_stem",
+    "nombre": 342,
+    "nom_fr": "Tige de tubercule",
+    "icone": "cavepatate__tuber_stem.png"
+   },
+   {
+    "name": "cavepatate:slope_stale_brick",
+    "nombre": 216,
+    "nom_fr": "Pente en Briques de patate rassie",
+    "icone": "cavepatate__slope_stale_brick.png"
+   },
+   {
+    "name": "cavepatate:tuber_farmland_wet",
+    "nombre": 128,
+    "nom_fr": "Terre de tubercule labourée humide",
+    "icone": "cavepatate__tuber_farmland_wet.png"
+   },
+   {
+    "name": "cavepatate:tuber_fence",
+    "nombre": 127,
+    "nom_fr": "Barrière en tubercule",
+    "icone": "cavepatate__tuber_fence.png"
+   },
+   {
+    "name": "cavepatate:stair_tuber_planks",
+    "nombre": 96,
+    "nom_fr": "Escaliers en Planches de tubercule",
+    "icone": "cavepatate__stair_tuber_planks.png"
+   },
+   {
+    "name": "cavepatate:slab_charred_brick",
+    "nombre": 95,
+    "nom_fr": "Demi-dalle en Briques de patate calcinée (8/16)",
+    "icone": "cavepatate__slab_charred_brick.png"
+   },
+   {
+    "name": "cavepatate:slab_tuber_planks",
+    "nombre": 75,
+    "nom_fr": "Demi-dalle en Planches de tubercule (8/16)",
+    "icone": "cavepatate__slab_tuber_planks.png"
+   },
+   {
+    "name": "cavepatate:blighted_mash",
+    "nombre": 55,
+    "nom_fr": "Purée vénéneuse",
+    "icone": "cavepatate__blighted_mash.png"
+   },
+   {
+    "name": "cavepatate:strong_root",
+    "nombre": 50,
+    "nom_fr": "Racine robuste",
+    "icone": "cavepatate__strong_root.png"
+   },
+   {
+    "name": "cavepatate:stair_tuberstone_brick",
+    "nombre": 48,
+    "nom_fr": "Escaliers en Briques de tubercule",
+    "icone": "cavepatate__stair_tuberstone_brick.png"
+   },
+   {
+    "name": "cavepatate:slope_charred_brick_outer",
+    "nombre": 36,
+    "nom_fr": "Pente en Briques de patate calcinée",
+    "icone": "cavepatate__slope_charred_brick_outer.png"
+   },
+   {
+    "name": "cavepatate:blighted_potato_block_compressed",
+    "nombre": 33,
+    "nom_fr": "Bloc de patate vénéneuse compressé",
+    "icone": "cavepatate__blighted_potato_block_compressed.png"
+   },
+   {
+    "name": "cavepatate:tuber_fruit",
+    "nombre": 28,
+    "nom_fr": "Fruit de tubercule",
+    "icone": "cavepatate__tuber_fruit.png"
+   },
+   {
+    "name": "cavepatate:peel_block_green",
+    "nombre": 26,
+    "nom_fr": "Bloc de pelures vert",
+    "icone": "cavepatate__peel_block_green.png"
+   },
+   {
+    "name": "cavepatate:mighty_potato",
+    "nombre": 25,
+    "nom_fr": "Patate vigoureuse",
+    "icone": "cavepatate__mighty_potato.png"
+   },
+   {
+    "name": "cavepatate:slab_stale_brick",
+    "nombre": 24,
+    "nom_fr": "Demi-dalle en Briques de patate rassie (8/16)",
+    "icone": "cavepatate__slab_stale_brick.png"
+   },
+   {
+    "name": "cavepatate:field_light",
+    "nombre": 23,
+    "nom_fr": "Lumière de culture",
+    "icone": "cavepatate__field_light.png"
+   },
+   {
+    "name": "cavepatate:tuber_door_a",
+    "nombre": 15,
+    "nom_fr": "Porte en tubercule",
+    "icone": "cavepatate__tuber_door_a.png"
+   },
+   {
+    "name": "cavepatate:pedestal",
+    "nombre": 13,
+    "nom_fr": "Piédestal",
+    "icone": "cavepatate__pedestal.png"
+   },
+   {
+    "name": "cavepatate:fun_fry_spawn",
+    "nombre": 12,
+    "nom_fr": "Maison de Fun frite",
+    "icone": "cavepatate__fun_fry_spawn.png"
+   },
+   {
+    "name": "cavepatate:fryer",
+    "nombre": 8,
+    "nom_fr": "Friteuse",
+    "icone": "cavepatate__fryer.png"
+   },
+   {
+    "name": "cavepatate:tuber_fence_gate_closed",
+    "nombre": 5,
+    "nom_fr": "Portillon en tubercule",
+    "icone": "cavepatate__tuber_fence_gate_closed.png"
+   },
+   {
+    "name": "cavepatate:patatastrophe_spawn",
+    "nombre": 4,
+    "nom_fr": "Repaire de Patatastrophe",
+    "icone": "cavepatate__patatastrophe_spawn.png"
+   },
+   {
+    "name": "cavepatate:potato_slicer",
+    "nombre": 4,
+    "nom_fr": "Trancheuse à patates",
+    "icone": "cavepatate__potato_slicer.png"
+   }
+  ]
+ },
+ "creatures": [
+  {
+   "name": "cavepatate:fun_fry",
+   "nom_fr": "Fun frite",
+   "nom_en": "Fun Fry",
+   "pv": [
+    6,
+    8
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "stand": 10,
+     "walk": 10
+    },
+    "distance": 14.4,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 8,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "farming:potato",
+    "apprivoisee": true,
+    "etat": {
+     "food": 0,
+     "horny": true,
+     "hp": 8,
+     "owner": "cfsim_joueur1",
+     "tamed": true
+    },
+    "proprietaire": "cfsim_joueur1",
+    "repas": 4
+   },
+   "portrait": "cavepatate__fun_fry.png",
+   "aliments": [
+    {
+     "name": "farming:potato",
+     "nom_fr": "Pomme de terre",
+     "nom_en": "Potato",
+     "icone": "farming__potato.png"
+    },
+    {
+     "name": "farming:baked_potato",
+     "nom_fr": "Pomme de terre cuite",
+     "nom_en": "Baked Potato",
+     "icone": "farming__baked_potato.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "cavepatate:potato_sticks",
+     "nom_fr": "Bâtonnets de patate crus",
+     "nom_en": "Raw Potato Sticks",
+     "icone": "cavepatate__potato_sticks.png",
+     "min": 1,
+     "max": 2,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "source": "Cavepatate/src/mobs.lua",
+    "repas_pour_apprivoiser": 4,
+    "reproduction": true,
+    "apprivoisable": true,
+    "capture": {
+     "main": 0,
+     "filet": 25,
+     "lasso": 80
+    }
+   },
+   "apparition": {
+    "milieu": "chaumières des hameaux",
+    "milieu_en": "hamlet cottages"
+   }
+  },
+  {
+   "name": "cavepatate:germinator",
+   "nom_fr": "Germinator",
+   "nom_en": "Germinator",
+   "pv": [
+    12,
+    16
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "stand": 6,
+     "walk": 14
+    },
+    "distance": 13.1,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 16,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "cavepatate:mighty_potato",
+    "apprivoisee": true,
+    "etat": {
+     "food": 0,
+     "horny": true,
+     "hp": 16,
+     "owner": "cfsim_joueur2",
+     "tamed": true
+    },
+    "proprietaire": "cfsim_joueur2",
+    "repas": 2
+   },
+   "portrait": "cavepatate__germinator.png",
+   "aliments": [
+    {
+     "name": "cavepatate:mighty_potato",
+     "nom_fr": "Patate vigoureuse",
+     "nom_en": "Mighty Potato",
+     "icone": "cavepatate__mighty_potato.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "cavepatate:potato_peel",
+     "nom_fr": "Pelure de patate",
+     "nom_en": "Potato Peel",
+     "icone": "cavepatate__potato_peel.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    },
+    {
+     "name": "cavepatate:strong_root",
+     "nom_fr": "Racine robuste",
+     "nom_en": "Strong Root",
+     "icone": "cavepatate__strong_root.png",
+     "min": 1,
+     "max": 2,
+     "chance": 2
+    },
+    {
+     "name": "cavepatate:glow_sprout",
+     "nom_fr": "Germe luisant",
+     "nom_en": "Glowing Sprout",
+     "icone": "cavepatate__glow_sprout.png",
+     "min": 1,
+     "max": 2,
+     "chance": 1
+    },
+    {
+     "name": "farming:potato",
+     "nom_fr": "Pomme de terre",
+     "nom_en": "Potato",
+     "icone": "farming__potato.png",
+     "min": 1,
+     "max": 1,
+     "chance": 2
+    }
+   ],
+   "regles": {
+    "source": "Cavepatate/src/germinator.lua",
+    "repas_pour_apprivoiser": 2,
+    "reproduction": true,
+    "apprivoisable": true,
+    "capture": {
+     "main": 0,
+     "filet": 25,
+     "lasso": 80
+    }
+   },
+   "apparition": {
+    "milieu": "terriers du Bosquet, autels des germes",
+    "milieu_en": "Grove dens, sprout shrines"
+   }
+  },
+  {
+   "name": "cavepatate:patatastrophe",
+   "nom_fr": "Patatastrophe",
+   "nom_en": "Patatastrophe",
+   "pv": [
+    14,
+    18
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "confused": 3,
+     "stand": 5,
+     "walk": 12
+    },
+    "distance": 9.8,
+    "duree": 20,
+    "hauteur_max": 0.5,
+    "pv_fin": 18,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "aliment": "cavepatate:fries",
+    "apprivoisee": true,
+    "etat": {
+     "food": 0,
+     "horny": true,
+     "hp": 18,
+     "owner": "cfsim_joueur3",
+     "tamed": true
+    },
+    "proprietaire": "cfsim_joueur3",
+    "repas": 4
+   },
+   "portrait": "cavepatate__patatastrophe.png",
+   "aliments": [
+    {
+     "name": "cavepatate:fries",
+     "nom_fr": "Frites",
+     "nom_en": "Fries",
+     "icone": "cavepatate__fries.png"
+    }
+   ],
+   "butin": [
+    {
+     "name": "cavepatate:potato_peel",
+     "nom_fr": "Pelure de patate",
+     "nom_en": "Potato Peel",
+     "icone": "cavepatate__potato_peel.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    },
+    {
+     "name": "cavepatate:glow_sprout",
+     "nom_fr": "Germe luisant",
+     "nom_en": "Glowing Sprout",
+     "icone": "cavepatate__glow_sprout.png",
+     "min": 1,
+     "max": 1,
+     "chance": 2
+    },
+    {
+     "name": "cavepatate:tuber_flower",
+     "nom_fr": "Fleur de tubercule",
+     "nom_en": "Tuber Flower",
+     "icone": "cavepatate__tuber_flower.png",
+     "min": 1,
+     "max": 1,
+     "chance": 3
+    },
+    {
+     "name": "farming:potato",
+     "nom_fr": "Pomme de terre",
+     "nom_en": "Potato",
+     "icone": "farming__potato.png",
+     "min": 1,
+     "max": 2,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "source": "Cavepatate/src/patatastrophe.lua",
+    "repas_pour_apprivoiser": 4,
+    "reproduction": true,
+    "apprivoisable": true,
+    "capture": {
+     "main": 0,
+     "filet": 25,
+     "lasso": 80
+    }
+   },
+   "apparition": {
+    "milieu": "potagers, champs, silos effondrés",
+    "milieu_en": "gardens, fields, collapsed silos"
+   }
+  },
+  {
+   "name": "cavepatate:tuberculon",
+   "nom_fr": "Tuberculon",
+   "nom_en": "Tuberculon",
+   "pv": [
+    120,
+    150
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "air",
+   "comportement_simule": {
+    "animations": {
+     "walk": 17
+    },
+    "disparue_a": 18,
+    "distance": 57.7,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 150,
+    "vivante": false
+   },
+   "apprivoisement_simule": {
+    "sans_objet": "aucun aliment (follow)"
+   },
+   "portrait": "cavepatate__tuberculon.png",
+   "aliments": null,
+   "butin": [
+    {
+     "name": "cavepatate:potato_peel",
+     "nom_fr": "Pelure de patate",
+     "nom_en": "Potato Peel",
+     "icone": "cavepatate__potato_peel.png",
+     "min": 2,
+     "max": 5,
+     "chance": 1
+    },
+    {
+     "name": "cavepatate:strong_root",
+     "nom_fr": "Racine robuste",
+     "nom_en": "Strong Root",
+     "icone": "cavepatate__strong_root.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    },
+    {
+     "name": "cavepatate:glow_sprout",
+     "nom_fr": "Germe luisant",
+     "nom_en": "Glowing Sprout",
+     "icone": "cavepatate__glow_sprout.png",
+     "min": 1,
+     "max": 3,
+     "chance": 1
+    },
+    {
+     "name": "cavepatate:mighty_potato",
+     "nom_fr": "Patate vigoureuse",
+     "nom_en": "Mighty Potato",
+     "icone": "cavepatate__mighty_potato.png",
+     "min": 1,
+     "max": 1,
+     "chance": 3
+    },
+    {
+     "name": "cavepatate:blighted_head",
+     "nom_fr": "Tête de patate vénéneuse",
+     "nom_en": "Blighted Potato Head",
+     "icone": "cavepatate__blighted_head.png",
+     "min": 2,
+     "max": 2,
+     "chance": 1
+    },
+    {
+     "name": "farming:potato",
+     "nom_fr": "Pomme de terre",
+     "nom_en": "Potato",
+     "icone": "farming__potato.png",
+     "min": 2,
+     "max": 4,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "source": "Cavepatate/src/tuberculon.lua",
+    "monte_pour_apprivoiser_s": 300,
+    "apprivoisable": true,
+    "butin_code": [
+     {
+      "name": "cavepatate:potato_peel",
+      "chance": 1,
+      "min": 2,
+      "max": 5
+     },
+     {
+      "name": "cavepatate:strong_root",
+      "chance": 1,
+      "min": 1,
+      "max": 3
+     },
+     {
+      "name": "cavepatate:glow_sprout",
+      "chance": 1,
+      "min": 1,
+      "max": 3
+     },
+     {
+      "name": "cavepatate:mighty_potato",
+      "chance": 3,
+      "min": 1,
+      "max": 1
+     },
+     {
+      "name": "cavepatate:blighted_head",
+      "chance": 1,
+      "min": 2,
+      "max": 2
+     },
+     {
+      "name": "farming:potato",
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   "apparition": {
+    "milieu": "dans la roche, sous le sol de la cave",
+    "milieu_en": "in the rock under the cave floor"
+   }
+  },
+  {
+   "name": "cavepatate:purulente",
+   "nom_fr": "La Purulente",
+   "nom_en": "La Purulente",
+   "pv": [
+    300,
+    300
+   ],
+   "degats": 0,
+   "portee": 3,
+   "passif": true,
+   "type": "animal",
+   "habitat_simule": "sol",
+   "comportement_simule": {
+    "animations": {
+     "rise": 2,
+     "stand": 18
+    },
+    "distance": 0,
+    "duree": 20,
+    "hauteur_max": 0,
+    "pv_fin": 300,
+    "vivante": true
+   },
+   "apprivoisement_simule": {
+    "sans_objet": "aucun aliment (follow)"
+   },
+   "portrait": "cavepatate__purulente.png",
+   "aliments": null,
+   "butin": [
+    {
+     "name": "cavepatate:potato_cannon",
+     "nom_fr": "Canon à patate",
+     "nom_en": "Potato Cannon",
+     "icone": "cavepatate__potato_cannon.png",
+     "min": 1,
+     "max": 1,
+     "chance": 1
+    }
+   ],
+   "regles": {
+    "source": "Cavepatate/src/purulente.lua",
+    "boss": true,
+    "pv_par_defaut": 300,
+    "butin_code": [
+     {
+      "name": "cavepatate:potato_cannon",
+      "chance": 1,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   "apparition": {
+    "milieu": "l'arène enfouie, quand on l'invoque",
+    "milieu_en": "the buried arena, when summoned"
+   }
+  }
+ ],
+ "coffres": {
+  "commun": {
+   "coffres": 500,
+   "objets": [
+    {
+     "max": 8,
+     "min": 2,
+     "moyenne": 5.1,
+     "name": "farming:potato",
+     "nom_fr": "Pomme de terre",
+     "presence": 89.6,
+     "icone": "farming__potato.png",
+     "nom_en": "Potato"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 2.5,
+     "name": "farming:baked_potato",
+     "nom_fr": "Pomme de terre cuite",
+     "presence": 60.6,
+     "icone": "farming__baked_potato.png",
+     "nom_en": "Baked Potato"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 2.6,
+     "name": "cavepatate:toxic_sap",
+     "nom_fr": "Sève toxique",
+     "presence": 40.6,
+     "icone": "cavepatate__toxic_sap.png",
+     "nom_en": "Toxic Sap"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.1,
+     "name": "cavepatate:glow_sprout",
+     "nom_fr": "Germe luisant",
+     "presence": 35.4,
+     "icone": "cavepatate__glow_sprout.png",
+     "nom_en": "Glowing Sprout"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 4,
+     "name": "cavepatate:tuber_planks",
+     "nom_fr": "Planches de tubercule",
+     "presence": 31.2,
+     "icone": "cavepatate__tuber_planks.png",
+     "nom_en": "Tuber Planks"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "farming:samosa",
+     "nom_fr": "Samosa",
+     "presence": 25.2,
+     "icone": "farming__samosa.png",
+     "nom_en": "Samosa"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "cavepatate:potato_block",
+     "nom_fr": "Bloc de patates",
+     "presence": 23,
+     "icone": "cavepatate__potato_block.png",
+     "nom_en": "Block of Potatoes"
+    },
+    {
+     "max": 1,
+     "min": 1,
+     "moyenne": 1,
+     "name": "farming:potato_omelet",
+     "nom_fr": "Potato omelette",
+     "presence": 14,
+     "icone": "farming__potato_omelet.png",
+     "nom_en": "Potato omelette"
+    }
+   ],
+   "piles_moyennes": 3.2
+  },
+  "riche": {
+   "coffres": 500,
+   "objets": [
+    {
+     "max": 12,
+     "min": 4,
+     "moyenne": 8,
+     "name": "farming:potato",
+     "nom_fr": "Pomme de terre",
+     "presence": 100,
+     "icone": "farming__potato.png",
+     "nom_en": "Potato"
+    },
+    {
+     "max": 6,
+     "min": 2,
+     "moyenne": 4,
+     "name": "farming:baked_potato",
+     "nom_fr": "Pomme de terre cuite",
+     "presence": 81.2,
+     "icone": "farming__baked_potato.png",
+     "nom_en": "Baked Potato"
+    },
+    {
+     "max": 8,
+     "min": 3,
+     "moyenne": 5.6,
+     "name": "cavepatate:toxic_sap",
+     "nom_fr": "Sève toxique",
+     "presence": 70.4,
+     "icone": "cavepatate__toxic_sap.png",
+     "nom_en": "Toxic Sap"
+    },
+    {
+     "max": 5,
+     "min": 2,
+     "moyenne": 3.4,
+     "name": "cavepatate:glow_sprout",
+     "nom_fr": "Germe luisant",
+     "presence": 57,
+     "icone": "cavepatate__glow_sprout.png",
+     "nom_en": "Glowing Sprout"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2.1,
+     "name": "farming:samosa",
+     "nom_fr": "Samosa",
+     "presence": 42,
+     "icone": "farming__samosa.png",
+     "nom_en": "Samosa"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.5,
+     "name": "farming:spanish_potatoes",
+     "nom_fr": "Patates sautées à l'Espagnole",
+     "presence": 39.6,
+     "icone": "farming__spanish_potatoes.png",
+     "nom_en": "Spanish Potatoes"
+    },
+    {
+     "max": 2,
+     "min": 1,
+     "moyenne": 1.6,
+     "name": "farming:potato_salad",
+     "nom_fr": "Salade de pomme de terre et concombre",
+     "presence": 32,
+     "icone": "farming__potato_salad.png",
+     "nom_en": "Cucumber and Potato Salad"
+    },
+    {
+     "max": 3,
+     "min": 1,
+     "moyenne": 2,
+     "name": "default:gold_ingot",
+     "nom_fr": "Lingot d'or",
+     "presence": 23.4,
+     "icone": "default__gold_ingot.png",
+     "nom_en": "Gold Ingot"
+    },
+    {
+     "max": 4,
+     "min": 1,
+     "moyenne": 2.5,
+     "name": "default:mese_crystal_fragment",
+     "nom_fr": "Fragment de cristal de Mese",
+     "presence": 21.2,
+     "icone": "default__mese_crystal_fragment.png",
+     "nom_en": "Mese Crystal Fragment"
+    }
+   ],
+   "piles_moyennes": 4.7
+  }
+ },
+ "blocs": [
+  {
+   "name": "cavepatate:tuberstone_brick",
+   "nom_fr": "Briques de tubercule",
+   "nom_en": "Tuberstone Bricks",
+   "icone": "cavepatate__tuberstone_brick.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1406,
+   "formes": 50
+  },
+  {
+   "name": "cavepatate:tuberstone_with_gold",
+   "nom_fr": "Minerai d'or (roche-tubercule)",
+   "nom_en": "Gold Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_gold.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 11043,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_tin",
+   "nom_fr": "Minerai d'étain (roche-tubercule)",
+   "nom_en": "Tin Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_tin.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 24377,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_coal",
+   "nom_fr": "Minerai de charbon (roche-tubercule)",
+   "nom_en": "Coal Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_coal.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 84679,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_copper",
+   "nom_fr": "Minerai de cuivre (roche-tubercule)",
+   "nom_en": "Copper Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_copper.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 33406,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_diamond",
+   "nom_fr": "Minerai de diamant (roche-tubercule)",
+   "nom_en": "Diamond Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_diamond.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 5544,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_iron",
+   "nom_fr": "Minerai de fer (roche-tubercule)",
+   "nom_en": "Iron Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_iron.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 81219,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_mese",
+   "nom_fr": "Minerai de mese (roche-tubercule)",
+   "nom_en": "Mese Ore in Tuberstone",
+   "icone": "cavepatate__tuberstone_with_mese.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 8519,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_blight",
+   "nom_fr": "Minerai de patate vénéneuse",
+   "nom_en": "Blighted Potato Ore",
+   "icone": "cavepatate__tuberstone_with_blight.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 15019,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_with_sap",
+   "nom_fr": "Minerai de sève toxique",
+   "nom_en": "Toxic Sap Ore",
+   "icone": "cavepatate__tuberstone_with_sap.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": 3,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 15412,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuberstone_rubble",
+   "nom_fr": "Moellon de tubercule",
+   "nom_en": "Tuberstone Rubble",
+   "icone": "cavepatate__tuberstone_rubble.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": 1
+  },
+  {
+   "name": "cavepatate:starchstone",
+   "nom_fr": "Roche d'amidon",
+   "nom_en": "Starchstone",
+   "icone": "cavepatate__starchstone.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1251156,
+   "formes": 50
+  },
+  {
+   "name": "cavepatate:tuberstone",
+   "nom_fr": "Roche-tubercule",
+   "nom_en": "Tuberstone",
+   "icone": "cavepatate__tuberstone.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 3748129,
+   "formes": 50
+  },
+  {
+   "name": "cavepatate:tuberstone_blighted",
+   "nom_fr": "Roche-tubercule flétrie",
+   "nom_en": "Blighted Tuberstone",
+   "icone": "cavepatate__tuberstone_blighted.png",
+   "categorie": "Roche-tubercule et minerais",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 516590,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:potato_gratings",
+   "nom_fr": "Râpure de patate",
+   "nom_en": "Potato Gratings",
+   "icone": "cavepatate__potato_gratings.png",
+   "categorie": "Sols",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 22637,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_path",
+   "nom_fr": "Sentier de tubercule",
+   "nom_en": "Tuber Path",
+   "icone": "cavepatate__tuber_path.png",
+   "categorie": "Sols",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1923,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_soil",
+   "nom_fr": "Terre de tubercule",
+   "nom_en": "Tuber Soil",
+   "icone": "cavepatate__tuber_soil.png",
+   "categorie": "Sols",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 106531,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:peel_turf",
+   "nom_fr": "Tourbe de pelures",
+   "nom_en": "Peel Turf",
+   "icone": "cavepatate__peel_turf.png",
+   "categorie": "Sols",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 14612,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_peel_turf",
+   "nom_fr": "Tourbe de pelures flétrie",
+   "nom_en": "Blighted Peel Turf",
+   "icone": "cavepatate__blighted_peel_turf.png",
+   "categorie": "Sols",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 5858,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_potato_block",
+   "nom_fr": "Bloc de patate vénéneuse",
+   "nom_en": "Blighted Potato Block",
+   "icone": "cavepatate__blighted_potato_block.png",
+   "categorie": "Blocs de patate",
+   "lumiere": 2,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1418,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_potato_block_compressed",
+   "nom_fr": "Bloc de patate vénéneuse compressé",
+   "nom_en": "Compressed Blighted Potato Block",
+   "icone": "cavepatate__blighted_potato_block_compressed.png",
+   "categorie": "Blocs de patate",
+   "lumiere": 3,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 33,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_potato_block_double",
+   "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+   "nom_en": "Double Compressed Blighted Potato Block",
+   "icone": "cavepatate__blighted_potato_block_double.png",
+   "categorie": "Blocs de patate",
+   "lumiere": 4,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_potato_block_quadruple",
+   "nom_fr": "Bloc de patate vénéneuse quadruplement compressé",
+   "nom_en": "Quadruple Compressed Blighted Potato Block",
+   "icone": "cavepatate__blighted_potato_block_quadruple.png",
+   "categorie": "Blocs de patate",
+   "lumiere": 6,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_potato_block_triple",
+   "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+   "nom_en": "Triple Compressed Blighted Potato Block",
+   "icone": "cavepatate__blighted_potato_block_triple.png",
+   "categorie": "Blocs de patate",
+   "lumiere": 5,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:potato_block",
+   "nom_fr": "Bloc de patates",
+   "nom_en": "Block of Potatoes",
+   "icone": "cavepatate__potato_block.png",
+   "categorie": "Blocs de patate",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 54785,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:potato_flesh",
+   "nom_fr": "Chair de patate",
+   "nom_en": "Potato Flesh",
+   "icone": "cavepatate__potato_flesh.png",
+   "categorie": "Blocs de patate",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1634,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_mash",
+   "nom_fr": "Purée vénéneuse",
+   "nom_en": "Blighted Mashed Potato",
+   "icone": "cavepatate__blighted_mash.png",
+   "categorie": "Blocs de patate",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 55,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:blighted_head",
+   "nom_fr": "Tête de patate vénéneuse",
+   "nom_en": "Blighted Potato Head",
+   "icone": "cavepatate__blighted_head.png",
+   "categorie": "Blocs de patate",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:peel_block",
+   "nom_fr": "Bloc de pelures",
+   "nom_en": "Peel Block",
+   "icone": "cavepatate__peel_block.png",
+   "categorie": "Pelures",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 414,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:peel_carpet",
+   "nom_fr": "Tapis de pelures",
+   "nom_en": "Peel Carpet",
+   "icone": "cavepatate__peel_carpet.png",
+   "categorie": "Pelures",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1652,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:charred_brick",
+   "nom_fr": "Briques de patate calcinée",
+   "nom_en": "Charred Potato Bricks",
+   "icone": "cavepatate__charred_brick.png",
+   "categorie": "Briques",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 821,
+   "formes": 50
+  },
+  {
+   "name": "cavepatate:baked_brick",
+   "nom_fr": "Briques de patate cuite",
+   "nom_en": "Baked Potato Bricks",
+   "icone": "cavepatate__baked_brick.png",
+   "categorie": "Briques",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 2612,
+   "formes": 50
+  },
+  {
+   "name": "cavepatate:stale_brick",
+   "nom_fr": "Briques de patate rassie",
+   "nom_en": "Stale Potato Bricks",
+   "icone": "cavepatate__stale_brick.png",
+   "categorie": "Briques",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 447,
+   "formes": 50
+  },
+  {
+   "name": "cavepatate:tuber_leaves",
+   "nom_fr": "Feuillage de tubercule",
+   "nom_en": "Tuber Leaves",
+   "icone": "cavepatate__tuber_leaves.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 395,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_fruit",
+   "nom_fr": "Fruit de tubercule",
+   "nom_en": "Tuber Fruit",
+   "icone": "cavepatate__tuber_fruit.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": 12,
+   "mange_pv": -2,
+   "mange_risque": {
+    "pv": 3,
+    "mauvais": -2,
+    "sur": 3,
+    "source": "Cavepatate/src/wood.lua"
+   },
+   "observe": 28,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_planks",
+   "nom_fr": "Planches de tubercule",
+   "nom_en": "Tuber Planks",
+   "icone": "cavepatate__tuber_planks.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 1057,
+   "formes": 49
+  },
+  {
+   "name": "cavepatate:tuber_sprout",
+   "nom_fr": "Pousse de tubercule",
+   "nom_en": "Tuber Sprout",
+   "icone": "cavepatate__tuber_sprout.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_pedicel",
+   "nom_fr": "Pédicelle de tubercule",
+   "nom_en": "Tuber Pedicel",
+   "icone": "cavepatate__tuber_pedicel.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_stem",
+   "nom_fr": "Tige de tubercule",
+   "nom_en": "Tuber Stem",
+   "icone": "cavepatate__tuber_stem.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 342,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_trapdoor",
+   "nom_fr": "Trappe en tubercule",
+   "nom_en": "Tuber Trapdoor",
+   "icone": "cavepatate__tuber_trapdoor.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_flower",
+   "nom_fr": "Fleur de tubercule",
+   "nom_en": "Tuber Flower",
+   "icone": "cavepatate__tuber_flower.png",
+   "categorie": "Plantes",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 564,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:glow_sprout",
+   "nom_fr": "Germe luisant",
+   "nom_en": "Glowing Sprout",
+   "icone": "cavepatate__glow_sprout.png",
+   "categorie": "Plantes",
+   "lumiere": 9,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 485,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:mighty_potato",
+   "nom_fr": "Patate vigoureuse",
+   "nom_en": "Mighty Potato",
+   "icone": "cavepatate__mighty_potato.png",
+   "categorie": "Plantes",
+   "lumiere": 4,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 25,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_spike",
+   "nom_fr": "Pointe de tubercule",
+   "nom_en": "Tuber Spike",
+   "icone": "cavepatate__tuber_spike.png",
+   "categorie": "Plantes",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 783,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:hanging_root",
+   "nom_fr": "Racine faible",
+   "nom_en": "Weak Root",
+   "icone": "cavepatate__hanging_root.png",
+   "categorie": "Plantes",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 7339,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:strong_root",
+   "nom_fr": "Racine robuste",
+   "nom_en": "Strong Root",
+   "icone": "cavepatate__strong_root.png",
+   "categorie": "Plantes",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 50,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:fryer",
+   "nom_fr": "Friteuse",
+   "nom_en": "Fryer",
+   "icone": "cavepatate__fryer.png",
+   "categorie": "Machines",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 8,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:tuber_battery_off",
+   "nom_fr": "Pile à patates",
+   "nom_en": "Potato Battery",
+   "icone": "cavepatate__tuber_battery_off.png",
+   "categorie": "Machines",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:pedestal",
+   "nom_fr": "Piédestal",
+   "nom_en": "Pedestal",
+   "icone": "cavepatate__pedestal.png",
+   "categorie": "Machines",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 13,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:refinery",
+   "nom_fr": "Raffinerie à patates",
+   "nom_en": "Potato Refinery",
+   "icone": "cavepatate__refinery.png",
+   "categorie": "Machines",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:potato_slicer",
+   "nom_fr": "Trancheuse à patates",
+   "nom_en": "Potato Slicer",
+   "icone": "cavepatate__potato_slicer.png",
+   "categorie": "Machines",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 4,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:floatater",
+   "nom_fr": "Tubercule flottant",
+   "nom_en": "Floating Tuber",
+   "icone": "cavepatate__floatater.png",
+   "categorie": "Machines",
+   "lumiere": 3,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:frying_oil_source",
+   "nom_fr": "Source d'huile de friture",
+   "nom_en": "Frying Oil Source",
+   "icone": "cavepatate__frying_oil_source.png",
+   "categorie": "Huiles",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": 32897,
+   "formes": null
+  },
+  {
+   "name": "cavepatate:potato_cannon",
+   "nom_fr": "Canon à patate",
+   "nom_en": "Potato Cannon",
+   "icone": "cavepatate__potato_cannon.png",
+   "categorie": "Équipement",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null,
+   "formes": null
+  }
+ ],
+ "objets": [
+  {
+   "name": "cavepatate:tuber_door",
+   "nom_fr": "Porte en tubercule",
+   "nom_en": "Tuber Door",
+   "icone": "cavepatate__tuber_door.png",
+   "categorie": "Bois de tubercule",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:potato_oil",
+   "nom_fr": "Huile de patate",
+   "nom_en": "Potato Oil",
+   "icone": "cavepatate__potato_oil.png",
+   "categorie": "Huiles",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:toxic_oil",
+   "nom_fr": "Huile de patate toxique",
+   "nom_en": "Toxic Potato Oil",
+   "icone": "cavepatate__toxic_oil.png",
+   "categorie": "Huiles",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:bucket_frying_oil",
+   "nom_fr": "Seau d'huile de friture",
+   "nom_en": "Frying Oil Bucket",
+   "icone": "cavepatate__bucket_frying_oil.png",
+   "categorie": "Huiles",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:potato_sticks",
+   "nom_fr": "Bâtonnets de patate crus",
+   "nom_en": "Raw Potato Sticks",
+   "icone": "cavepatate__potato_sticks.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": 1,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:fries",
+   "nom_fr": "Frites",
+   "nom_en": "Fries",
+   "icone": "cavepatate__fries.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": 6,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:hash_brown",
+   "nom_fr": "Galette de pelures",
+   "nom_en": "Hash Brown",
+   "icone": "cavepatate__hash_brown.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": 5,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:blighted_potato",
+   "nom_fr": "Patate vénéneuse",
+   "nom_en": "Blighted Potato",
+   "icone": "cavepatate__blighted_potato.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": -3,
+   "mange_risque": {
+    "pv": 2,
+    "mauvais": -3,
+    "sur": 2,
+    "source": "Cavepatate/src/items.lua"
+   },
+   "observe": null
+  },
+  {
+   "name": "cavepatate:potato_peel",
+   "nom_fr": "Pelure de patate",
+   "nom_en": "Potato Peel",
+   "icone": "cavepatate__potato_peel.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:toxic_sap",
+   "nom_fr": "Sève toxique",
+   "nom_en": "Toxic Sap",
+   "icone": "cavepatate__toxic_sap.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  },
+  {
+   "name": "cavepatate:blighted_slice",
+   "nom_fr": "Tranche de patate vénéneuse",
+   "nom_en": "Blighted Potato Slice",
+   "icone": "cavepatate__blighted_slice.png",
+   "categorie": "Récoltes et cuisine",
+   "lumiere": null,
+   "mange_pv": 1,
+   "mange_risque": {
+    "pv": 1,
+    "mauvais": -2,
+    "sur": 2,
+    "source": "Cavepatate/src/items.lua"
+   },
+   "observe": null
+  },
+  {
+   "name": "cavepatate:grappling_hook",
+   "nom_fr": "Grappin",
+   "nom_en": "Grappling Hook",
+   "icone": "cavepatate__grappling_hook.png",
+   "categorie": "Équipement",
+   "lumiere": null,
+   "mange_pv": null,
+   "mange_risque": null,
+   "observe": null
+  }
+ ],
+ "formes": {
+  "baked_brick": 50,
+  "charred_brick": 50,
+  "stale_brick": 50,
+  "starchstone": 50,
+  "tuber_planks": 49,
+  "tuberstone": 50,
+  "tuberstone_brick": 50,
+  "tuberstone_rubble": 1
+ },
+ "recettes": [
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block",
+    "nom_fr": "Bloc de patate vénéneuse",
+    "nom_en": "Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block.png",
+    "nombre": 9
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block",
+    "nom_fr": "Bloc de patate vénéneuse",
+    "nom_en": "Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_compressed",
+    "nom_fr": "Bloc de patate vénéneuse compressé",
+    "nom_en": "Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_compressed.png",
+    "nombre": 9
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_compressed",
+    "nom_fr": "Bloc de patate vénéneuse compressé",
+    "nom_en": "Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_compressed.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_double",
+    "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+    "nom_en": "Double Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_double.png",
+    "nombre": 9
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_compressed",
+      "nom_fr": "Bloc de patate vénéneuse compressé",
+      "nom_en": "Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_compressed.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_double",
+    "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+    "nom_en": "Double Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_double.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_triple",
+      "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+      "nom_en": "Triple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_triple.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_quadruple",
+    "nom_fr": "Bloc de patate vénéneuse quadruplement compressé",
+    "nom_en": "Quadruple Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_quadruple.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_quadruple",
+      "nom_fr": "Bloc de patate vénéneuse quadruplement compressé",
+      "nom_en": "Quadruple Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_quadruple.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_triple",
+    "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+    "nom_en": "Triple Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_triple.png",
+    "nombre": 9
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato_block_double",
+      "nom_fr": "Bloc de patate vénéneuse doublement compressé",
+      "nom_en": "Double Compressed Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block_double.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato_block_triple",
+    "nom_fr": "Bloc de patate vénéneuse triplement compressé",
+    "nom_en": "Triple Compressed Blighted Potato Block",
+    "icone": "cavepatate__blighted_potato_block_triple.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     }
+    ],
+    [
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     }
+    ],
+    [
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:potato_block",
+    "nom_fr": "Bloc de patates",
+    "nom_en": "Block of Potatoes",
+    "icone": "cavepatate__potato_block.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:peel_block",
+    "nom_fr": "Bloc de pelures",
+    "nom_en": "Peel Block",
+    "icone": "cavepatate__peel_block.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "farming:baked_potato",
+      "nom_fr": "Pomme de terre cuite",
+      "nom_en": "Baked Potato",
+      "icone": "farming__baked_potato.png"
+     },
+     {
+      "name": "farming:baked_potato",
+      "nom_fr": "Pomme de terre cuite",
+      "nom_en": "Baked Potato",
+      "icone": "farming__baked_potato.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "farming:baked_potato",
+      "nom_fr": "Pomme de terre cuite",
+      "nom_en": "Baked Potato",
+      "icone": "farming__baked_potato.png"
+     },
+     {
+      "name": "farming:baked_potato",
+      "nom_fr": "Pomme de terre cuite",
+      "nom_en": "Baked Potato",
+      "icone": "farming__baked_potato.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:baked_brick",
+    "nom_fr": "Briques de patate cuite",
+    "nom_en": "Baked Potato Bricks",
+    "icone": "cavepatate__baked_brick.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "farming:baked_potato",
+      "nom_fr": "Pomme de terre cuite",
+      "nom_en": "Baked Potato",
+      "icone": "farming__baked_potato.png"
+     }
+    ],
+    [
+     {
+      "name": "farming:baked_potato",
+      "nom_fr": "Pomme de terre cuite",
+      "nom_en": "Baked Potato",
+      "icone": "farming__baked_potato.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:stale_brick",
+    "nom_fr": "Briques de patate rassie",
+    "nom_en": "Stale Potato Bricks",
+    "icone": "cavepatate__stale_brick.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuberstone",
+      "nom_fr": "Roche-tubercule",
+      "nom_en": "Tuberstone",
+      "icone": "cavepatate__tuberstone.png"
+     },
+     {
+      "name": "cavepatate:tuberstone",
+      "nom_fr": "Roche-tubercule",
+      "nom_en": "Tuberstone",
+      "icone": "cavepatate__tuberstone.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:tuberstone",
+      "nom_fr": "Roche-tubercule",
+      "nom_en": "Tuberstone",
+      "icone": "cavepatate__tuberstone.png"
+     },
+     {
+      "name": "cavepatate:tuberstone",
+      "nom_fr": "Roche-tubercule",
+      "nom_en": "Tuberstone",
+      "icone": "cavepatate__tuberstone.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuberstone_brick",
+    "nom_fr": "Briques de tubercule",
+    "nom_en": "Tuberstone Bricks",
+    "icone": "cavepatate__tuberstone_brick.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_cannon",
+      "nom_fr": "Canon à patate",
+      "nom_en": "Potato Cannon",
+      "icone": "cavepatate__potato_cannon.png"
+     },
+     {
+      "name": "cavepatate:potato_cannon",
+      "nom_fr": "Canon à patate",
+      "nom_en": "Potato Cannon",
+      "icone": "cavepatate__potato_cannon.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:potato_cannon",
+    "nom_fr": "Canon à patate",
+    "nom_en": "Potato Cannon",
+    "icone": "cavepatate__potato_cannon.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:potato_flesh",
+    "nom_fr": "Chair de patate",
+    "nom_en": "Potato Flesh",
+    "icone": "cavepatate__potato_flesh.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     },
+     null,
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     }
+    ],
+    [
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     },
+     {
+      "name": "cavepatate:potato_oil",
+      "nom_fr": "Huile de patate",
+      "nom_en": "Potato Oil",
+      "icone": "cavepatate__potato_oil.png"
+     },
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:fryer",
+    "nom_fr": "Friteuse",
+    "nom_en": "Fryer",
+    "icone": "cavepatate__fryer.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     {
+      "name": "cavepatate:toxic_sap",
+      "nom_fr": "Sève toxique",
+      "nom_en": "Toxic Sap",
+      "icone": "cavepatate__toxic_sap.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:glow_sprout",
+    "nom_fr": "Germe luisant",
+    "nom_en": "Glowing Sprout",
+    "icone": "cavepatate__glow_sprout.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuber_spike",
+      "nom_fr": "Pointe de tubercule",
+      "nom_en": "Tuber Spike",
+      "icone": "cavepatate__tuber_spike.png"
+     },
+     null,
+     {
+      "name": "cavepatate:tuber_spike",
+      "nom_fr": "Pointe de tubercule",
+      "nom_en": "Tuber Spike",
+      "icone": "cavepatate__tuber_spike.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:strong_root",
+      "nom_fr": "Racine robuste",
+      "nom_en": "Strong Root",
+      "icone": "cavepatate__strong_root.png"
+     },
+     {
+      "name": "cavepatate:tuber_pedicel",
+      "nom_fr": "Pédicelle de tubercule",
+      "nom_en": "Tuber Pedicel",
+      "icone": "cavepatate__tuber_pedicel.png"
+     },
+     {
+      "name": "cavepatate:strong_root",
+      "nom_fr": "Racine robuste",
+      "nom_en": "Strong Root",
+      "icone": "cavepatate__strong_root.png"
+     }
+    ],
+    [
+     null,
+     {
+      "name": "cavepatate:strong_root",
+      "nom_fr": "Racine robuste",
+      "nom_en": "Strong Root",
+      "icone": "cavepatate__strong_root.png"
+     },
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:grappling_hook",
+    "nom_fr": "Grappin",
+    "nom_en": "Grappling Hook",
+    "icone": "cavepatate__grappling_hook.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_block",
+      "nom_fr": "Bloc de patates",
+      "nom_en": "Block of Potatoes",
+      "icone": "cavepatate__potato_block.png"
+     },
+     {
+      "name": "cavepatate:toxic_sap",
+      "nom_fr": "Sève toxique",
+      "nom_en": "Toxic Sap",
+      "icone": "cavepatate__toxic_sap.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:mighty_potato",
+    "nom_fr": "Patate vigoureuse",
+    "nom_en": "Mighty Potato",
+    "icone": "cavepatate__mighty_potato.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato_block",
+      "nom_fr": "Bloc de patate vénéneuse",
+      "nom_en": "Blighted Potato Block",
+      "icone": "cavepatate__blighted_potato_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_potato",
+    "nom_fr": "Patate vénéneuse",
+    "nom_en": "Blighted Potato",
+    "icone": "cavepatate__blighted_potato.png",
+    "nombre": 9
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:peel_block",
+      "nom_fr": "Bloc de pelures",
+      "nom_en": "Peel Block",
+      "icone": "cavepatate__peel_block.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:potato_peel",
+    "nom_fr": "Pelure de patate",
+    "nom_en": "Potato Peel",
+    "icone": "cavepatate__potato_peel.png",
+    "nombre": 9
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "default:copper_ingot",
+      "nom_fr": "Lingot de cuivre",
+      "nom_en": "Copper Ingot",
+      "icone": "default__copper_ingot.png"
+     },
+     {
+      "name": "cavepatate:toxic_oil",
+      "nom_fr": "Huile de patate toxique",
+      "nom_en": "Toxic Potato Oil",
+      "icone": "cavepatate__toxic_oil.png"
+     },
+     {
+      "name": "default:copper_ingot",
+      "nom_fr": "Lingot de cuivre",
+      "nom_en": "Copper Ingot",
+      "icone": "default__copper_ingot.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:potato_block",
+      "nom_fr": "Bloc de patates",
+      "nom_en": "Block of Potatoes",
+      "icone": "cavepatate__potato_block.png"
+     },
+     {
+      "name": "cavepatate:potato_block",
+      "nom_fr": "Bloc de patates",
+      "nom_en": "Block of Potatoes",
+      "icone": "cavepatate__potato_block.png"
+     },
+     {
+      "name": "cavepatate:potato_block",
+      "nom_fr": "Bloc de patates",
+      "nom_en": "Block of Potatoes",
+      "icone": "cavepatate__potato_block.png"
+     }
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuber_battery_off",
+    "nom_fr": "Pile à patates",
+    "nom_en": "Potato Battery",
+    "icone": "cavepatate__tuber_battery_off.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:baked_brick",
+      "nom_fr": "Briques de patate cuite",
+      "nom_en": "Baked Potato Bricks",
+      "icone": "cavepatate__baked_brick.png"
+     },
+     {
+      "name": "cavepatate:baked_brick",
+      "nom_fr": "Briques de patate cuite",
+      "nom_en": "Baked Potato Bricks",
+      "icone": "cavepatate__baked_brick.png"
+     },
+     {
+      "name": "cavepatate:baked_brick",
+      "nom_fr": "Briques de patate cuite",
+      "nom_en": "Baked Potato Bricks",
+      "icone": "cavepatate__baked_brick.png"
+     }
+    ],
+    [
+     null,
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:pedestal",
+    "nom_fr": "Piédestal",
+    "nom_en": "Pedestal",
+    "icone": "cavepatate__pedestal.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuber_stem",
+      "nom_fr": "Tige de tubercule",
+      "nom_en": "Tuber Stem",
+      "icone": "cavepatate__tuber_stem.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuber_planks",
+    "nom_fr": "Planches de tubercule",
+    "nom_en": "Tuber Planks",
+    "icone": "cavepatate__tuber_planks.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuber_door",
+    "nom_fr": "Porte en tubercule",
+    "nom_en": "Tuber Door",
+    "icone": "cavepatate__tuber_door.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     }
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:blighted_mash",
+    "nom_fr": "Purée vénéneuse",
+    "nom_en": "Blighted Mashed Potato",
+    "icone": "cavepatate__blighted_mash.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuber_stem",
+      "nom_fr": "Tige de tubercule",
+      "nom_en": "Tuber Stem",
+      "icone": "cavepatate__tuber_stem.png"
+     },
+     null,
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:tuber_stem",
+      "nom_fr": "Tige de tubercule",
+      "nom_en": "Tuber Stem",
+      "icone": "cavepatate__tuber_stem.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuber_pedicel",
+    "nom_fr": "Pédicelle de tubercule",
+    "nom_en": "Tuber Pedicel",
+    "icone": "cavepatate__tuber_pedicel.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "default:copper_ingot",
+      "nom_fr": "Lingot de cuivre",
+      "nom_en": "Copper Ingot",
+      "icone": "default__copper_ingot.png"
+     },
+     {
+      "name": "default:glass",
+      "nom_fr": "Verre",
+      "nom_en": "Glass",
+      "icone": "default__glass.png"
+     },
+     {
+      "name": "default:copper_ingot",
+      "nom_fr": "Lingot de cuivre",
+      "nom_en": "Copper Ingot",
+      "icone": "default__copper_ingot.png"
+     }
+    ],
+    [
+     {
+      "name": "default:copper_ingot",
+      "nom_fr": "Lingot de cuivre",
+      "nom_en": "Copper Ingot",
+      "icone": "default__copper_ingot.png"
+     },
+     null,
+     {
+      "name": "default:copper_ingot",
+      "nom_fr": "Lingot de cuivre",
+      "nom_en": "Copper Ingot",
+      "icone": "default__copper_ingot.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:refinery",
+    "nom_fr": "Raffinerie à patates",
+    "nom_en": "Potato Refinery",
+    "icone": "cavepatate__refinery.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_gratings",
+      "nom_fr": "Râpure de patate",
+      "nom_en": "Potato Gratings",
+      "icone": "cavepatate__potato_gratings.png"
+     },
+     {
+      "name": "cavepatate:potato_gratings",
+      "nom_fr": "Râpure de patate",
+      "nom_en": "Potato Gratings",
+      "icone": "cavepatate__potato_gratings.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:potato_gratings",
+      "nom_fr": "Râpure de patate",
+      "nom_en": "Potato Gratings",
+      "icone": "cavepatate__potato_gratings.png"
+     },
+     {
+      "name": "cavepatate:potato_gratings",
+      "nom_fr": "Râpure de patate",
+      "nom_en": "Potato Gratings",
+      "icone": "cavepatate__potato_gratings.png"
+     },
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:starchstone",
+    "nom_fr": "Roche d'amidon",
+    "nom_en": "Starchstone",
+    "icone": "cavepatate__starchstone.png"
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:potato_gratings",
+    "nom_fr": "Râpure de patate",
+    "nom_en": "Potato Gratings",
+    "icone": "cavepatate__potato_gratings.png",
+    "nombre": 4
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     }
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:peel_carpet",
+    "nom_fr": "Tapis de pelures",
+    "nom_en": "Peel Carpet",
+    "icone": "cavepatate__peel_carpet.png",
+    "nombre": 6
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     },
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     },
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     }
+    ],
+    [
+     null,
+     {
+      "name": "default:steel_ingot",
+      "nom_fr": "Lingot d'acier",
+      "nom_en": "Steel Ingot",
+      "icone": "default__steel_ingot.png"
+     },
+     null
+    ],
+    [
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     },
+     {
+      "name": "cavepatate:starchstone",
+      "nom_fr": "Roche d'amidon",
+      "nom_en": "Starchstone",
+      "icone": "cavepatate__starchstone.png"
+     }
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:potato_slicer",
+    "nom_fr": "Trancheuse à patates",
+    "nom_en": "Potato Slicer",
+    "icone": "cavepatate__potato_slicer.png"
+   }
+  },
+  {
+   "type": "forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     },
+     {
+      "name": "cavepatate:tuber_planks",
+      "nom_fr": "Planches de tubercule",
+      "nom_en": "Tuber Planks",
+      "icone": "cavepatate__tuber_planks.png"
+     }
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuber_trapdoor",
+    "nom_fr": "Trappe en tubercule",
+    "nom_en": "Tuber Trapdoor",
+    "icone": "cavepatate__tuber_trapdoor.png",
+    "nombre": 2
+   }
+  },
+  {
+   "type": "sans forme",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_flesh",
+      "nom_fr": "Chair de patate",
+      "nom_en": "Potato Flesh",
+      "icone": "cavepatate__potato_flesh.png"
+     },
+     {
+      "name": "cavepatate:potato_flesh",
+      "nom_fr": "Chair de patate",
+      "nom_en": "Potato Flesh",
+      "icone": "cavepatate__potato_flesh.png"
+     },
+     {
+      "name": "cavepatate:potato_block",
+      "nom_fr": "Bloc de patates",
+      "nom_en": "Block of Potatoes",
+      "icone": "cavepatate__potato_block.png"
+     }
+    ],
+    [
+     {
+      "name": "cavepatate:toxic_sap",
+      "nom_fr": "Sève toxique",
+      "nom_en": "Toxic Sap",
+      "icone": "cavepatate__toxic_sap.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:floatater",
+    "nom_fr": "Tubercule flottant",
+    "nom_en": "Floating Tuber",
+    "icone": "cavepatate__floatater.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:baked_brick",
+      "nom_fr": "Briques de patate cuite",
+      "nom_en": "Baked Potato Bricks",
+      "icone": "cavepatate__baked_brick.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:charred_brick",
+    "nom_fr": "Briques de patate calcinée",
+    "nom_en": "Charred Potato Bricks",
+    "icone": "cavepatate__charred_brick.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuber_soil",
+      "nom_fr": "Terre de tubercule",
+      "nom_en": "Tuber Soil",
+      "icone": "cavepatate__tuber_soil.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:baked_brick",
+    "nom_fr": "Briques de patate cuite",
+    "nom_en": "Baked Potato Bricks",
+    "icone": "cavepatate__baked_brick.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_sticks",
+      "nom_fr": "Bâtonnets de patate crus",
+      "nom_en": "Raw Potato Sticks",
+      "icone": "cavepatate__potato_sticks.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:fries",
+    "nom_fr": "Frites",
+    "nom_en": "Fries",
+    "icone": "cavepatate__fries.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:hash_brown",
+    "nom_fr": "Galette de pelures",
+    "nom_en": "Hash Brown",
+    "icone": "cavepatate__hash_brown.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "grille": [
+    [
+     {
+      "name": "cavepatate:tuberstone_rubble",
+      "nom_fr": "Moellon de tubercule",
+      "nom_en": "Tuberstone Rubble",
+      "icone": "cavepatate__tuberstone_rubble.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "cavepatate:tuberstone",
+    "nom_fr": "Roche-tubercule",
+    "nom_en": "Tuberstone",
+    "icone": "cavepatate__tuberstone.png"
+   }
+  },
+  {
+   "type": "cuisson",
+   "temps": 3,
+   "grille": [
+    [
+     {
+      "name": "cavepatate:potato_gratings",
+      "nom_fr": "Râpure de patate",
+      "nom_en": "Potato Gratings",
+      "icone": "cavepatate__potato_gratings.png"
+     },
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ],
+    [
+     null,
+     null,
+     null
+    ]
+   ],
+   "sortie": {
+    "name": "default:glass",
+    "nom_fr": "Verre",
+    "nom_en": "Glass",
+    "icone": "default__glass.png"
+   }
+  }
+ ],
+ "retires": {
+  "blocs_teints": [
+   "cavepatate:peel_block_black",
+   "cavepatate:peel_block_blue",
+   "cavepatate:peel_block_brown",
+   "cavepatate:peel_block_cyan",
+   "cavepatate:peel_block_dark_green",
+   "cavepatate:peel_block_dark_grey",
+   "cavepatate:peel_block_green",
+   "cavepatate:peel_block_grey",
+   "cavepatate:peel_block_magenta",
+   "cavepatate:peel_block_orange",
+   "cavepatate:peel_block_pink",
+   "cavepatate:peel_block_red",
+   "cavepatate:peel_block_violet",
+   "cavepatate:peel_block_white",
+   "cavepatate:peel_block_yellow"
+  ],
+  "transformations": [
+   "cavepatate:fryer : farming:potato"
+  ],
+  "munitions": [
+   "farming:potato",
+   "farming:baked_potato",
+   "farming:potato_omelet",
+   "farming:potato_salad",
+   "farming:spanish_potatoes",
+   "farming:samosa"
+  ]
+ },
+ "machines": [
+  {
+   "name": "cavepatate:fryer",
+   "nom_fr": "Friteuse",
+   "nom_en": "Fryer",
+   "icone": "cavepatate__fryer.png",
+   "source": "Cavepatate/src/machines.lua",
+   "transformations": [
+    {
+     "entree": {
+      "name": "cavepatate:potato_sticks",
+      "nom_fr": "Bâtonnets de patate crus",
+      "nom_en": "Raw Potato Sticks",
+      "icone": "cavepatate__potato_sticks.png"
+     },
+     "avec": [],
+     "sorties": [
+      {
+       "name": "cavepatate:fries",
+       "nom_fr": "Frites",
+       "nom_en": "Fries",
+       "icone": "cavepatate__fries.png"
+      }
+     ]
+    },
+    {
+     "entree": {
+      "name": "cavepatate:potato_peel",
+      "nom_fr": "Pelure de patate",
+      "nom_en": "Potato Peel",
+      "icone": "cavepatate__potato_peel.png"
+     },
+     "avec": [],
+     "sorties": [
+      {
+       "name": "cavepatate:hash_brown",
+       "nom_fr": "Galette de pelures",
+       "nom_en": "Hash Brown",
+       "icone": "cavepatate__hash_brown.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cavepatate:potato_slicer",
+   "nom_fr": "Trancheuse à patates",
+   "nom_en": "Potato Slicer",
+   "icone": "cavepatate__potato_slicer.png",
+   "source": "Cavepatate/src/machines.lua",
+   "transformations": [
+    {
+     "entree": {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png"
+     },
+     "avec": [],
+     "sorties": [
+      {
+       "name": "cavepatate:potato_sticks",
+       "nom_fr": "Bâtonnets de patate crus",
+       "nom_en": "Raw Potato Sticks",
+       "icone": "cavepatate__potato_sticks.png",
+       "nombre": 4
+      },
+      {
+       "name": "cavepatate:potato_peel",
+       "nom_fr": "Pelure de patate",
+       "nom_en": "Potato Peel",
+       "icone": "cavepatate__potato_peel.png"
+      }
+     ]
+    },
+    {
+     "entree": {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png"
+     },
+     "avec": [],
+     "sorties": [
+      {
+       "name": "cavepatate:blighted_slice",
+       "nom_fr": "Tranche de patate vénéneuse",
+       "nom_en": "Blighted Potato Slice",
+       "icone": "cavepatate__blighted_slice.png",
+       "nombre": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cavepatate:refinery",
+   "nom_fr": "Raffinerie à patates",
+   "nom_en": "Potato Refinery",
+   "icone": "cavepatate__refinery.png",
+   "source": "Cavepatate/src/machines.lua",
+   "transformations": [
+    {
+     "entree": {
+      "name": "farming:potato",
+      "nom_fr": "Pomme de terre",
+      "nom_en": "Potato",
+      "icone": "farming__potato.png",
+      "nombre": 4
+     },
+     "avec": [
+      {
+       "name": "vessels:glass_bottle",
+       "nom_fr": "Bouteille de verre vide",
+       "nom_en": "Empty Glass Bottle",
+       "icone": "vessels__glass_bottle.png"
+      }
+     ],
+     "sorties": [
+      {
+       "name": "cavepatate:potato_oil",
+       "nom_fr": "Huile de patate",
+       "nom_en": "Potato Oil",
+       "icone": "cavepatate__potato_oil.png"
+      }
+     ]
+    },
+    {
+     "entree": {
+      "name": "cavepatate:blighted_potato",
+      "nom_fr": "Patate vénéneuse",
+      "nom_en": "Blighted Potato",
+      "icone": "cavepatate__blighted_potato.png",
+      "nombre": 4
+     },
+     "avec": [
+      {
+       "name": "vessels:glass_bottle",
+       "nom_fr": "Bouteille de verre vide",
+       "nom_en": "Empty Glass Bottle",
+       "icone": "vessels__glass_bottle.png"
+      }
+     ],
+     "sorties": [
+      {
+       "name": "cavepatate:toxic_oil",
+       "nom_fr": "Huile de patate toxique",
+       "nom_en": "Toxic Potato Oil",
+       "icone": "cavepatate__toxic_oil.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cavepatate:tuber_battery_off",
+   "nom_fr": "Pile à patates",
+   "nom_en": "Potato Battery",
+   "icone": "cavepatate__tuber_battery_off.png",
+   "source": "Cavepatate/src/machines.lua",
+   "transformations": [],
+   "faits": {
+    "lumiere_allumee": 8,
+    "degats_par_seconde": 2
+   }
+  },
+  {
+   "name": "cavepatate:pedestal",
+   "nom_fr": "Piédestal",
+   "nom_en": "Pedestal",
+   "icone": "cavepatate__pedestal.png",
+   "source": "Cavepatate/src/machines.lua",
+   "transformations": []
+  },
+  {
+   "name": "cavepatate:floatater",
+   "nom_fr": "Tubercule flottant",
+   "nom_en": "Floating Tuber",
+   "icone": "cavepatate__floatater.png",
+   "source": "Cavepatate/src/machines.lua",
+   "transformations": [],
+   "faits": {
+    "secondes_par_bloc": 0.4,
+    "hauteur_max": 32,
+    "charge_max": 8,
+    "lumiere": 3
+   }
+  },
+  {
+   "name": "cavepatate:grappling_hook",
+   "nom_fr": "Grappin",
+   "nom_en": "Grappling Hook",
+   "icone": "cavepatate__grappling_hook.png",
+   "source": "Cavepatate/src/grapple.lua",
+   "transformations": [],
+   "faits": {
+    "portee": 24,
+    "lancers": 200
+   }
+  },
+  {
+   "name": "cavepatate:potato_cannon",
+   "nom_fr": "Canon à patate",
+   "nom_en": "Potato Cannon",
+   "icone": "cavepatate__potato_cannon.png",
+   "source": "Cavepatate/src/cannon.lua",
+   "transformations": [],
+   "faits": {
+    "tirs": 100
+   },
+   "munitions": [
+    {
+     "name": "cavepatate:blighted_potato",
+     "nom_fr": "Patate vénéneuse",
+     "nom_en": "Blighted Potato",
+     "icone": "cavepatate__blighted_potato.png",
+     "degats": 5,
+     "recharge_s": 0.75,
+     "gerbe": 1,
+     "effet": "poison",
+     "duree_s": 8
+    },
+    {
+     "name": "cavepatate:mighty_potato",
+     "nom_fr": "Patate vigoureuse",
+     "nom_en": "Mighty Potato",
+     "icone": "cavepatate__mighty_potato.png",
+     "degats": 12,
+     "recharge_s": 0.75,
+     "gerbe": 1,
+     "effet": null,
+     "duree_s": null
+    },
+    {
+     "name": "cavepatate:blighted_slice",
+     "nom_fr": "Tranche de patate vénéneuse",
+     "nom_en": "Blighted Potato Slice",
+     "icone": "cavepatate__blighted_slice.png",
+     "degats": 4,
+     "recharge_s": 0.6,
+     "gerbe": 1,
+     "effet": null,
+     "duree_s": null
+    },
+    {
+     "name": "cavepatate:hash_brown",
+     "nom_fr": "Galette de pelures",
+     "nom_en": "Hash Brown",
+     "icone": "cavepatate__hash_brown.png",
+     "degats": 5,
+     "recharge_s": 0.5,
+     "gerbe": 1,
+     "effet": null,
+     "duree_s": null
+    },
+    {
+     "name": "cavepatate:potato_sticks",
+     "nom_fr": "Bâtonnets de patate crus",
+     "nom_en": "Raw Potato Sticks",
+     "icone": "cavepatate__potato_sticks.png",
+     "degats": 2,
+     "recharge_s": 0.25,
+     "gerbe": 1,
+     "effet": null,
+     "duree_s": null
+    },
+    {
+     "name": "cavepatate:fries",
+     "nom_fr": "Frites",
+     "nom_en": "Fries",
+     "icone": "cavepatate__fries.png",
+     "degats": 3,
+     "recharge_s": 0.5,
+     "gerbe": 3,
+     "effet": null,
+     "duree_s": null
+    },
+    {
+     "name": "cavepatate:glow_sprout",
+     "nom_fr": "Germe luisant",
+     "nom_en": "Glowing Sprout",
+     "icone": "cavepatate__glow_sprout.png",
+     "degats": 2,
+     "recharge_s": 0.5,
+     "gerbe": 2,
+     "effet": "glow",
+     "duree_s": 10
+    },
+    {
+     "name": "cavepatate:tuber_fruit",
+     "nom_fr": "Fruit de tubercule",
+     "nom_en": "Tuber Fruit",
+     "icone": "cavepatate__tuber_fruit.png",
+     "degats": 5,
+     "recharge_s": 0.4,
+     "gerbe": 1,
+     "effet": "glow",
+     "duree_s": 5
+    },
+    {
+     "name": "cavepatate:toxic_sap",
+     "nom_fr": "Sève toxique",
+     "nom_en": "Toxic Sap",
+     "icone": "cavepatate__toxic_sap.png",
+     "degats": 6,
+     "recharge_s": 0.75,
+     "gerbe": 1,
+     "effet": "slow",
+     "duree_s": 8
+    },
+    {
+     "name": "cavepatate:potato_block",
+     "nom_fr": "Bloc de patates",
+     "nom_en": "Block of Potatoes",
+     "icone": "cavepatate__potato_block.png",
+     "degats": 8,
+     "recharge_s": 1.0,
+     "gerbe": 1,
+     "effet": "pose",
+     "duree_s": null
+    }
+   ]
+  }
+ ]
+}

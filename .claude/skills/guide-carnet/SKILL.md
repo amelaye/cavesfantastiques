@@ -1,6 +1,6 @@
 ---
 name: guide-carnet
-description: Écrire et fabriquer le carnet de voyage en jeu (mod cavesfantastiques) des Caves friandises et des Paléocaves - plan imposé (présentation et photos F12, structures, créatures avec apprivoisement, reproduction et butin, blocs et recettes dessinées), textes bilingues guide/textes/<cave>.fr.md et .en.md, génération du livre par .claude/outils/livre.py, test dans le moteur (sim.sh run carnet), aperçu des doubles pages, monde de jeu. À utiliser pour rédiger, mettre en page, tester ou livrer le carnet.
+description: Écrire et fabriquer le carnet de voyage en jeu (mod cavesfantastiques) des Caves friandises, des Paléocaves et des Caves patates - plan imposé (présentation et photos F12, structures, créatures avec apprivoisement, reproduction et butin, blocs et recettes dessinées), textes bilingues guide/textes/<cave>.fr.md et .en.md, génération du livre par .claude/outils/livre.py, test dans le moteur (sim.sh run carnet), aperçu des doubles pages, monde de jeu. À utiliser pour rédiger, mettre en page, tester ou livrer le carnet.
 ---
 
 # Le carnet de voyage en jeu
@@ -8,7 +8,7 @@ description: Écrire et fabriquer le carnet de voyage en jeu (mod cavesfantastiq
 Livrable : **le mod `cavesfantastiques`** (racine du projet). Un livre en double page (formspec) qu'on ouvre par le
 **bouton de Unified Inventory**, l'objet **Carnet de voyage** (`cavesfantastiques:carnet`, recette : livre + charbon)
 ou `/carnet`. Chaque joueur le lit dans la langue de son client (FR si `fr…`, EN sinon) ; `/carnet fr|en` force.
-Noms exacts et identiques dans les deux langues : **« Caves friandises »**, **« Paléocaves »**.
+Noms exacts et identiques dans les deux langues : **« Caves friandises »**, **« Paléocaves »**, **« Caves patates »**.
 
 ## Plan imposé, pour chaque cave (un chapitre, avec son onglet)
 1. **Présentation** (texte + fiche de terrain : profondeur, nombre sur la carte, commande) et **photos F12**, puis
@@ -18,7 +18,12 @@ Noms exacts et identiques dans les deux langues : **« Caves friandises »**, **
    description, **apprivoiser**, **reproduction**, **butin** (règles lues dans le code, chiffres mesurés).
 4. **Blocs** (icônes du jeu, nom, PV si ça se mange, lumière, formes) et **recettes** en croquis : grille 3×3 au
    crayon, vraies icônes dans les cases, flèche, résultat entouré, quantité ; petit four pour la cuisson.
-Blocs et objets : **uniquement** ceux de `friandises` et `paleocave` (pas les œufs d'apparition).
+Blocs et objets : **uniquement** ceux de `friandises`, `paleocave` et `cavepatate` (pas les œufs d'apparition).
+Rien n'est décrit des autres mods, Farming compris : ni teintures, ni munition, transformation ou usage de leurs
+objets (ils restent possibles comme ingrédient, nourriture qui apprivoise ou butin).
+Caves patates : entre les blocs et les recettes, une section **Machines et outils** (`## machines` dans les textes,
+une sous-section `### cavepatate:<objet>` par machine ou outil, avec **Comment** et **Pourquoi**) ; `livre.py` y
+dessine ce qu'on donne à chaque machine et ce qu'elle rend (fiche `machines`), et les munitions du canon.
 
 ## Textes : `guide/textes/<cave>.fr.md` et `guide/textes/<cave>.en.md`
 Deux fichiers par cave, mêmes sections et sous-sections dans le même ordre, mêmes faits :
@@ -45,7 +50,7 @@ Blocks, Farming Redo, PaleoTest, Everness...), de moteur ou de version (Luanti 5
 de « sonde » ni de « mesuré en simulation » : on écrit « blocs » (pas « nœuds »), « Essai : ... », « Sur 500
 coffres fouillés ». La provenance technique reste hors du livre (`photos.json`, `data/*/meta.json`, README).
 Contrôle après génération :
-`grep -i -E "/candycave|/paleocave|teleport|luanti|graine|headless|sonde|mesur|measured|mobs redo|more blocks|farming redo|minetest|everness|réglage|nœud" src/donnees.lua`
+`grep -i -E "/candycave|/paleocave|/cavepatate|teleport|luanti|graine|headless|sonde|mesur|measured|mobs redo|more blocks|farming redo|minetest|everness|réglage|nœud" src/donnees.lua`
 (seuls des identifiants d'objets ou des noms d'objets du jeu, comme « Graines de cycas », peuvent rester).
 Longueur : une structure ou une créature tient en 2 à 5 lignes ; au-delà le texte défile dans sa zone.
 

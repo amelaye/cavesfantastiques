@@ -14,5 +14,5 @@ read_globals = {
 	string = {fields = {"split", "trim"}},
 	math = {fields = {"hypot", "sign", "round"}},
 	-- mods étudiés et dépendances (lus par les scénarios)
-	"friandises", "paleocave", "paleotest", "mobs", "mobkit", "mob_core", "farming", "default",
+	"friandises", "paleocave", "cavepatate", "paleotest", "mobs", "mobkit", "mob_core", "farming", "default",
 }

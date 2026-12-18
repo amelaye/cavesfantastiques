@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Hook SessionStart : état du guide des Caves friandises et des Paléocaves, injecté dans le contexte.
+# Hook SessionStart : état du guide des Caves friandises, des Paléocaves et des Caves patates, injecté dans le contexte.
 # Compare la révision git de chaque mod étudié à celle enregistrée dans les relevés (data/*/meta.json).
 ROOT="${CLAUDE_PROJECT_DIR:-$(cd "$(dirname "$0")/../.." && pwd)}"
 cd "$ROOT" || exit 0
-echo "== Guide des Caves friandises et des Paléocaves =="
+echo "== Guide des Caves friandises, des Paléocaves et des Caves patates =="
 rev() { local r; r="$(git -C "$1" rev-parse --short HEAD 2>/dev/null)" || { echo "-"; return; }
 	[ -n "$(git -C "$1" status --porcelain 2>/dev/null | head -1)" ] && r="$r+"; echo "$r"; }
 stale=""
-for m in friandises:../Friandises paleocave:../Prehistocave; do
+for m in friandises:../Friandises paleocave:../Prehistocave cavepatate:../Cavepatate; do
 	name="${m%%:*}"; dir="${m#*:}"
 	now="$(rev "$dir")"
 	seen="$(grep -h -A0 "\"$name\"" data/*/meta.json 2>/dev/null | sed -n 's/.*"rev": "\([^"]*\)".*/\1/p' | sort -u | tr '\n' ' ')"

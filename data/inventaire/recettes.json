@@ -2,6 +2,6292 @@
 	{
 		"items" : 
 		[
+			"cavepatate:toxic_sap"
+		],
+		"method" : "fuel",
+		"output" : "",
+		"time" : 20,
+		"type" : "fuel",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_oil"
+		],
+		"method" : "fuel",
+		"output" : "",
+		"replacements" : 
+		[
+			[
+				"cavepatate:potato_oil",
+				"vessels:glass_bottle"
+			]
+		],
+		"time" : 40,
+		"type" : "fuel",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_soil"
+		],
+		"method" : "cooking",
+		"output" : "cavepatate:baked_brick",
+		"time" : 3,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:baked_potato",
+			"farming:baked_potato",
+			"farming:baked_potato",
+			"farming:baked_potato"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer",
+			"cavepatate:slope_baked_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_cut",
+			"cavepatate:slope_baked_brick_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer_cut_half",
+			"cavepatate:slope_baked_brick_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer_cut",
+			"cavepatate:slope_baked_brick_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer_half",
+			"cavepatate:slope_baked_brick_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer_half_raised",
+			"cavepatate:slope_baked_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick",
+			"cavepatate:slope_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_15",
+			"cavepatate:slab_baked_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_14",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_three_quarter",
+			"cavepatate:slab_baked_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_quarter",
+			"cavepatate:slab_baked_brick_quarter",
+			"cavepatate:slab_baked_brick_quarter",
+			"cavepatate:slab_baked_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick",
+			"cavepatate:slab_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:baked_brick",
+			"5" : "cavepatate:baked_brick",
+			"6" : "cavepatate:baked_brick",
+			"7" : "cavepatate:baked_brick",
+			"8" : "cavepatate:baked_brick",
+			"9" : "cavepatate:baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:baked_brick_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_mash 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato 9",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_compressed"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block 9",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_double"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_compressed 9",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block",
+			"cavepatate:blighted_potato_block"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_compressed",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_triple"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_double 9",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed",
+			"cavepatate:blighted_potato_block_compressed"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_double",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple",
+			"cavepatate:blighted_potato_block_triple"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_quadruple",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_quadruple"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_triple 9",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double",
+			"cavepatate:blighted_potato_block_double"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:blighted_potato_block_triple",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:baked_brick"
+		],
+		"method" : "cooking",
+		"output" : "cavepatate:charred_brick",
+		"time" : 3,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer",
+			"cavepatate:slope_charred_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_cut",
+			"cavepatate:slope_charred_brick_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer_cut_half",
+			"cavepatate:slope_charred_brick_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer_cut",
+			"cavepatate:slope_charred_brick_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer_half",
+			"cavepatate:slope_charred_brick_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer_half_raised",
+			"cavepatate:slope_charred_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick",
+			"cavepatate:slope_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_15",
+			"cavepatate:slab_charred_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_14",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_three_quarter",
+			"cavepatate:slab_charred_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_quarter",
+			"cavepatate:slab_charred_brick_quarter",
+			"cavepatate:slab_charred_brick_quarter",
+			"cavepatate:slab_charred_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick",
+			"cavepatate:slab_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:charred_brick",
+			"5" : "cavepatate:charred_brick",
+			"6" : "cavepatate:charred_brick",
+			"7" : "cavepatate:charred_brick",
+			"8" : "cavepatate:charred_brick",
+			"9" : "cavepatate:charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:charred_brick_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_flesh",
+			"cavepatate:potato_flesh",
+			"cavepatate:potato_block",
+			"cavepatate:toxic_sap"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:floatater",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_sticks"
+		],
+		"method" : "cooking",
+		"output" : "cavepatate:fries",
+		"time" : 3,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"1" : "default:steel_ingot",
+			"3" : "default:steel_ingot",
+			"4" : "default:steel_ingot",
+			"5" : "cavepatate:potato_oil",
+			"6" : "default:steel_ingot",
+			"7" : "cavepatate:tuber_planks",
+			"8" : "cavepatate:tuber_planks",
+			"9" : "cavepatate:tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:fryer",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"farming:potato",
+			"cavepatate:toxic_sap"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:glow_sprout 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuber_spike",
+			"3" : "cavepatate:tuber_spike",
+			"4" : "cavepatate:strong_root",
+			"5" : "cavepatate:tuber_pedicel",
+			"6" : "cavepatate:strong_root",
+			"8" : "cavepatate:strong_root"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:grappling_hook",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_peel"
+		],
+		"method" : "cooking",
+		"output" : "cavepatate:hash_brown",
+		"time" : 3,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_baked_brick 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_charred_brick 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_stale_brick 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_starchstone 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuber_planks 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick_right_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick_alt"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick_outer"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 5",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 6",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:micro_tuberstone_brick 7",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_block",
+			"cavepatate:toxic_sap"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:mighty_potato",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:baked_brick",
+			"3" : "cavepatate:baked_brick",
+			"4" : "cavepatate:baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_baked_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:baked_brick",
+			"3" : "cavepatate:baked_brick",
+			"4" : "cavepatate:baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_baked_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:charred_brick",
+			"3" : "cavepatate:charred_brick",
+			"4" : "cavepatate:charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_charred_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:charred_brick",
+			"3" : "cavepatate:charred_brick",
+			"4" : "cavepatate:charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_charred_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:stale_brick",
+			"3" : "cavepatate:stale_brick",
+			"4" : "cavepatate:stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_stale_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:stale_brick",
+			"3" : "cavepatate:stale_brick",
+			"4" : "cavepatate:stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_stale_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:starchstone",
+			"3" : "cavepatate:starchstone",
+			"4" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_starchstone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:starchstone",
+			"3" : "cavepatate:starchstone",
+			"4" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_starchstone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:tuber_planks",
+			"3" : "cavepatate:tuber_planks",
+			"4" : "cavepatate:tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuber_planks 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuber_planks",
+			"3" : "cavepatate:tuber_planks",
+			"4" : "cavepatate:tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuber_planks 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:tuberstone",
+			"3" : "cavepatate:tuberstone",
+			"4" : "cavepatate:tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuberstone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuberstone",
+			"3" : "cavepatate:tuberstone",
+			"4" : "cavepatate:tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuberstone 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:tuberstone_brick",
+			"3" : "cavepatate:tuberstone_brick",
+			"4" : "cavepatate:tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuberstone_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuberstone_brick",
+			"3" : "cavepatate:tuberstone_brick",
+			"4" : "cavepatate:tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:panel_tuberstone_brick 12",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:baked_brick",
+			"2" : "cavepatate:baked_brick",
+			"3" : "cavepatate:baked_brick",
+			"5" : "cavepatate:starchstone",
+			"7" : "cavepatate:starchstone",
+			"8" : "cavepatate:starchstone",
+			"9" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:pedestal",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:black"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_black",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:blue"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_blue",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:brown"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_brown",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:cyan"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_cyan",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:dark_green"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_dark_green",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:dark_grey"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_dark_grey",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:green"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_green",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:grey"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_grey",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:magenta"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_magenta",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:orange"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_orange",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:pink"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_pink",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:red"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_red",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:violet"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_violet",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:white"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_white",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"group:peel_block",
+			"dye:yellow"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_block_yellow",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel",
+			"cavepatate:potato_peel"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:peel_carpet 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:potato_block",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_cannon",
+			"cavepatate:potato_cannon"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:potato_cannon",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"farming:potato",
+			"farming:potato",
+			"farming:potato",
+			"farming:potato"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:potato_flesh",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:potato_gratings 4",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:peel_block"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:potato_peel 9",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		{
+			"1" : "default:steel_ingot",
+			"2" : "default:steel_ingot",
+			"3" : "default:steel_ingot",
+			"5" : "default:steel_ingot",
+			"7" : "cavepatate:starchstone",
+			"8" : "cavepatate:starchstone",
+			"9" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:potato_slicer",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "default:copper_ingot",
+			"2" : "default:glass",
+			"3" : "default:copper_ingot",
+			"4" : "default:copper_ingot",
+			"6" : "default:copper_ingot",
+			"7" : "cavepatate:starchstone",
+			"8" : "cavepatate:starchstone",
+			"9" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:refinery",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer_cut_half",
+			"cavepatate:slope_baked_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_outer_half",
+			"cavepatate:slope_baked_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_quarter",
+			"cavepatate:slab_baked_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick",
+			"cavepatate:stair_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:baked_brick",
+			"cavepatate:baked_brick",
+			"cavepatate:baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_three_quarter",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_14",
+			"cavepatate:slab_baked_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1",
+			"cavepatate:slab_baked_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2",
+			"cavepatate:slab_baked_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick_quarter",
+			"cavepatate:slab_baked_brick_quarter",
+			"cavepatate:slab_baked_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick",
+			"cavepatate:slab_baked_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_baked_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer_cut_half",
+			"cavepatate:slope_charred_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_outer_half",
+			"cavepatate:slope_charred_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_quarter",
+			"cavepatate:slab_charred_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick",
+			"cavepatate:stair_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:charred_brick",
+			"cavepatate:charred_brick",
+			"cavepatate:charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_three_quarter",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_14",
+			"cavepatate:slab_charred_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1",
+			"cavepatate:slab_charred_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2",
+			"cavepatate:slab_charred_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick_quarter",
+			"cavepatate:slab_charred_brick_quarter",
+			"cavepatate:slab_charred_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick",
+			"cavepatate:slab_charred_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_charred_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer_cut_half",
+			"cavepatate:slope_stale_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer_half",
+			"cavepatate:slope_stale_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_quarter",
+			"cavepatate:slab_stale_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick",
+			"cavepatate:stair_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stale_brick",
+			"cavepatate:stale_brick",
+			"cavepatate:stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_three_quarter",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_14",
+			"cavepatate:slab_stale_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1",
+			"cavepatate:slab_stale_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_quarter",
+			"cavepatate:slab_stale_brick_quarter",
+			"cavepatate:slab_stale_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick",
+			"cavepatate:slab_stale_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_stale_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer_cut_half",
+			"cavepatate:slope_starchstone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer_half",
+			"cavepatate:slope_starchstone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_quarter",
+			"cavepatate:slab_starchstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone",
+			"cavepatate:stair_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:starchstone",
+			"cavepatate:starchstone",
+			"cavepatate:starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_three_quarter",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_14",
+			"cavepatate:slab_starchstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1",
+			"cavepatate:slab_starchstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_quarter",
+			"cavepatate:slab_starchstone_quarter",
+			"cavepatate:slab_starchstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone",
+			"cavepatate:slab_starchstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_starchstone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer_cut_half",
+			"cavepatate:slope_tuber_planks_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer_half",
+			"cavepatate:slope_tuber_planks_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_quarter",
+			"cavepatate:slab_tuber_planks_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks",
+			"cavepatate:stair_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_three_quarter",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_14",
+			"cavepatate:slab_tuber_planks_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1",
+			"cavepatate:slab_tuber_planks_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_quarter",
+			"cavepatate:slab_tuber_planks_quarter",
+			"cavepatate:slab_tuber_planks_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks",
+			"cavepatate:slab_tuber_planks_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuber_planks_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer_cut_half",
+			"cavepatate:slope_tuberstone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer_half",
+			"cavepatate:slope_tuberstone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_quarter",
+			"cavepatate:slab_tuberstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone",
+			"cavepatate:stair_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuberstone",
+			"cavepatate:tuberstone",
+			"cavepatate:tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_three_quarter",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_14",
+			"cavepatate:slab_tuberstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer_cut_half",
+			"cavepatate:slope_tuberstone_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer_half",
+			"cavepatate:slope_tuberstone_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick",
+			"cavepatate:stair_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick 3",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuberstone_brick",
+			"cavepatate:tuberstone_brick",
+			"cavepatate:tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_three_quarter",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_14",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_14",
+			"cavepatate:slab_tuberstone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_15",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_2",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1",
+			"cavepatate:slab_tuberstone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick",
+			"cavepatate:slab_tuberstone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_brick_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1",
+			"cavepatate:slab_tuberstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_quarter",
+			"cavepatate:slab_tuberstone_quarter",
+			"cavepatate:slab_tuberstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone",
+			"cavepatate:slab_tuberstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slab_tuberstone_three_quarter",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick",
+			"cavepatate:slope_baked_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_baked_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half",
+			"cavepatate:slope_baked_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_baked_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick",
+			"cavepatate:slope_baked_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_baked_brick_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick",
+			"cavepatate:slope_baked_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_baked_brick_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_baked_brick",
+			"cavepatate:slope_baked_brick_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_baked_brick_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick",
+			"cavepatate:slope_charred_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_charred_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half",
+			"cavepatate:slope_charred_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_charred_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick",
+			"cavepatate:slope_charred_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_charred_brick_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick",
+			"cavepatate:slope_charred_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_charred_brick_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_charred_brick",
+			"cavepatate:slope_charred_brick_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_charred_brick_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick",
+			"cavepatate:slope_stale_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_stale_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_stale_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick",
+			"cavepatate:slope_stale_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_stale_brick_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick",
+			"cavepatate:slope_stale_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_stale_brick_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick",
+			"cavepatate:slope_stale_brick_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_stale_brick_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone",
+			"cavepatate:slope_starchstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_starchstone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_starchstone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone",
+			"cavepatate:slope_starchstone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_starchstone_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone",
+			"cavepatate:slope_starchstone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_starchstone_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone",
+			"cavepatate:slope_starchstone_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_starchstone_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks",
+			"cavepatate:slope_tuber_planks_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuber_planks_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuber_planks_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks",
+			"cavepatate:slope_tuber_planks_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuber_planks_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks",
+			"cavepatate:slope_tuber_planks_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuber_planks_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks",
+			"cavepatate:slope_tuber_planks_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuber_planks_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick",
+			"cavepatate:slope_tuberstone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_brick_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick",
+			"cavepatate:slope_tuberstone_brick_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_brick_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick",
+			"cavepatate:slope_tuberstone_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_brick_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick",
+			"cavepatate:slope_tuberstone_brick_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_brick_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone",
+			"cavepatate:slope_tuberstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone",
+			"cavepatate:slope_tuberstone_inner_cut_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_inner_cut_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone",
+			"cavepatate:slope_tuberstone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_inner_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone",
+			"cavepatate:slope_tuberstone_outer_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:slope_tuberstone_outer_half_raised",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick",
+			"cavepatate:panel_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick",
+			"cavepatate:slab_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:baked_brick",
+			"5" : "cavepatate:baked_brick",
+			"6" : "cavepatate:baked_brick",
+			"7" : "cavepatate:baked_brick",
+			"8" : "cavepatate:baked_brick",
+			"9" : "cavepatate:baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:baked_brick",
+			"4" : "cavepatate:baked_brick",
+			"5" : "cavepatate:baked_brick",
+			"7" : "cavepatate:baked_brick",
+			"8" : "cavepatate:baked_brick",
+			"9" : "cavepatate:baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_baked_brick",
+			"3" : "cavepatate:panel_baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_baked_brick",
+			"4" : "cavepatate:panel_baked_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick",
+			"cavepatate:micro_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_baked_brick",
+			"cavepatate:slab_baked_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_baked_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_baked_brick_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick",
+			"cavepatate:panel_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick",
+			"cavepatate:slab_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:charred_brick",
+			"5" : "cavepatate:charred_brick",
+			"6" : "cavepatate:charred_brick",
+			"7" : "cavepatate:charred_brick",
+			"8" : "cavepatate:charred_brick",
+			"9" : "cavepatate:charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:charred_brick",
+			"4" : "cavepatate:charred_brick",
+			"5" : "cavepatate:charred_brick",
+			"7" : "cavepatate:charred_brick",
+			"8" : "cavepatate:charred_brick",
+			"9" : "cavepatate:charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_charred_brick",
+			"3" : "cavepatate:panel_charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_charred_brick",
+			"4" : "cavepatate:panel_charred_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick",
+			"cavepatate:micro_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_charred_brick",
+			"cavepatate:slab_charred_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_charred_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_charred_brick_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick",
+			"cavepatate:slab_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:stale_brick",
+			"5" : "cavepatate:stale_brick",
+			"6" : "cavepatate:stale_brick",
+			"7" : "cavepatate:stale_brick",
+			"8" : "cavepatate:stale_brick",
+			"9" : "cavepatate:stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:stale_brick",
+			"4" : "cavepatate:stale_brick",
+			"5" : "cavepatate:stale_brick",
+			"7" : "cavepatate:stale_brick",
+			"8" : "cavepatate:stale_brick",
+			"9" : "cavepatate:stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_stale_brick",
+			"3" : "cavepatate:panel_stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_stale_brick",
+			"4" : "cavepatate:panel_stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:slab_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_stale_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_stale_brick_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone",
+			"cavepatate:slab_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:starchstone",
+			"5" : "cavepatate:starchstone",
+			"6" : "cavepatate:starchstone",
+			"7" : "cavepatate:starchstone",
+			"8" : "cavepatate:starchstone",
+			"9" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:starchstone",
+			"4" : "cavepatate:starchstone",
+			"5" : "cavepatate:starchstone",
+			"7" : "cavepatate:starchstone",
+			"8" : "cavepatate:starchstone",
+			"9" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_starchstone",
+			"3" : "cavepatate:panel_starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_starchstone",
+			"4" : "cavepatate:panel_starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:slab_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_starchstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_starchstone_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:slab_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:tuber_planks",
+			"5" : "cavepatate:tuber_planks",
+			"6" : "cavepatate:tuber_planks",
+			"7" : "cavepatate:tuber_planks",
+			"8" : "cavepatate:tuber_planks",
+			"9" : "cavepatate:tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuber_planks",
+			"4" : "cavepatate:tuber_planks",
+			"5" : "cavepatate:tuber_planks",
+			"7" : "cavepatate:tuber_planks",
+			"8" : "cavepatate:tuber_planks",
+			"9" : "cavepatate:tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_tuber_planks",
+			"3" : "cavepatate:panel_tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_tuber_planks",
+			"4" : "cavepatate:panel_tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:slab_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuber_planks_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuber_planks_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone",
+			"cavepatate:slab_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:tuberstone",
+			"5" : "cavepatate:tuberstone",
+			"6" : "cavepatate:tuberstone",
+			"7" : "cavepatate:tuberstone",
+			"8" : "cavepatate:tuberstone",
+			"9" : "cavepatate:tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuberstone",
+			"4" : "cavepatate:tuberstone",
+			"5" : "cavepatate:tuberstone",
+			"7" : "cavepatate:tuberstone",
+			"8" : "cavepatate:tuberstone",
+			"9" : "cavepatate:tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_tuberstone",
+			"3" : "cavepatate:panel_tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_tuberstone",
+			"4" : "cavepatate:panel_tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:slab_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"3" : "cavepatate:tuberstone_brick",
+			"5" : "cavepatate:tuberstone_brick",
+			"6" : "cavepatate:tuberstone_brick",
+			"7" : "cavepatate:tuberstone_brick",
+			"8" : "cavepatate:tuberstone_brick",
+			"9" : "cavepatate:tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuberstone_brick",
+			"4" : "cavepatate:tuberstone_brick",
+			"5" : "cavepatate:tuberstone_brick",
+			"7" : "cavepatate:tuberstone_brick",
+			"8" : "cavepatate:tuberstone_brick",
+			"9" : "cavepatate:tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick 8",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"2" : "cavepatate:panel_tuberstone_brick",
+			"3" : "cavepatate:panel_tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:panel_tuberstone_brick",
+			"4" : "cavepatate:panel_tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_alt",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:slab_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_brick_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_inner",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:slab_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_outer",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:stair_tuberstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stair_tuberstone_right_half",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:blighted_potato",
+			"cavepatate:blighted_potato",
+			"farming:baked_potato",
+			"farming:baked_potato"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick",
+			"cavepatate:micro_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick",
+			"cavepatate:panel_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer",
+			"cavepatate:slope_stale_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_cut",
+			"cavepatate:slope_stale_brick_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer_cut_half",
+			"cavepatate:slope_stale_brick_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer_cut",
+			"cavepatate:slope_stale_brick_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer_half",
+			"cavepatate:slope_stale_brick_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_outer_half_raised",
+			"cavepatate:slope_stale_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick_half",
+			"cavepatate:slope_stale_brick_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_stale_brick",
+			"cavepatate:slope_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_15",
+			"cavepatate:slab_stale_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_14",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2",
+			"cavepatate:slab_stale_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_three_quarter",
+			"cavepatate:slab_stale_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick_quarter",
+			"cavepatate:slab_stale_brick_quarter",
+			"cavepatate:slab_stale_brick_quarter",
+			"cavepatate:slab_stale_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_stale_brick",
+			"cavepatate:slab_stale_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:stale_brick",
+			"5" : "cavepatate:stale_brick",
+			"6" : "cavepatate:stale_brick",
+			"7" : "cavepatate:stale_brick",
+			"8" : "cavepatate:stale_brick",
+			"9" : "cavepatate:stale_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:stale_brick_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_gratings",
+			"cavepatate:potato_gratings",
+			"cavepatate:potato_gratings",
+			"cavepatate:potato_gratings"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone",
+			"cavepatate:micro_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone",
+			"cavepatate:panel_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer",
+			"cavepatate:slope_starchstone_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_cut",
+			"cavepatate:slope_starchstone_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer_cut_half",
+			"cavepatate:slope_starchstone_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer_cut",
+			"cavepatate:slope_starchstone_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer_half",
+			"cavepatate:slope_starchstone_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_outer_half_raised",
+			"cavepatate:slope_starchstone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone_half",
+			"cavepatate:slope_starchstone_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_starchstone",
+			"cavepatate:slope_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_15",
+			"cavepatate:slab_starchstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_14",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2",
+			"cavepatate:slab_starchstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_three_quarter",
+			"cavepatate:slab_starchstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone_quarter",
+			"cavepatate:slab_starchstone_quarter",
+			"cavepatate:slab_starchstone_quarter",
+			"cavepatate:slab_starchstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_starchstone",
+			"cavepatate:slab_starchstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:starchstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:starchstone",
+			"5" : "cavepatate:starchstone",
+			"6" : "cavepatate:starchstone",
+			"7" : "cavepatate:starchstone",
+			"8" : "cavepatate:starchstone",
+			"9" : "cavepatate:starchstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:starchstone_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"default:copper_ingot",
+			"cavepatate:toxic_oil",
+			"default:copper_ingot",
+			"cavepatate:potato_block",
+			"cavepatate:potato_block",
+			"cavepatate:potato_block"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_battery_off",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_door",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_planks",
+			"group:stick",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"group:stick",
+			"cavepatate:tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_fence 4",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"group:stick",
+			"cavepatate:tuber_planks",
+			"group:stick",
+			"group:stick",
+			"cavepatate:tuber_planks",
+			"group:stick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_fence_gate_closed",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"1" : "cavepatate:tuber_planks",
+			"2" : "cavepatate:tuber_planks",
+			"5" : "cavepatate:tuber_planks",
+			"6" : "cavepatate:tuber_planks"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:tuber_fence_rail 16",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_stem",
+			"cavepatate:tuber_stem"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_pedicel 4",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_stem"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks 4",
+		"type" : "normal",
+		"width" : 1
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks",
+			"cavepatate:micro_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks",
+			"cavepatate:panel_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer",
+			"cavepatate:slope_tuber_planks_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_cut",
+			"cavepatate:slope_tuber_planks_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer_cut_half",
+			"cavepatate:slope_tuber_planks_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer_cut",
+			"cavepatate:slope_tuber_planks_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer_half",
+			"cavepatate:slope_tuber_planks_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_outer_half_raised",
+			"cavepatate:slope_tuber_planks_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks_half",
+			"cavepatate:slope_tuber_planks_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuber_planks",
+			"cavepatate:slope_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_15",
+			"cavepatate:slab_tuber_planks_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_14",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2",
+			"cavepatate:slab_tuber_planks_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_three_quarter",
+			"cavepatate:slab_tuber_planks_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks_quarter",
+			"cavepatate:slab_tuber_planks_quarter",
+			"cavepatate:slab_tuber_planks_quarter",
+			"cavepatate:slab_tuber_planks_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuber_planks",
+			"cavepatate:slab_tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_planks",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks",
+			"cavepatate:tuber_planks"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuber_trapdoor 2",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuberstone_rubble"
+		],
+		"method" : "cooking",
+		"output" : "cavepatate:tuberstone",
+		"time" : 3,
+		"type" : "cooking",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone",
+			"cavepatate:micro_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone",
+			"cavepatate:panel_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer",
+			"cavepatate:slope_tuberstone_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_cut",
+			"cavepatate:slope_tuberstone_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer_cut_half",
+			"cavepatate:slope_tuberstone_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer_cut",
+			"cavepatate:slope_tuberstone_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer_half",
+			"cavepatate:slope_tuberstone_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_outer_half_raised",
+			"cavepatate:slope_tuberstone_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_half",
+			"cavepatate:slope_tuberstone_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone",
+			"cavepatate:slope_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_15",
+			"cavepatate:slab_tuberstone_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_14",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2",
+			"cavepatate:slab_tuberstone_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_three_quarter",
+			"cavepatate:slab_tuberstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_quarter",
+			"cavepatate:slab_tuberstone_quarter",
+			"cavepatate:slab_tuberstone_quarter",
+			"cavepatate:slab_tuberstone_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone",
+			"cavepatate:slab_tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:tuberstone",
+			"cavepatate:tuberstone",
+			"cavepatate:tuberstone",
+			"cavepatate:tuberstone"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick 4",
+		"type" : "normal",
+		"width" : 2
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick",
+			"cavepatate:micro_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick",
+			"cavepatate:panel_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer",
+			"cavepatate:slope_tuberstone_brick_inner"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_cut",
+			"cavepatate:slope_tuberstone_brick_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer_cut_half",
+			"cavepatate:slope_tuberstone_brick_inner_cut_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer_cut",
+			"cavepatate:slope_tuberstone_brick_inner_cut"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer_half",
+			"cavepatate:slope_tuberstone_brick_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_outer_half_raised",
+			"cavepatate:slope_tuberstone_brick_inner_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick_half",
+			"cavepatate:slope_tuberstone_brick_half_raised"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slope_tuberstone_brick",
+			"cavepatate:slope_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_15",
+			"cavepatate:slab_tuberstone_brick_1"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_14",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2",
+			"cavepatate:slab_tuberstone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_three_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter",
+			"cavepatate:slab_tuberstone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:slab_tuberstone_brick",
+			"cavepatate:slab_tuberstone_brick"
+		],
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:tuberstone_brick",
+			"5" : "cavepatate:tuberstone_brick",
+			"6" : "cavepatate:tuberstone_brick",
+			"7" : "cavepatate:tuberstone_brick",
+			"8" : "cavepatate:tuberstone_brick",
+			"9" : "cavepatate:tuberstone_brick"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_brick_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:tuberstone_rubble",
+			"5" : "cavepatate:tuberstone_rubble",
+			"6" : "cavepatate:tuberstone_rubble",
+			"7" : "cavepatate:tuberstone_rubble",
+			"8" : "cavepatate:tuberstone_rubble",
+			"9" : "cavepatate:tuberstone_rubble"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_rubble_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		{
+			"4" : "cavepatate:tuberstone",
+			"5" : "cavepatate:tuberstone",
+			"6" : "cavepatate:tuberstone",
+			"7" : "cavepatate:tuberstone",
+			"8" : "cavepatate:tuberstone",
+			"9" : "cavepatate:tuberstone"
+		},
+		"method" : "normal",
+		"output" : "cavepatate:tuberstone_wall 6",
+		"type" : "normal",
+		"width" : 3
+	},
+	{
+		"items" : 
+		[
 			"default:book",
 			"default:coal_lump"
 		],
@@ -43,17 +6329,6 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_bone_outer_half",
-			"paleocave:slope_bone_inner_half_raised"
-		],
-		"method" : "normal",
-		"output" : "everness:bone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"paleocave:slope_bone_outer",
 			"paleocave:slope_bone_inner"
 		],
@@ -65,8 +6340,19 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_bone_outer_half_raised",
-			"paleocave:slope_bone_inner_half"
+			"paleocave:slope_bone_cut",
+			"paleocave:slope_bone_cut"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_cut_half",
+			"paleocave:slope_bone_inner_cut_half_raised"
 		],
 		"method" : "normal",
 		"output" : "everness:bone",
@@ -87,8 +6373,19 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_bone_cut",
-			"paleocave:slope_bone_cut"
+			"paleocave:slope_bone_outer_half",
+			"paleocave:slope_bone_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_bone_outer_half_raised",
+			"paleocave:slope_bone_inner_half"
 		],
 		"method" : "normal",
 		"output" : "everness:bone",
@@ -122,43 +6419,8 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_bone_outer_cut_half",
-			"paleocave:slope_bone_inner_cut_half_raised"
-		],
-		"method" : "normal",
-		"output" : "everness:bone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"paleocave:slope_bone",
 			"paleocave:slope_bone"
-		],
-		"method" : "normal",
-		"output" : "everness:bone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"paleocave:slab_bone_three_quarter",
-			"paleocave:slab_bone_quarter"
-		],
-		"method" : "normal",
-		"output" : "everness:bone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"paleocave:slab_bone_quarter",
-			"paleocave:slab_bone_quarter",
-			"paleocave:slab_bone_quarter",
-			"paleocave:slab_bone_quarter"
 		],
 		"method" : "normal",
 		"output" : "everness:bone",
@@ -207,6 +6469,30 @@
 	{
 		"items" : 
 		[
+			"paleocave:slab_bone_three_quarter",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter",
+			"paleocave:slab_bone_quarter"
+		],
+		"method" : "normal",
+		"output" : "everness:bone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
 			"paleocave:slab_bone",
 			"paleocave:slab_bone"
 		],
@@ -214,6 +6500,16 @@
 		"output" : "everness:bone",
 		"type" : "normal",
 		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"cavepatate:potato_block"
+		],
+		"method" : "normal",
+		"output" : "farming:potato 9",
+		"type" : "normal",
+		"width" : 1
 	},
 	{
 		"items" : 
@@ -349,17 +6645,6 @@
 	{
 		"items" : 
 		[
-			"friandises:slope_frosting_vanilla_outer_half",
-			"friandises:slope_frosting_vanilla_inner_half_raised"
-		],
-		"method" : "normal",
-		"output" : "friandises:frosting_vanilla",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"friandises:slope_frosting_vanilla_outer",
 			"friandises:slope_frosting_vanilla_inner"
 		],
@@ -371,8 +6656,19 @@
 	{
 		"items" : 
 		[
-			"friandises:slope_frosting_vanilla_outer_half_raised",
-			"friandises:slope_frosting_vanilla_inner_half"
+			"friandises:slope_frosting_vanilla_cut",
+			"friandises:slope_frosting_vanilla_cut"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_cut_half",
+			"friandises:slope_frosting_vanilla_inner_cut_half_raised"
 		],
 		"method" : "normal",
 		"output" : "friandises:frosting_vanilla",
@@ -393,8 +6689,19 @@
 	{
 		"items" : 
 		[
-			"friandises:slope_frosting_vanilla_cut",
-			"friandises:slope_frosting_vanilla_cut"
+			"friandises:slope_frosting_vanilla_outer_half",
+			"friandises:slope_frosting_vanilla_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slope_frosting_vanilla_outer_half_raised",
+			"friandises:slope_frosting_vanilla_inner_half"
 		],
 		"method" : "normal",
 		"output" : "friandises:frosting_vanilla",
@@ -428,43 +6735,8 @@
 	{
 		"items" : 
 		[
-			"friandises:slope_frosting_vanilla_outer_cut_half",
-			"friandises:slope_frosting_vanilla_inner_cut_half_raised"
-		],
-		"method" : "normal",
-		"output" : "friandises:frosting_vanilla",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"friandises:slope_frosting_vanilla",
 			"friandises:slope_frosting_vanilla"
-		],
-		"method" : "normal",
-		"output" : "friandises:frosting_vanilla",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"friandises:slab_frosting_vanilla_three_quarter",
-			"friandises:slab_frosting_vanilla_quarter"
-		],
-		"method" : "normal",
-		"output" : "friandises:frosting_vanilla",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"friandises:slab_frosting_vanilla_quarter",
-			"friandises:slab_frosting_vanilla_quarter",
-			"friandises:slab_frosting_vanilla_quarter",
-			"friandises:slab_frosting_vanilla_quarter"
 		],
 		"method" : "normal",
 		"output" : "friandises:frosting_vanilla",
@@ -504,6 +6776,30 @@
 			"friandises:slab_frosting_vanilla_2",
 			"friandises:slab_frosting_vanilla_2",
 			"friandises:slab_frosting_vanilla_2"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_three_quarter",
+			"friandises:slab_frosting_vanilla_quarter"
+		],
+		"method" : "normal",
+		"output" : "friandises:frosting_vanilla",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter",
+			"friandises:slab_frosting_vanilla_quarter"
 		],
 		"method" : "normal",
 		"output" : "friandises:frosting_vanilla",
@@ -1347,17 +7643,6 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_outer_half",
-			"paleocave:slope_limestone_inner_half_raised"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"paleocave:slope_limestone_outer",
 			"paleocave:slope_limestone_inner"
 		],
@@ -1369,8 +7654,19 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_outer_half_raised",
-			"paleocave:slope_limestone_inner_half"
+			"paleocave:slope_limestone_cut",
+			"paleocave:slope_limestone_cut"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_cut_half",
+			"paleocave:slope_limestone_inner_cut_half_raised"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone",
@@ -1391,8 +7687,19 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_cut",
-			"paleocave:slope_limestone_cut"
+			"paleocave:slope_limestone_outer_half",
+			"paleocave:slope_limestone_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_outer_half_raised",
+			"paleocave:slope_limestone_inner_half"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone",
@@ -1426,43 +7733,8 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_outer_cut_half",
-			"paleocave:slope_limestone_inner_cut_half_raised"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"paleocave:slope_limestone",
 			"paleocave:slope_limestone"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"paleocave:slab_limestone_three_quarter",
-			"paleocave:slab_limestone_quarter"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"paleocave:slab_limestone_quarter",
-			"paleocave:slab_limestone_quarter",
-			"paleocave:slab_limestone_quarter",
-			"paleocave:slab_limestone_quarter"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone",
@@ -1502,6 +7774,30 @@
 			"paleocave:slab_limestone_2",
 			"paleocave:slab_limestone_2",
 			"paleocave:slab_limestone_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_three_quarter",
+			"paleocave:slab_limestone_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter",
+			"paleocave:slab_limestone_quarter"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone",
@@ -1565,17 +7861,6 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_brick_outer_half",
-			"paleocave:slope_limestone_brick_inner_half_raised"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone_brick",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"paleocave:slope_limestone_brick_outer",
 			"paleocave:slope_limestone_brick_inner"
 		],
@@ -1587,8 +7872,19 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_brick_outer_half_raised",
-			"paleocave:slope_limestone_brick_inner_half"
+			"paleocave:slope_limestone_brick_cut",
+			"paleocave:slope_limestone_brick_cut"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_cut_half",
+			"paleocave:slope_limestone_brick_inner_cut_half_raised"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone_brick",
@@ -1609,8 +7905,19 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_brick_cut",
-			"paleocave:slope_limestone_brick_cut"
+			"paleocave:slope_limestone_brick_outer_half",
+			"paleocave:slope_limestone_brick_inner_half_raised"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slope_limestone_brick_outer_half_raised",
+			"paleocave:slope_limestone_brick_inner_half"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone_brick",
@@ -1644,43 +7951,8 @@
 	{
 		"items" : 
 		[
-			"paleocave:slope_limestone_brick_outer_cut_half",
-			"paleocave:slope_limestone_brick_inner_cut_half_raised"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone_brick",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
 			"paleocave:slope_limestone_brick",
 			"paleocave:slope_limestone_brick"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone_brick",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"paleocave:slab_limestone_brick_three_quarter",
-			"paleocave:slab_limestone_brick_quarter"
-		],
-		"method" : "normal",
-		"output" : "paleocave:limestone_brick",
-		"type" : "normal",
-		"width" : 0
-	},
-	{
-		"items" : 
-		[
-			"paleocave:slab_limestone_brick_quarter",
-			"paleocave:slab_limestone_brick_quarter",
-			"paleocave:slab_limestone_brick_quarter",
-			"paleocave:slab_limestone_brick_quarter"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone_brick",
@@ -1720,6 +7992,30 @@
 			"paleocave:slab_limestone_brick_2",
 			"paleocave:slab_limestone_brick_2",
 			"paleocave:slab_limestone_brick_2"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_three_quarter",
+			"paleocave:slab_limestone_brick_quarter"
+		],
+		"method" : "normal",
+		"output" : "paleocave:limestone_brick",
+		"type" : "normal",
+		"width" : 0
+	},
+	{
+		"items" : 
+		[
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter",
+			"paleocave:slab_limestone_brick_quarter"
 		],
 		"method" : "normal",
 		"output" : "paleocave:limestone_brick",

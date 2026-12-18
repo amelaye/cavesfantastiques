@@ -1,17 +1,25 @@
 {
 	"abm" : 9,
-	"combustibles" : 7,
-	"cuisson" : 6,
-	"lbm" : 4,
+	"combustibles" : 13,
+	"cuisson" : 12,
+	"lbm" : 10,
 	"mods" : 
 	[
 		"cavesfantastiques",
 		"friandises",
 		"paleocave",
+		"cavepatate",
 		"paleotest"
 	],
 	"par_mod" : 
 	{
+		"cavepatate" : 
+		{
+			"entites" : 11,
+			"noeuds" : 439,
+			"objets" : 19,
+			"outils" : 1
+		},
 		"cavesfantastiques" : 
 		{
 			"entites" : 0,
@@ -41,5 +49,5 @@
 			"outils" : 1
 		}
 	},
-	"recettes" : 314
+	"recettes" : 837
 }

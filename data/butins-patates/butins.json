@@ -1,0 +1,157 @@
+{
+	"caves_patates" : 
+	{
+		"commun" : 
+		{
+			"coffres" : 500,
+			"objets" : 
+			[
+				{
+					"max" : 8,
+					"min" : 2,
+					"moyenne" : 5.0999999999999996,
+					"name" : "farming:potato",
+					"nom_fr" : "Pomme de terre",
+					"presence" : 89.599999999999994
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 2.5,
+					"name" : "farming:baked_potato",
+					"nom_fr" : "Pomme de terre cuite",
+					"presence" : 60.600000000000001
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 2.6000000000000001,
+					"name" : "cavepatate:toxic_sap",
+					"nom_fr" : "S\u00e8ve toxique",
+					"presence" : 40.600000000000001
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.1000000000000001,
+					"name" : "cavepatate:glow_sprout",
+					"nom_fr" : "Germe luisant",
+					"presence" : 35.399999999999999
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 4,
+					"name" : "cavepatate:tuber_planks",
+					"nom_fr" : "Planches de tubercule",
+					"presence" : 31.199999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "farming:samosa",
+					"nom_fr" : "Samosa",
+					"presence" : 25.199999999999999
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "cavepatate:potato_block",
+					"nom_fr" : "Bloc de patates",
+					"presence" : 23
+				},
+				{
+					"max" : 1,
+					"min" : 1,
+					"moyenne" : 1,
+					"name" : "farming:potato_omelet",
+					"nom_fr" : "Potato omelette",
+					"presence" : 14
+				}
+			],
+			"piles_moyennes" : 3.2000000000000002
+		},
+		"riche" : 
+		{
+			"coffres" : 500,
+			"objets" : 
+			[
+				{
+					"max" : 12,
+					"min" : 4,
+					"moyenne" : 8,
+					"name" : "farming:potato",
+					"nom_fr" : "Pomme de terre",
+					"presence" : 100
+				},
+				{
+					"max" : 6,
+					"min" : 2,
+					"moyenne" : 4,
+					"name" : "farming:baked_potato",
+					"nom_fr" : "Pomme de terre cuite",
+					"presence" : 81.200000000000003
+				},
+				{
+					"max" : 8,
+					"min" : 3,
+					"moyenne" : 5.5999999999999996,
+					"name" : "cavepatate:toxic_sap",
+					"nom_fr" : "S\u00e8ve toxique",
+					"presence" : 70.400000000000006
+				},
+				{
+					"max" : 5,
+					"min" : 2,
+					"moyenne" : 3.3999999999999999,
+					"name" : "cavepatate:glow_sprout",
+					"nom_fr" : "Germe luisant",
+					"presence" : 57
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2.1000000000000001,
+					"name" : "farming:samosa",
+					"nom_fr" : "Samosa",
+					"presence" : 42
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.5,
+					"name" : "farming:spanish_potatoes",
+					"nom_fr" : "Patates saut\u00e9es \u00e0 l'Espagnole",
+					"presence" : 39.600000000000001
+				},
+				{
+					"max" : 2,
+					"min" : 1,
+					"moyenne" : 1.6000000000000001,
+					"name" : "farming:potato_salad",
+					"nom_fr" : "Salade de pomme de terre et concombre",
+					"presence" : 32
+				},
+				{
+					"max" : 3,
+					"min" : 1,
+					"moyenne" : 2,
+					"name" : "default:gold_ingot",
+					"nom_fr" : "Lingot d'or",
+					"presence" : 23.399999999999999
+				},
+				{
+					"max" : 4,
+					"min" : 1,
+					"moyenne" : 2.5,
+					"name" : "default:mese_crystal_fragment",
+					"nom_fr" : "Fragment de cristal de Mese",
+					"presence" : 21.199999999999999
+				}
+			],
+			"piles_moyennes" : 4.7000000000000002
+		}
+	}
+}

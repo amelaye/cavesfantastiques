@@ -7,7 +7,7 @@
 
 Usage :
   python3 .claude/outils/photo.py coupe data/cavite/coupe_z.json guide/images/caves-friandises-coupe.png
-          [--echelle 3] [--recadrer] [--air "#d8e8cf"]
+          [--echelle 3] [--recadrer] [--air "#d8e8cf"] [--pleine-lumiere 13]
   python3 .claude/outils/photo.py carte data/cavite/carte.json guide/images/caves-friandises-plan.png
           [--echelle 2]
 --recadrer retire les rangées et colonnes de roche pleine au bord (la cave remplit alors l'image).
@@ -111,7 +111,7 @@ def cmd_coupe(args):
             if empty:
                 # les lumières invisibles (airlike) comptent comme de l'air bien éclairé
                 lv = light[yy][xx] if light and names[rows[yy][xx]] == "air" else 14
-                t = min(1, lv / 13)
+                t = min(1, lv / args.pleine_lumiere)
                 base = tuple(round(PAPER_DARK[c] + (air[c] - PAPER_DARK[c]) * t) for c in range(3))
             for j in range(k):
                 for i in range(k):
@@ -187,6 +187,9 @@ def main():
     c.add_argument("--echelle", type=int, default=3)
     c.add_argument("--recadrer", action="store_true")
     c.add_argument("--air", default="#f6eedc", help="couleur de l'air éclairé (ex. #d8e8cf : brume verte)")
+    c.add_argument("--pleine-lumiere", dest="pleine_lumiere", type=int, default=13,
+                   help="niveau de lumière rendu comme l'air le plus clair (Caves patates : 12, leur lumière "
+                        "invisible en grille laisse l'air à 12 ou 13)")
     c.set_defaults(func=cmd_coupe)
     m = sub.add_parser("carte")
     m.add_argument("json")

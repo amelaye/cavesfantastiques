@@ -1,0 +1,12 @@
+{
+	"args" : 
+	{
+		"duree" : "20",
+		"mods" : "cavepatate",
+		"sortie" : "creatures-patates"
+	},
+	"duree_s" : 41.600000000000001,
+	"message" : "5 cr\u00e9atures simul\u00e9es 20 s",
+	"ok" : true,
+	"scenario" : "creatures"
+}

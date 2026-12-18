@@ -3,6 +3,8 @@
 -- les quantités trouvées.
 --   Caves friandises : friandises.stock_chest(inv, "loot" | "treasure") — maisons et tours / château.
 --   Paléocaves : paleocave.structures.fill_chests(positions) — coffres des ruines, posés en plein ciel.
+--   Caves patates : cavepatate.fill_loot(pos) — marqueurs cavepatate:loot (silos, galeries, chaumières) et
+--   cavepatate:loot_rich (arène, église), posés en plein ciel puis changés en coffres garnis par le mod.
 -- Arguments : n=500 (coffres par sorte)
 -- Résultat : butins.json  { cave = { sorte = { coffres, piles_moyennes, objets = [ {name, nom_fr,
 --            presence (% des coffres), min, max, moyenne (quand présent)} ] } } }
@@ -74,18 +76,46 @@ sim.start(function()
 		sim.write_json("butins", out)
 		sim.done(true, ("%d coffres par sorte"):format(n))
 	end
-	if not (paleocave and paleocave.structures and paleocave.structures.fill_chests) then
-		return report()
-	end
-	-- coffres des ruines : posés sur une grille en plein ciel (la graine du butin dépend de la position)
+	-- coffres posés sur une grille en plein ciel (la graine du butin dépend de la position)
 	local side = math.ceil(math.sqrt(n))
-	local p1, p2 = {x = 0, y = 1200, z = 0}, {x = 2 * side, y = 1200, z = 2 * side}
-	sim.emerge(p1, p2, function()
+	local function grid(y)
 		local list = {}
 		for i = 0, n - 1 do
-			local pos = {x = 2 * (i % side), y = 1200, z = 2 * math.floor(i / side)}
+			list[#list + 1] = {x = 2 * (i % side), y = y, z = 2 * math.floor(i / side)}
+		end
+		return list
+	end
+	-- Caves patates : le marqueur de chaque sorte, remplacé par un coffre garni par le mod
+	local function potato_chests()
+		if not (rawget(_G, "cavepatate") and cavepatate.fill_loot) then
+			return report()
+		end
+		local p1, p2 = {x = 0, y = 1210, z = 0}, {x = 2 * side, y = 1220, z = 2 * side}
+		sim.emerge(p1, p2, function()
+			out.caves_patates = {}
+			for _, kind in ipairs({{"commun", "cavepatate:loot", 1210}, {"riche", "cavepatate:loot_rich", 1220}}) do
+				local r = new_results()
+				for _, pos in ipairs(grid(kind[3])) do
+					core.set_node(pos, {name = kind[2]})
+					cavepatate.fill_loot(pos)
+					tally(r, core.get_meta(pos):get_inventory())
+				end
+				out.caves_patates[kind[1]] = finish(r)
+				sim.log("Caves patates, coffres « %s » : %d piles en moyenne, %d objets différents", kind[1],
+					out.caves_patates[kind[1]].piles_moyennes, #out.caves_patates[kind[1]].objets)
+			end
+			report()
+		end)
+	end
+	if not (paleocave and paleocave.structures and paleocave.structures.fill_chests) then
+		return potato_chests()
+	end
+	-- coffres des ruines des Paléocaves
+	local p1, p2 = {x = 0, y = 1200, z = 0}, {x = 2 * side, y = 1200, z = 2 * side}
+	sim.emerge(p1, p2, function()
+		local list = grid(1200)
+		for _, pos in ipairs(list) do
 			core.set_node(pos, {name = "default:chest"})
-			list[#list + 1] = pos
 		end
 		paleocave.structures.fill_chests(list)
 		local r = new_results()
@@ -95,6 +125,6 @@ sim.start(function()
 		out.paleocaves = {ruines = finish(r)}
 		sim.log("Paléocaves, coffres des ruines : %d piles en moyenne, %d objets différents",
 			out.paleocaves.ruines.piles_moyennes, #out.paleocaves.ruines.objets)
-		report()
+		potato_chests()
 	end)
 end)

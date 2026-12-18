@@ -1,0 +1,456 @@
+{
+	"comptes" : 
+	[
+		{
+			"n" : 18432713,
+			"name" : "default:stone"
+		},
+		{
+			"n" : 7893880,
+			"name" : "air"
+		},
+		{
+			"n" : 3748129,
+			"name" : "cavepatate:tuberstone"
+		},
+		{
+			"n" : 1251156,
+			"name" : "cavepatate:starchstone"
+		},
+		{
+			"n" : 516590,
+			"name" : "cavepatate:tuberstone_blighted"
+		},
+		{
+			"n" : 367451,
+			"name" : "default:silver_sand"
+		},
+		{
+			"n" : 366461,
+			"name" : "cavepatate:cave_light"
+		},
+		{
+			"n" : 358533,
+			"name" : "default:gravel"
+		},
+		{
+			"n" : 337510,
+			"name" : "default:stone_with_coal"
+		},
+		{
+			"n" : 310854,
+			"name" : "default:stone_with_iron"
+		},
+		{
+			"n" : 130539,
+			"name" : "default:stone_with_copper"
+		},
+		{
+			"n" : 121073,
+			"name" : "everness:quartz_ore"
+		},
+		{
+			"n" : 106531,
+			"name" : "cavepatate:tuber_soil"
+		},
+		{
+			"n" : 95040,
+			"name" : "default:stone_with_tin"
+		},
+		{
+			"n" : 84679,
+			"name" : "cavepatate:tuberstone_with_coal"
+		},
+		{
+			"n" : 81219,
+			"name" : "cavepatate:tuberstone_with_iron"
+		},
+		{
+			"n" : 54785,
+			"name" : "cavepatate:potato_block"
+		},
+		{
+			"n" : 46955,
+			"name" : "default:water_source"
+		},
+		{
+			"n" : 46211,
+			"name" : "everness:crystal_moss_block"
+		},
+		{
+			"n" : 45898,
+			"name" : "everness:stone_with_pyrite"
+		},
+		{
+			"n" : 42202,
+			"name" : "default:stone_with_gold"
+		},
+		{
+			"n" : 33406,
+			"name" : "cavepatate:tuberstone_with_copper"
+		},
+		{
+			"n" : 33352,
+			"name" : "default:stone_with_mese"
+		},
+		{
+			"n" : 32897,
+			"name" : "cavepatate:frying_oil_source"
+		},
+		{
+			"n" : 27090,
+			"name" : "everness:crystal_cave_dirt_with_moss"
+		},
+		{
+			"n" : 24879,
+			"name" : "paleotest:fossil_block"
+		},
+		{
+			"n" : 24377,
+			"name" : "cavepatate:tuberstone_with_tin"
+		},
+		{
+			"n" : 22637,
+			"name" : "cavepatate:potato_gratings"
+		},
+		{
+			"n" : 22346,
+			"name" : "everness:crystal_cobble"
+		},
+		{
+			"n" : 21803,
+			"name" : "default:stone_with_diamond"
+		},
+		{
+			"n" : 15412,
+			"name" : "cavepatate:tuberstone_with_sap"
+		},
+		{
+			"n" : 15019,
+			"name" : "cavepatate:tuberstone_with_blight"
+		},
+		{
+			"n" : 14612,
+			"name" : "cavepatate:peel_turf"
+		},
+		{
+			"n" : 13089,
+			"name" : "default:cobble"
+		},
+		{
+			"n" : 12235,
+			"name" : "everness:crystal_mossy_cobble"
+		},
+		{
+			"n" : 11043,
+			"name" : "cavepatate:tuberstone_with_gold"
+		},
+		{
+			"n" : 10429,
+			"name" : "default:mossycobble"
+		},
+		{
+			"n" : 9069,
+			"name" : "default:water_flowing"
+		},
+		{
+			"n" : 8519,
+			"name" : "cavepatate:tuberstone_with_mese"
+		},
+		{
+			"n" : 7339,
+			"name" : "cavepatate:hanging_root"
+		},
+		{
+			"n" : 6158,
+			"name" : "default:lava_source"
+		},
+		{
+			"n" : 5858,
+			"name" : "cavepatate:blighted_peel_turf"
+		},
+		{
+			"n" : 5544,
+			"name" : "cavepatate:tuberstone_with_diamond"
+		},
+		{
+			"n" : 5233,
+			"name" : "default:lava_flowing"
+		},
+		{
+			"n" : 3170,
+			"name" : "everness:twisted_crystal_grass"
+		},
+		{
+			"n" : 2612,
+			"name" : "cavepatate:baked_brick"
+		},
+		{
+			"n" : 1923,
+			"name" : "cavepatate:tuber_path"
+		},
+		{
+			"n" : 1652,
+			"name" : "cavepatate:peel_carpet"
+		},
+		{
+			"n" : 1634,
+			"name" : "cavepatate:potato_flesh"
+		},
+		{
+			"n" : 1418,
+			"name" : "cavepatate:blighted_potato_block"
+		},
+		{
+			"n" : 1406,
+			"name" : "cavepatate:tuberstone_brick"
+		},
+		{
+			"n" : 1194,
+			"name" : "default:mese"
+		},
+		{
+			"n" : 1191,
+			"name" : "cavepatate:slope_charred_brick"
+		},
+		{
+			"n" : 1057,
+			"name" : "cavepatate:tuber_planks"
+		},
+		{
+			"n" : 901,
+			"name" : "everness:crystal_orange"
+		},
+		{
+			"n" : 821,
+			"name" : "cavepatate:charred_brick"
+		},
+		{
+			"n" : 783,
+			"name" : "cavepatate:tuber_spike"
+		},
+		{
+			"n" : 728,
+			"name" : "everness:crystal_block_orange"
+		},
+		{
+			"n" : 564,
+			"name" : "cavepatate:tuber_flower"
+		},
+		{
+			"n" : 525,
+			"name" : "cavepatate:slope_tuber_planks"
+		},
+		{
+			"n" : 524,
+			"name" : "farming:potato_4"
+		},
+		{
+			"n" : 500,
+			"name" : "everness:crystal_cyan"
+		},
+		{
+			"n" : 485,
+			"name" : "cavepatate:glow_sprout"
+		},
+		{
+			"n" : 447,
+			"name" : "cavepatate:stale_brick"
+		},
+		{
+			"n" : 430,
+			"name" : "everness:twisted_crystal_spire"
+		},
+		{
+			"n" : 414,
+			"name" : "cavepatate:peel_block"
+		},
+		{
+			"n" : 395,
+			"name" : "cavepatate:tuber_leaves"
+		},
+		{
+			"n" : 366,
+			"name" : "everness:crystal_block_cyan"
+		},
+		{
+			"n" : 342,
+			"name" : "cavepatate:tuber_stem"
+		},
+		{
+			"n" : 340,
+			"name" : "everness:stair_crystal_cobble"
+		},
+		{
+			"n" : 246,
+			"name" : "everness:crystal_purple"
+		},
+		{
+			"n" : 235,
+			"name" : "moreblocks:stair_cobble"
+		},
+		{
+			"n" : 216,
+			"name" : "cavepatate:slope_stale_brick"
+		},
+		{
+			"n" : 186,
+			"name" : "default:glass"
+		},
+		{
+			"n" : 162,
+			"name" : "everness:volcanic_rock"
+		},
+		{
+			"n" : 145,
+			"name" : "everness:crystal_block_purple"
+		},
+		{
+			"n" : 128,
+			"name" : "cavepatate:tuber_farmland_wet"
+		},
+		{
+			"n" : 127,
+			"name" : "cavepatate:tuber_fence"
+		},
+		{
+			"n" : 121,
+			"name" : "everness:golden_vine_1"
+		},
+		{
+			"n" : 110,
+			"name" : "everness:twisted_vine_2"
+		},
+		{
+			"n" : 104,
+			"name" : "everness:twisted_vine_1"
+		},
+		{
+			"n" : 98,
+			"name" : "everness:golden_vine_2"
+		},
+		{
+			"n" : 96,
+			"name" : "cavepatate:stair_tuber_planks"
+		},
+		{
+			"n" : 95,
+			"name" : "cavepatate:slab_charred_brick"
+		},
+		{
+			"n" : 75,
+			"name" : "cavepatate:slab_tuber_planks"
+		},
+		{
+			"n" : 73,
+			"name" : "everness:gravel"
+		},
+		{
+			"n" : 55,
+			"name" : "cavepatate:blighted_mash"
+		},
+		{
+			"n" : 50,
+			"name" : "cavepatate:strong_root"
+		},
+		{
+			"n" : 48,
+			"name" : "cavepatate:stair_tuberstone_brick"
+		},
+		{
+			"n" : 36,
+			"name" : "cavepatate:slope_charred_brick_outer"
+		},
+		{
+			"n" : 35,
+			"name" : "default:chest"
+		},
+		{
+			"n" : 33,
+			"name" : "farming:potato_3"
+		},
+		{
+			"n" : 33,
+			"name" : "cavepatate:blighted_potato_block_compressed"
+		},
+		{
+			"n" : 30,
+			"name" : "default:dry_shrub"
+		},
+		{
+			"n" : 28,
+			"name" : "cavepatate:tuber_fruit"
+		},
+		{
+			"n" : 26,
+			"name" : "cavepatate:peel_block_green"
+		},
+		{
+			"n" : 25,
+			"name" : "cavepatate:mighty_potato"
+		},
+		{
+			"n" : 24,
+			"name" : "cavepatate:slab_stale_brick"
+		},
+		{
+			"n" : 23,
+			"name" : "cavepatate:field_light"
+		},
+		{
+			"n" : 18,
+			"name" : "doors:hidden"
+		},
+		{
+			"n" : 15,
+			"name" : "cavepatate:tuber_door_a"
+		},
+		{
+			"n" : 13,
+			"name" : "cavepatate:pedestal"
+		},
+		{
+			"n" : 12,
+			"name" : "cavepatate:fun_fry_spawn"
+		},
+		{
+			"n" : 8,
+			"name" : "cavepatate:fryer"
+		},
+		{
+			"n" : 5,
+			"name" : "cavepatate:tuber_fence_gate_closed"
+		},
+		{
+			"n" : 4,
+			"name" : "cavepatate:patatastrophe_spawn"
+		},
+		{
+			"n" : 4,
+			"name" : "cavepatate:potato_slicer"
+		},
+		{
+			"n" : 3,
+			"name" : "cavepatate:germinator_spawn"
+		},
+		{
+			"n" : 3,
+			"name" : "cavepatate:tuber_door_b"
+		}
+	],
+	"zones" : 
+	[
+		[
+			{
+				"x" : 906,
+				"y" : -3372,
+				"z" : 2358
+			},
+			{
+				"x" : 1234,
+				"y" : -3150,
+				"z" : 2832
+			}
+		]
+	]
+}

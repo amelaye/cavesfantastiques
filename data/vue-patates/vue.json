@@ -1,0 +1,1123 @@
+{
+	"creatures" : 
+	[
+		{
+			"collisionbox" : 
+			[
+				-0.40000000000000002,
+				0,
+				-0.40000000000000002,
+				0.40000000000000002,
+				0.75,
+				0.40000000000000002
+			],
+			"mesh" : "cavepatate_germinator.b3d",
+			"name" : "cavepatate:germinator",
+			"pos" : 
+			{
+				"x" : 994,
+				"y" : -3299.4899999999998,
+				"z" : 2706
+			},
+			"texture" : "cavepatate_germinator.png^cavepatate_germinator_sprouts.png",
+			"visual_size" : 
+			{
+				"x" : 0.80000000000000004,
+				"y" : 0.80000000000000004
+			},
+			"yaw" : 5.5499999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.40000000000000002,
+				0,
+				-0.40000000000000002,
+				0.40000000000000002,
+				0.75,
+				0.40000000000000002
+			],
+			"mesh" : "cavepatate_germinator.b3d",
+			"name" : "cavepatate:germinator",
+			"pos" : 
+			{
+				"x" : 1076,
+				"y" : -3295.4899999999998,
+				"z" : 2577
+			},
+			"texture" : "cavepatate_germinator.png^cavepatate_germinator_sprouts.png",
+			"visual_size" : 
+			{
+				"x" : 0.80000000000000004,
+				"y" : 0.80000000000000004
+			},
+			"yaw" : 4.46
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.40000000000000002,
+				0,
+				-0.40000000000000002,
+				0.40000000000000002,
+				0.75,
+				0.40000000000000002
+			],
+			"mesh" : "cavepatate_germinator.b3d",
+			"name" : "cavepatate:germinator",
+			"pos" : 
+			{
+				"x" : 1164,
+				"y" : -3297.4899999999998,
+				"z" : 2646
+			},
+			"texture" : "cavepatate_germinator.png^cavepatate_germinator_sprouts.png",
+			"visual_size" : 
+			{
+				"x" : 0.80000000000000004,
+				"y" : 0.80000000000000004
+			},
+			"yaw" : 0.28000000000000003
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1049,
+				"y" : -3299.4899999999998,
+				"z" : 2479
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.4699999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1047,
+				"y" : -3299.4899999999998,
+				"z" : 2479
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.3799999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1048,
+				"y" : -3299.4899999999998,
+				"z" : 2478
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.0800000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1063,
+				"y" : -3300.4899999999998,
+				"z" : 2472
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.2599999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1061,
+				"y" : -3300.4899999999998,
+				"z" : 2472
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.28000000000000003
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1062,
+				"y" : -3300.4899999999998,
+				"z" : 2471
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.6100000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1038,
+				"y" : -3299.4899999999998,
+				"z" : 2487
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.6899999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1038,
+				"y" : -3299.4899999999998,
+				"z" : 2489
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.17999999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1038,
+				"y" : -3299.4899999999998,
+				"z" : 2488
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.4800000000000004
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1049,
+				"y" : -3299.4899999999998,
+				"z" : 2497
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.03
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1047,
+				"y" : -3299.4899999999998,
+				"z" : 2497
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.5700000000000003
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1115,
+				"y" : -3300.4899999999998,
+				"z" : 2552
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.26000000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1113,
+				"y" : -3300.4899999999998,
+				"z" : 2552
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.4199999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1119,
+				"y" : -3299.4899999999998,
+				"z" : 2569
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 6.1500000000000004
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1119,
+				"y" : -3299.4899999999998,
+				"z" : 2567
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.2999999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1137,
+				"y" : -3299.4899999999998,
+				"z" : 2567
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.0700000000000003
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1138,
+				"y" : -3299.4899999999998,
+				"z" : 2569
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.1000000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1129,
+				"y" : -3299.4899999999998,
+				"z" : 2578
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.6799999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1127,
+				"y" : -3299.4899999999998,
+				"z" : 2578
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.48
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1129,
+				"y" : -3299.4899999999998,
+				"z" : 2577
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.9400000000000004
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1127,
+				"y" : -3299.4899999999998,
+				"z" : 2639
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.52
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1128,
+				"y" : -3299.4899999999998,
+				"z" : 2638
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.39000000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1118,
+				"y" : -3299.4899999999998,
+				"z" : 2647
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.9900000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1118,
+				"y" : -3299.4899999999998,
+				"z" : 2649
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.7000000000000002
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1118,
+				"y" : -3299.4899999999998,
+				"z" : 2648
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 4.46
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1127,
+				"y" : -3299.4899999999998,
+				"z" : 2657
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 6
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1128,
+				"y" : -3299.4899999999998,
+				"z" : 2658
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1.3700000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1129,
+				"y" : -3299.4899999999998,
+				"z" : 2658
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 1
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1145,
+				"y" : -3298.4899999999998,
+				"z" : 2662
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.8399999999999999
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1144,
+				"y" : -3298.4899999999998,
+				"z" : 2663
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.0299999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.25,
+				0,
+				-0.25,
+				0.25,
+				1.1000000000000001,
+				0.25
+			],
+			"mesh" : "cavepatate_fun_fry.b3d",
+			"name" : "cavepatate:fun_fry",
+			"pos" : 
+			{
+				"x" : 1144,
+				"y" : -3298.4899999999998,
+				"z" : 2661
+			},
+			"texture" : "cavepatate_fun_fry.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.72999999999999998
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.55000000000000004,
+				0,
+				-0.45000000000000001,
+				0.55000000000000004,
+				0.94999999999999996,
+				0.45000000000000001
+			],
+			"mesh" : "cavepatate_patatastrophe.b3d",
+			"name" : "cavepatate:patatastrophe",
+			"pos" : 
+			{
+				"x" : 1062,
+				"y" : -3300.4899999999998,
+				"z" : 2500
+			},
+			"texture" : "cavepatate_patatastrophe.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 0.44
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.55000000000000004,
+				0,
+				-0.45000000000000001,
+				0.55000000000000004,
+				0.94999999999999996,
+				0.45000000000000001
+			],
+			"mesh" : "cavepatate_patatastrophe.b3d",
+			"name" : "cavepatate:patatastrophe",
+			"pos" : 
+			{
+				"x" : 1076,
+				"y" : -3295.4899999999998,
+				"z" : 2693
+			},
+			"texture" : "cavepatate_patatastrophe.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 5.5800000000000001
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.55000000000000004,
+				0,
+				-0.45000000000000001,
+				0.55000000000000004,
+				0.94999999999999996,
+				0.45000000000000001
+			],
+			"mesh" : "cavepatate_patatastrophe.b3d",
+			"name" : "cavepatate:patatastrophe",
+			"pos" : 
+			{
+				"x" : 1141,
+				"y" : -3300.4899999999998,
+				"z" : 2556
+			},
+			"texture" : "cavepatate_patatastrophe.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 2.48
+		},
+		{
+			"collisionbox" : 
+			[
+				-0.55000000000000004,
+				0,
+				-0.45000000000000001,
+				0.55000000000000004,
+				0.94999999999999996,
+				0.45000000000000001
+			],
+			"mesh" : "cavepatate_patatastrophe.b3d",
+			"name" : "cavepatate:patatastrophe",
+			"pos" : 
+			{
+				"x" : 1114,
+				"y" : -3300.4899999999998,
+				"z" : 2660
+			},
+			"texture" : "cavepatate_patatastrophe.png",
+			"visual_size" : 
+			{
+				"x" : 1,
+				"y" : 1
+			},
+			"yaw" : 3.1299999999999999
+		}
+	],
+	"creatures_posees_par_la_sonde" : true,
+	"names" : 
+	[
+		"default:stone",
+		"default:stone_with_iron",
+		"default:stone_with_coal",
+		"default:gravel",
+		"default:stone_with_copper",
+		"default:silver_sand",
+		"default:stone_with_tin",
+		"everness:quartz_ore",
+		"default:stone_with_diamond",
+		"default:stone_with_gold",
+		"air",
+		"everness:stone_with_pyrite",
+		"default:stone_with_mese",
+		"default:mese",
+		"paleotest:fossil_block",
+		"default:water_source",
+		"default:water_flowing",
+		"cavepatate:tuberstone",
+		"cavepatate:tuberstone_with_iron",
+		"cavepatate:tuberstone_with_copper",
+		"cavepatate:tuberstone_with_tin",
+		"cavepatate:tuberstone_with_coal",
+		"cavepatate:tuberstone_with_diamond",
+		"cavepatate:tuberstone_with_gold",
+		"cavepatate:tuberstone_with_mese",
+		"cavepatate:starchstone",
+		"cavepatate:tuberstone_with_blight",
+		"cavepatate:tuberstone_with_sap",
+		"cavepatate:tuberstone_blighted",
+		"cavepatate:potato_block",
+		"cavepatate:cave_light",
+		"cavepatate:frying_oil_source",
+		"cavepatate:tuber_soil",
+		"cavepatate:hanging_root",
+		"default:lava_flowing",
+		"cavepatate:peel_carpet",
+		"cavepatate:tuber_flower",
+		"cavepatate:glow_sprout",
+		"cavepatate:tuber_leaves",
+		"cavepatate:potato_flesh",
+		"cavepatate:potato_gratings",
+		"default:lava_source",
+		"cavepatate:tuber_fruit",
+		"cavepatate:tuber_stem",
+		"cavepatate:strong_root",
+		"cavepatate:mighty_potato",
+		"default:dry_shrub",
+		"cavepatate:peel_turf",
+		"cavepatate:tuber_path",
+		"farming:potato_4",
+		"cavepatate:peel_block_green",
+		"everness:crystal_cave_dirt_with_moss",
+		"cavepatate:slope_charred_brick",
+		"everness:crystal_moss_block",
+		"cavepatate:charred_brick",
+		"cavepatate:baked_brick",
+		"default:glass",
+		"everness:twisted_crystal_grass",
+		"cavepatate:tuber_planks",
+		"cavepatate:fryer",
+		"default:chest",
+		"cavepatate:peel_block",
+		"cavepatate:stair_tuber_planks",
+		"cavepatate:slab_tuber_planks",
+		"cavepatate:slab_charred_brick",
+		"cavepatate:fun_fry_spawn",
+		"cavepatate:tuber_fence",
+		"cavepatate:tuber_farmland_wet",
+		"cavepatate:tuber_door_a",
+		"doors:hidden",
+		"cavepatate:slope_tuber_planks",
+		"cavepatate:field_light",
+		"farming:potato_3",
+		"cavepatate:potato_slicer",
+		"cavepatate:tuber_fence_gate_closed",
+		"cavepatate:tuberstone_brick",
+		"cavepatate:stair_tuberstone_brick",
+		"cavepatate:stale_brick",
+		"cavepatate:slope_charred_brick_outer",
+		"cavepatate:tuber_spike",
+		"cavepatate:blighted_peel_turf",
+		"cavepatate:tuber_door_b",
+		"cavepatate:pedestal",
+		"cavepatate:blighted_potato_block",
+		"cavepatate:patatastrophe_spawn",
+		"cavepatate:blighted_mash",
+		"default:cobble",
+		"default:mossycobble",
+		"everness:crystal_cyan",
+		"everness:crystal_block_cyan",
+		"everness:twisted_vine_2",
+		"everness:golden_vine_1",
+		"moreblocks:stair_cobble",
+		"everness:golden_vine_2",
+		"everness:crystal_orange",
+		"cavepatate:blighted_potato_block_compressed",
+		"cavepatate:slope_stale_brick",
+		"cavepatate:slab_stale_brick",
+		"everness:twisted_vine_1",
+		"cavepatate:germinator_spawn",
+		"everness:crystal_purple",
+		"everness:crystal_cobble",
+		"everness:crystal_mossy_cobble",
+		"everness:crystal_block_orange",
+		"everness:twisted_crystal_spire",
+		"everness:crystal_block_purple",
+		"everness:stair_crystal_cobble"
+	],
+	"ordre" : "x puis y puis z",
+	"p1" : 
+	{
+		"x" : 906,
+		"y" : -3345,
+		"z" : 2358
+	},
+	"p2" : 
+	{
+		"x" : 1234,
+		"y" : -3175,
+		"z" : 2832
+	},
+	"taille" : 
+	[
+		329,
+		171,
+		475
+	]
+}

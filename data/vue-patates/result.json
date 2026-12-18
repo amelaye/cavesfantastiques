@@ -1,0 +1,17 @@
+{
+	"args" : 
+	{
+		"creatures" : "1",
+		"sortie" : "vue-patates",
+		"x1" : "906",
+		"x2" : "1234",
+		"y1" : "-3345",
+		"y2" : "-3175",
+		"z1" : "2358",
+		"z2" : "2832"
+	},
+	"duree_s" : 82.200000000000003,
+	"message" : "zone de 329 \u00d7 171 \u00d7 475 export\u00e9e, 38 cr\u00e9atures",
+	"ok" : true,
+	"scenario" : "vue"
+}

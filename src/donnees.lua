@@ -22,6 +22,11 @@ return {
 			w = 304,
 			h = 94,
 		},
+		onglet_patates = {
+			tex = "cavesfantastiques_onglet_patates.png",
+			w = 304,
+			h = 94,
+		},
 		grille0 = {
 			tex = "cavesfantastiques_grille0.png",
 			w = 316,
@@ -257,6 +262,102 @@ return {
 			},
 			page = 62,
 		}},
+	}, {
+		cave = "caves-patates",
+		mod = "cavepatate",
+		nom = "Caves patates",
+		couleur = "#a55d12",
+		debut = 63,
+		titre = {
+			tex = "cavesfantastiques_t_titre_caves_patates_a55d12_9f11df6a.png",
+			w = 318,
+			h = 66,
+		},
+		sections = {{
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_prsentation_a55d12_965b917d.png",
+					w = 211,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_overview_a55d12_290e89bb.png",
+					w = 144,
+					h = 41,
+				},
+			},
+			page = 63,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_structures_a55d12_1345ae0b.png",
+					w = 177,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_structures_a55d12_1345ae0b.png",
+					w = 177,
+					h = 40,
+				},
+			},
+			page = 67,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_cratures_a55d12_1e9a2d1c.png",
+					w = 158,
+					h = 41,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_creatures_a55d12_1250d92d.png",
+					w = 159,
+					h = 39,
+				},
+			},
+			page = 73,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_blocs_a55d12_4363121b.png",
+					w = 86,
+					h = 42,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_blocks_a55d12_fac4c993.png",
+					w = 103,
+					h = 42,
+				},
+			},
+			page = 79,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_machines_et_outils_a55d1_e39073ec.png",
+					w = 289,
+					h = 42,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_machines_and_tools_a55d1_e3a406dd.png",
+					w = 302,
+					h = 42,
+				},
+			},
+			page = 85,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_recettes_a55d12_11f07f06.png",
+					w = 134,
+					h = 41,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_recipes_a55d12_35e60b24.png",
+					w = 121,
+					h = 49,
+				},
+			},
+			page = 88,
+		}},
 	}},
 	pages = {{
 		type = "couverture",
@@ -274,13 +375,13 @@ return {
 		},
 		sous = {
 			fr = {
-				tex = "cavesfantastiques_t_note_deux_caves_fantastiques_e9522e9c.png",
-				w = 668,
+				tex = "cavesfantastiques_t_note_trois_caves_fantastiques_bd8d7260.png",
+				w = 663,
 				h = 53,
 			},
 			en = {
-				tex = "cavesfantastiques_t_note_two_fantastic_caves_far_51411872.png",
-				w = 666,
+				tex = "cavesfantastiques_t_note_three_fantastic_caves_fa_53f4f0be.png",
+				w = 698,
 				h = 48,
 			},
 		},
@@ -1018,6 +1119,7 @@ return {
 			max = 1,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -1107,6 +1209,7 @@ return {
 			max = 2,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -1196,6 +1299,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -1278,6 +1382,7 @@ return {
 			max = 1,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -2940,6 +3045,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3023,6 +3129,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3106,6 +3213,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3189,6 +3297,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3272,6 +3381,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3355,6 +3465,7 @@ return {
 			max = 6,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3438,6 +3549,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3521,6 +3633,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3604,6 +3717,7 @@ return {
 			max = 2,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3686,6 +3800,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3769,6 +3884,7 @@ return {
 			max = 5,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3852,6 +3968,7 @@ return {
 			max = 1,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -3935,6 +4052,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4018,6 +4136,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4101,6 +4220,7 @@ return {
 			max = 4,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4184,6 +4304,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4266,6 +4387,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4349,6 +4471,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4432,6 +4555,7 @@ return {
 			max = 3,
 			chance = 1,
 		}},
+		butin_compact = false,
 		titres = {
 			apprivoiser = {
 				fr = {
@@ -4558,6 +4682,2049 @@ return {
 			fr = "Briques de calcaire",
 			en = "Limestone Brick",
 		}},
+	}, {
+		type = "texte",
+		chapitre = true,
+		titre_chapitre = {
+			tex = "cavesfantastiques_t_titre_caves_patates_a55d12_9f11df6a.png",
+			w = 318,
+			h = 66,
+		},
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_prsentation_a55d12_965b917d.png",
+				w = 211,
+				h = 40,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_overview_a55d12_290e89bb.png",
+				w = 144,
+				h = 41,
+			},
+		},
+		texte = {
+			fr = "Troisième descente, la plus dorée. Entre −3 000 et −5 000 dorment des cavernes taillées dans la pomme de terre : la roche est de la <b>roche-tubercule</b>, le gazon de la <b>tourbe de pelures</b>. J'en ai compté <b>4</b>, une par quart du monde ; leurs sols sont à −3 298, −3 458 (deux fois) et −4 178. Chacune fait de 240 à 376 blocs de large.\n\nCelle que j'ai relevée a son centre en (1 070, −3 261, 2 595) : 240 blocs d'est en ouest, 348 du nord au sud, et de 102 à 120 blocs du sol à la voûte. Une coque de roche-tubercule veinée de <b>roche d'amidon</b> l'isole de la pierre ; les minerais y sont pris dans la roche-tubercule, à côté de veines de <b>patate vénéneuse</b> et de <b>sève toxique</b>.\n\nPas besoin de torche : une lumière sans source baigne toute la cave, et le lointain se perd dans une <b>brume dorée</b>. Les couleurs y sont un peu plus vives ; elles redeviennent normales quand on en sort.\n\nQuatre paysages se partagent le sol : les <b>Champs</b> (tourbe de pelures, fleurs, patates sauvages, sentiers, vieux potagers), le <b>Bosquet</b> (arbres-tubercules aux fruits lumineux), la <b>Flétrissure</b> (tourbe flétrie, bouquets de pointes, flaques de purée vénéneuse) et les <b>Râpures</b> (une râpure de patate qui coule comme du sable, des « cactus » de pelures vertes). Les lacs ne sont pas d'eau mais d'<b>huile de friture</b>, épaisse, où l'on nage lentement, et qui ne brûle pas.\n\n<style color=#1f448c><i>» Chaque cave a deux ou trois hameaux et une arène enfouie. Celle-ci en a trois, et l'arène est au milieu.</i></style>",
+			en = "Third descent, and the most golden. Between −3,000 and −5,000 lie caverns carved out of potato: the rock is <b>tuberstone</b>, the turf is <b>peel turf</b>. I counted <b>4</b> of them, one per quarter of the world; their floors are at −3,298, −3,458 (twice) and −4,178. Each one is 240 to 376 blocks wide.\n\nThe one I surveyed is centred on (1,070, −3,261, 2,595): 240 blocks east to west, 348 north to south, and 102 to 120 blocks from floor to vault. A shell of tuberstone veined with <b>starchstone</b> seals it off from the stone; the ores there are set in tuberstone, next to veins of <b>blighted potato</b> and <b>toxic sap</b>.\n\nNo torch needed: a light with no source bathes the whole cave, and the distance fades into a <b>golden haze</b>. Colours there are slightly more vivid; they go back to normal when you leave.\n\nFour landscapes share the floor: the <b>Fields</b> (peel turf, flowers, wild potatoes, paths, old garden plots), the <b>Grove</b> (tuber trees with glowing fruits), the <b>Blight</b> (blighted turf, spike clusters, pools of blighted mash) and the <b>Gratings</b> (shredded potato that falls like sand, green peel \"cacti\"). The lakes are not water but <b>frying oil</b>: thick, slow to swim in, and it does not burn.\n\n<style color=#1f448c><i>» Every cave has two or three hamlets and a buried arena. This one has three, and the arena is in the middle.</i></style>",
+		},
+		fiche = {
+			fr = "<b>Profondeur</b> : de -4220 à -3180\n<b>Cavernes connues</b> : 4",
+			en = "<b>Depth</b>: from -4220 to -3180\n<b>Known caverns</b>: 4",
+		},
+	}, {
+		type = "photos",
+		photos = {{
+			image = {
+				tex = "cavesfantastiques_photo_32.png",
+				w = 654,
+				h = 412,
+			},
+			legende = {
+				fr = "Un hameau vu de la colline : chaumières, potager clos et clocher de l'église ; l'arène pointe dans la brume dorée.",
+				en = "A hamlet seen from the hillside: cottages, a fenced garden and the church bell tower; the arena shows through the golden haze.",
+			},
+		}, {
+			image = {
+				tex = "cavesfantastiques_photo_33.png",
+				w = 655,
+				h = 411,
+			},
+			legende = {
+				fr = "L'arène enfouie, vue du haut de son enceinte : gradins, colonnes brisées et cœur flétri ; derrière, un autre hameau.",
+				en = "The buried arena, seen from the top of its wall: tiers, broken columns and the withered heart; another hamlet behind.",
+			},
+		}},
+	}, {
+		type = "photos",
+		photos = {{
+			image = {
+				tex = "cavesfantastiques_photo_34.png",
+				w = 655,
+				h = 407,
+			},
+			legende = {
+				fr = "Un potager abandonné, ses pommes de terre en fleurs : une Patatastrophe rôde entre les rangs, au bord de l'huile de friture.",
+				en = "An abandoned garden with its potatoes in flower: a Patatastrophe prowls between the rows, by the frying oil.",
+			},
+		}, {
+			image = {
+				tex = "cavesfantastiques_photo_35.png",
+				w = 694,
+				h = 378,
+			},
+			legende = {
+				fr = "Coupe de la caverne, relevée au fil de l'exploration.",
+				en = "Cross-section of the cavern, drawn while exploring.",
+			},
+		}},
+	}, {
+		type = "photos",
+		photos = {{
+			image = {
+				tex = "cavesfantastiques_photo_36.png",
+				w = 695,
+				h = 961,
+			},
+			legende = {
+				fr = "Plan du sol vu de dessus, nord en haut.",
+				en = "Floor plan seen from above, north up.",
+			},
+		}},
+	}, {
+		type = "structures",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_structures_a55d12_1345ae0b.png",
+				w = 177,
+				h = 40,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_structures_a55d12_1345ae0b.png",
+				w = 177,
+				h = 40,
+			},
+		},
+		items = {{
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_hameaux_a55d12_419ba272.png",
+					w = 147,
+					h = 41,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_hamlets_a55d12_0058a6e0.png",
+					w = 132,
+					h = 42,
+				},
+			},
+			texte = {
+				fr = "Une place avec un bassin d'huile autour d'une <b>patate monumentale</b> et des lampadaires, une église, trois ou quatre <b>chaumières</b> en briques de patate et des <b>potagers clos</b>, reliés par des sentiers. Dans chaque chaumière, une friteuse ou une trancheuse devant l'âtre, un coffre, et des <b>Fun frites</b> derrière la porte. Les potagers sont éclairés et arrosés par-dessous : une pomme de terre replantée y pousse. La cave relevée a 3 hameaux et 12 chaumières.",
+				en = "A square with an oil basin around a <b>monumental potato</b> and lamp posts, a church, three or four brick <b>cottages</b> and <b>fenced gardens</b>, linked by paths. In each cottage, a fryer or a slicer by the hearth, a chest, and <b>Fun Fries</b> behind the door. The gardens are lit and watered from below: a replanted potato grows there. The surveyed cave has 3 hamlets and 12 cottages.",
+			},
+			h = 2.98,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_glises_a55d12_e8132450.png",
+					w = 109,
+					h = 57,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_churches_a55d12_efabe8f2.png",
+					w = 146,
+					h = 41,
+				},
+			},
+			texte = {
+				fr = "Une par hameau. Un clocher carré à l'entrée, des bancs le long d'une allée de tapis, un chœur surélevé et un <b>autel de piédestaux</b>. Derrière l'autel, le coffre le plus riche du hameau.",
+				en = "One per hamlet. A square bell tower at the entrance, pews along a carpet aisle, a raised choir and an <b>altar of pedestals</b>. Behind the altar, the richest chest of the hamlet.",
+			},
+			h = 1.99,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_arne_enfouie_a55d12_1eb84cee.png",
+					w = 218,
+					h = 42,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_buried_arena_a55d12_aeffe1e2.png",
+					w = 204,
+					h = 42,
+				},
+			},
+			texte = {
+				fr = "Une par cave, près du milieu. Des gradins en cercle de briques de patate cuite, rassie et calcinée, un mur d'enceinte percé de quatre entrées, des colonnes brisées et, au centre, un <b>cœur flétri</b>. Sur le premier gradin, <b>quatre piédestaux</b> attendent chacun une Tête de patate vénéneuse : c'est là qu'on réveille la Purulente. Deux coffres riches.",
+				en = "One per cave, near the middle. Circular tiers of baked, stale and charred potato bricks, an outer wall with four entrances, broken columns and, in the centre, a <b>withered heart</b>. On the first tier, <b>four pedestals</b> each wait for a Blighted Potato Head: this is where you wake La Purulente. Two rich chests.",
+			},
+			h = 2.65,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_silos_effondrs_a55d12_7b036bb5.png",
+					w = 236,
+					h = 43,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_collapsed_silos_a55d12_f61d6aa5.png",
+					w = 229,
+					h = 50,
+				},
+			},
+			texte = {
+				fr = "De vieilles tours rondes en briques, à moitié écroulées, avec un coffre. Une <b>Patatastrophe</b> garde ce qui reste de la réserve.",
+				en = "Old round brick towers, half fallen, with a chest. A <b>Patatastrophe</b> guards what is left of the store.",
+			},
+			h = 1.66,
+		}},
+	}, {
+		type = "structures",
+		items = {{
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_galeries_de_tubercule_a5_5257d59c.png",
+					w = 337,
+					h = 43,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_tuber_mineshafts_a55d12_3252914a.png",
+					w = 270,
+					h = 43,
+				},
+			},
+			texte = {
+				fr = "Un puits avec une échelle, puis un tunnel étayé de pédicelles, creusé sous le sol. Un coffre au bout.",
+				en = "A shaft with a ladder, then a tunnel shored up with pedicels, dug under the floor. A chest at the end.",
+			},
+			h = 1.66,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_autels_des_germes_a55d12_80175256.png",
+					w = 283,
+					h = 49,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_sprout_shrines_a55d12_95d8b20d.png",
+					w = 232,
+					h = 51,
+				},
+			},
+			texte = {
+				fr = "Une plate-forme, un piédestal, des piliers et un cercle de germes luisants. Des <b>Germinators</b> vivent autour.",
+				en = "A platform, a pedestal, pillars and a ring of glowing sprouts. <b>Germinators</b> live around them.",
+			},
+			h = 1.66,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_terriers_de_germinator_a_ec6e8425.png",
+					w = 360,
+					h = 43,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_germinator_dens_a55d12_c65c545e.png",
+					w = 266,
+					h = 42,
+				},
+			},
+			texte = {
+				fr = "Dans le Bosquet, une cuvette tapissée de pelures, bordée de germes luisants et de fleurs de tubercule. Dans une pente, elle s'ouvre dans le flanc.",
+				en = "In the Grove, a hollow lined with peels, edged with glowing sprouts and tuber flowers. On a slope, it opens into the hillside.",
+			},
+			h = 1.66,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_potagers_abandonns_a55d1_41b128f4.png",
+					w = 340,
+					h = 51,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_abandoned_garden_plots_a_34498f8b.png",
+					w = 380,
+					h = 51,
+				},
+			},
+			texte = {
+				fr = "De la terre labourée humide, une rigole d'huile au milieu et des plants de pommes de terre. Une Patatastrophe rôde parfois dans un coin.",
+				en = "Wet farmland, an oil channel down the middle and potato plants. A Patatastrophe sometimes lurks in a corner.",
+			},
+			h = 1.66,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_arches_effondres_a55d12_993a300a.png",
+					w = 280,
+					h = 43,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_collapsed_arches_a55d12_4ae9968b.png",
+					w = 262,
+					h = 50,
+				},
+			},
+			texte = {
+				fr = "Les restes d'un portique de roche d'amidon et de briques, avec un piédestal devant. Elles ne mènent nulle part.",
+				en = "The remains of a starchstone and brick portico, with a pedestal in front. They lead nowhere.",
+			},
+			h = 1.66,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_godes_de_patate_vnneuse_1b777e8a.png",
+					w = 440,
+					h = 51,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_blighted_potato_geodes_a_46fed2a3.png",
+					w = 359,
+					h = 50,
+				},
+			},
+			texte = {
+				fr = "Enfouies sous le sol : une coque de roche d'amidon, des couches de patate vénéneuse et un cœur creux hérissé de pointes.",
+				en = "Buried under the floor: a starchstone shell, layers of blighted potato and a hollow core bristling with spikes.",
+			},
+			h = 1.66,
+		}},
+	}, {
+		type = "structures",
+		items = {{
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_puits_calcins_a55d12_b2dc66cb.png",
+					w = 219,
+					h = 42,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_charred_wells_a55d12_908e85aa.png",
+					w = 214,
+					h = 42,
+				},
+			},
+			texte = {
+				fr = "Dans les Râpures : une margelle de briques calcinées, de l'huile au fond et un toit sur quatre pédicelles.",
+				en = "In the Gratings: a rim of charred bricks, oil at the bottom and a roof on four pedicels.",
+			},
+			h = 1.66,
+		}, {
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_patates_gantes_a55d12_c0ae1b18.png",
+					w = 260,
+					h = 48,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_giant_potatoes_a55d12_a15e0aba.png",
+					w = 238,
+					h = 48,
+				},
+			},
+			texte = {
+				fr = "À moitié enterrées, des germes sortant de leurs yeux. Au plafond, d'autres pendent au bout de leurs racines, comme des îles.",
+				en = "Half buried, with sprouts coming out of their eyes. Up on the ceiling, others hang by their roots, like islands.",
+			},
+			h = 1.66,
+		}},
+	}, {
+		type = "coffre",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_coffres_des_silos_galeri_e0d4b96f.png",
+				w = 612,
+				h = 51,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_silo_mineshaft_and_cotta_bbd26728.png",
+				w = 534,
+				h = 50,
+			},
+		},
+		note = {
+			fr = "Sur 500 coffres fouillés : 3.2 piles en moyenne.",
+			en = "Out of 500 chests searched: 3.2 stacks on average.",
+		},
+		objets = {{
+			name = "farming:potato",
+			fr = "Pomme de terre",
+			en = "Potato",
+			pct = 89.6,
+			min = 2,
+			max = 8,
+		}, {
+			name = "farming:baked_potato",
+			fr = "Pomme de terre cuite",
+			en = "Baked Potato",
+			pct = 60.6,
+			min = 1,
+			max = 4,
+		}, {
+			name = "cavepatate:toxic_sap",
+			fr = "Sève toxique",
+			en = "Toxic Sap",
+			pct = 40.6,
+			min = 1,
+			max = 4,
+		}, {
+			name = "cavepatate:glow_sprout",
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+			pct = 35.4,
+			min = 1,
+			max = 3,
+		}, {
+			name = "cavepatate:tuber_planks",
+			fr = "Planches de tubercule",
+			en = "Tuber Planks",
+			pct = 31.2,
+			min = 2,
+			max = 6,
+		}, {
+			name = "farming:samosa",
+			fr = "Samosa",
+			en = "Samosa",
+			pct = 25.2,
+			min = 1,
+			max = 2,
+		}, {
+			name = "cavepatate:potato_block",
+			fr = "Bloc de patates",
+			en = "Block of Potatoes",
+			pct = 23,
+			min = 1,
+			max = 2,
+		}, {
+			name = "farming:potato_omelet",
+			fr = "Potato omelette",
+			en = "Potato omelette",
+			pct = 14,
+			min = 1,
+			max = 1,
+		}},
+		suite = false,
+	}, {
+		type = "coffre",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_coffres_de_l_arne_et_de_d69fd915.png",
+				w = 479,
+				h = 50,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_arena_and_church_chests_4bcc288f.png",
+				w = 385,
+				h = 42,
+			},
+		},
+		note = {
+			fr = "Sur 500 coffres fouillés : 4.7 piles en moyenne.",
+			en = "Out of 500 chests searched: 4.7 stacks on average.",
+		},
+		objets = {{
+			name = "farming:potato",
+			fr = "Pomme de terre",
+			en = "Potato",
+			pct = 100,
+			min = 4,
+			max = 12,
+		}, {
+			name = "farming:baked_potato",
+			fr = "Pomme de terre cuite",
+			en = "Baked Potato",
+			pct = 81.2,
+			min = 2,
+			max = 6,
+		}, {
+			name = "cavepatate:toxic_sap",
+			fr = "Sève toxique",
+			en = "Toxic Sap",
+			pct = 70.4,
+			min = 3,
+			max = 8,
+		}, {
+			name = "cavepatate:glow_sprout",
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+			pct = 57,
+			min = 2,
+			max = 5,
+		}, {
+			name = "farming:samosa",
+			fr = "Samosa",
+			en = "Samosa",
+			pct = 42,
+			min = 1,
+			max = 3,
+		}, {
+			name = "farming:spanish_potatoes",
+			fr = "Patates sautées à l'Espagnole",
+			en = "Spanish Potatoes",
+			pct = 39.6,
+			min = 1,
+			max = 2,
+		}, {
+			name = "farming:potato_salad",
+			fr = "Salade de pomme de terre et concombre",
+			en = "Cucumber and Potato Salad",
+			pct = 32,
+			min = 1,
+			max = 2,
+		}, {
+			name = "default:gold_ingot",
+			fr = "Lingot d'or",
+			en = "Gold Ingot",
+			pct = 23.4,
+			min = 1,
+			max = 3,
+		}, {
+			name = "default:mese_crystal_fragment",
+			fr = "Fragment de cristal de Mese",
+			en = "Mese Crystal Fragment",
+			pct = 21.2,
+			min = 1,
+			max = 4,
+		}},
+		suite = false,
+	}, {
+		type = "blanc",
+	}, {
+		type = "texte",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_cratures_a55d12_1e9a2d1c.png",
+				w = 158,
+				h = 41,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_creatures_a55d12_1250d92d.png",
+				w = 159,
+				h = 39,
+			},
+		},
+		vignettes = {{
+			portrait = {
+				tex = "cavesfantastiques_portrait_fun_fry.png",
+				w = 278,
+				h = 324,
+			},
+			page = 74,
+			nom = {
+				fr = "Fun frite",
+				en = "Fun Fry",
+			},
+		}, {
+			portrait = {
+				tex = "cavesfantastiques_portrait_germinator.png",
+				w = 276,
+				h = 326,
+			},
+			page = 75,
+			nom = {
+				fr = "Germinator",
+				en = "Germinator",
+			},
+		}, {
+			portrait = {
+				tex = "cavesfantastiques_portrait_patatastrophe.png",
+				w = 281,
+				h = 325,
+			},
+			page = 76,
+			nom = {
+				fr = "Patatastrophe",
+				en = "Patatastrophe",
+			},
+		}, {
+			portrait = {
+				tex = "cavesfantastiques_portrait_tuberculon.png",
+				w = 280,
+				h = 329,
+			},
+			page = 77,
+			nom = {
+				fr = "Tuberculon",
+				en = "Tuberculon",
+			},
+		}, {
+			portrait = {
+				tex = "cavesfantastiques_portrait_purulente.png",
+				w = 278,
+				h = 324,
+			},
+			page = 78,
+			nom = {
+				fr = "La Purulente",
+				en = "La Purulente",
+			},
+		}},
+		texte = {
+			fr = "Cinq habitants, dont quatre ne feraient pas de mal à une pelure. La cinquième dort sous l'arène et ne se lève que si on l'appelle.",
+			en = "Five inhabitants, four of whom would not hurt a peel. The fifth sleeps under the arena and only rises when called.",
+		},
+	}, {
+		type = "creature",
+		name = "cavepatate:fun_fry",
+		portrait = {
+			tex = "cavesfantastiques_portrait_fun_fry.png",
+			w = 278,
+			h = 324,
+		},
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_fun_frite_a55d12_a7ff875b.png",
+				w = 145,
+				h = 44,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_fun_fry_a55d12_9a474c70.png",
+				w = 129,
+				h = 49,
+			},
+		},
+		stats = {
+			fr = "<b>6–8 PV</b>\nMilieu : chaumières des hameaux",
+			en = "<b>6–8 HP</b>\nHabitat: hamlet cottages",
+		},
+		texte = {
+			fr = "Une petite frite vivante, joyeuse et un peu folle, qui va en essaim. Elle suit qui tient une pomme de terre ou des frites, et vous suit des yeux : elle cligne, louche parfois, ferme les yeux de joie quand elle saute. Quand on approche, toutes les frites du coin sautent ensemble. Frappez-en une : elle s'enfuit, et ses voisines avec elle. Les frites l'attirent mais ne la nourrissent pas.",
+			en = "A small living fry, cheerful and a bit unhinged, that moves in swarms. It follows anyone holding a potato or fries, and follows you with its eyes: it blinks, goes cross-eyed now and then, closes its eyes with joy when it jumps. When you come near, all the fries around jump together. Hit one: it runs away, and its neighbours with it. Fries attract it but do not feed it.",
+		},
+		apprivoiser = {
+			fr = "Nourrir avec <b>Pomme de terre, Pomme de terre cuite</b> : 4 repas.\n<i>Essai : apprivoisé au 4e repas.</i>\nCapture : filet 25 %, lasso 80 %.",
+			en = "Feed it <b>Potato, Baked Potato</b>: 4 meals.\n<i>Tried it: tamed on meal 4.</i>\nCapture: net 25%, lasso 80%.",
+		},
+		reproduction = {
+			fr = "Après ses 4 repas, il est prêt : deux individus prêts côte à côte donnent un petit.",
+			en = "After its 4 meals it is ready: two ready ones side by side have a baby.",
+		},
+		butin = {{
+			name = "cavepatate:potato_sticks",
+			fr = "Bâtonnets de patate crus",
+			en = "Raw Potato Sticks",
+			min = 1,
+			max = 2,
+			chance = 1,
+		}},
+		butin_compact = false,
+		titres = {
+			apprivoiser = {
+				fr = {
+					tex = "cavesfantastiques_t_note_apprivoiser_a55d12_2a7068c5.png",
+					w = 151,
+					h = 48,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_taming_a55d12_95e9e94e.png",
+					w = 111,
+					h = 45,
+				},
+			},
+			reproduction = {
+				fr = {
+					tex = "cavesfantastiques_t_note_reproduction_a55d12_eb62f769.png",
+					w = 185,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_breeding_a55d12_0090e002.png",
+					w = 132,
+					h = 51,
+				},
+			},
+			butin = {
+				fr = {
+					tex = "cavesfantastiques_t_note_butin_a55d12_fdb9d20f.png",
+					w = 88,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_drops_a55d12_c7854261.png",
+					w = 89,
+					h = 42,
+				},
+			},
+		},
+	}, {
+		type = "creature",
+		name = "cavepatate:germinator",
+		portrait = {
+			tex = "cavesfantastiques_portrait_germinator.png",
+			w = 276,
+			h = 326,
+		},
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_germinator_a55d12_aef585d6.png",
+				w = 186,
+				h = 42,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_germinator_a55d12_aef585d6.png",
+				w = 186,
+				h = 42,
+			},
+		},
+		stats = {
+			fr = "<b>12–16 PV</b>\nMilieu : terriers du Bosquet, autels des germes",
+			en = "<b>12–16 HP</b>\nHabitat: Grove dens, sprout shrines",
+		},
+		texte = {
+			fr = "Il a l'air terrible, c'est un trouillard : approchez trop vite et il <b>fait le mort</b>, pattes repliées, yeux éteints. Il ne craint ni qui avance accroupi, ni qui tient une patate vigoureuse ou vénéneuse, ni son maître. Aux cisailles, il donne 1 à 3 germes luisants, qui repoussent en 5 minutes ; une patate vénéneuse avalée lui ressort une minute plus tard en <b>sève toxique</b>.",
+			en = "It looks terrible, it is a coward: walk up too fast and it <b>plays dead</b>, legs folded, eyes off. It fears neither those who sneak, nor those holding a Mighty Potato or a Blighted Potato, nor its owner. With shears it gives 1 to 3 Glowing Sprouts, which grow back in 5 minutes; a Blighted Potato it swallows comes back a minute later as <b>Toxic Sap</b>.",
+		},
+		apprivoiser = {
+			fr = "Nourrir avec <b>Patate vigoureuse</b> : 2 repas.\n<i>Essai : apprivoisé au 2e repas.</i>\nCapture : filet 25 %, lasso 80 %.",
+			en = "Feed it <b>Mighty Potato</b>: 2 meals.\n<i>Tried it: tamed on meal 2.</i>\nCapture: net 25%, lasso 80%.",
+		},
+		reproduction = {
+			fr = "Après ses 2 repas, il est prêt : deux individus prêts côte à côte donnent un petit.",
+			en = "After its 2 meals it is ready: two ready ones side by side have a baby.",
+		},
+		butin = {{
+			name = "cavepatate:potato_peel",
+			fr = "Pelure de patate",
+			en = "Potato Peel",
+			min = 1,
+			max = 3,
+			chance = 1,
+		}, {
+			name = "cavepatate:strong_root",
+			fr = "Racine robuste",
+			en = "Strong Root",
+			min = 1,
+			max = 2,
+			chance = 2,
+		}, {
+			name = "cavepatate:glow_sprout",
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+			min = 1,
+			max = 2,
+			chance = 1,
+		}, {
+			name = "farming:potato",
+			fr = "Pomme de terre",
+			en = "Potato",
+			min = 1,
+			max = 1,
+			chance = 2,
+		}},
+		butin_compact = true,
+		titres = {
+			apprivoiser = {
+				fr = {
+					tex = "cavesfantastiques_t_note_apprivoiser_a55d12_2a7068c5.png",
+					w = 151,
+					h = 48,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_taming_a55d12_95e9e94e.png",
+					w = 111,
+					h = 45,
+				},
+			},
+			reproduction = {
+				fr = {
+					tex = "cavesfantastiques_t_note_reproduction_a55d12_eb62f769.png",
+					w = 185,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_breeding_a55d12_0090e002.png",
+					w = 132,
+					h = 51,
+				},
+			},
+			butin = {
+				fr = {
+					tex = "cavesfantastiques_t_note_butin_a55d12_fdb9d20f.png",
+					w = 88,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_drops_a55d12_c7854261.png",
+					w = 89,
+					h = 42,
+				},
+			},
+		},
+	}, {
+		type = "creature",
+		name = "cavepatate:patatastrophe",
+		portrait = {
+			tex = "cavesfantastiques_portrait_patatastrophe.png",
+			w = 281,
+			h = 325,
+		},
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_patatastrophe_a55d12_6abd91f2.png",
+				w = 236,
+				h = 49,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_patatastrophe_a55d12_6abd91f2.png",
+				w = 236,
+				h = 49,
+			},
+		},
+		stats = {
+			fr = "<b>14–18 PV</b>\nMilieu : potagers, champs, silos effondrés",
+			en = "<b>14–18 HP</b>\nHabitat: gardens, fields, collapsed silos",
+		},
+		texte = {
+			fr = "Six yeux dépareillés, une fleur et un champignon sur le dos : elle trottine, pile net, s'étonne de tout (« ! », « ? »). Donnez-lui une pomme de terre : elle se charge d'étincelles et recrache un produit de la patate au hasard, rarement le gros lot (patate vigoureuse, bloc de patates) ; une fois sur dix, elle rend la pomme de terre. Toutes les 4 à 8 minutes, elle fait pousser germes et fleurs autour d'elle.",
+			en = "Six mismatched eyes, a flower and a mushroom on its back: it trots, stops dead, is startled by everything (\"!\", \"?\"). Give it a potato: it charges up with sparks and spits out a random potato product, rarely the jackpot (Mighty Potato, Block of Potatoes); one time in ten it gives the potato back. Every 4 to 8 minutes it makes sprouts and flowers grow around it.",
+		},
+		apprivoiser = {
+			fr = "Nourrir avec <b>Frites</b> : 4 repas.\n<i>Essai : apprivoisé au 4e repas.</i>\nCapture : filet 25 %, lasso 80 %.",
+			en = "Feed it <b>Fries</b>: 4 meals.\n<i>Tried it: tamed on meal 4.</i>\nCapture: net 25%, lasso 80%.",
+		},
+		reproduction = {
+			fr = "Après ses 4 repas, il est prêt : deux individus prêts côte à côte donnent un petit.",
+			en = "After its 4 meals it is ready: two ready ones side by side have a baby.",
+		},
+		butin = {{
+			name = "cavepatate:potato_peel",
+			fr = "Pelure de patate",
+			en = "Potato Peel",
+			min = 1,
+			max = 3,
+			chance = 1,
+		}, {
+			name = "cavepatate:glow_sprout",
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+			min = 1,
+			max = 1,
+			chance = 2,
+		}, {
+			name = "cavepatate:tuber_flower",
+			fr = "Fleur de tubercule",
+			en = "Tuber Flower",
+			min = 1,
+			max = 1,
+			chance = 3,
+		}, {
+			name = "farming:potato",
+			fr = "Pomme de terre",
+			en = "Potato",
+			min = 1,
+			max = 2,
+			chance = 1,
+		}},
+		butin_compact = true,
+		titres = {
+			apprivoiser = {
+				fr = {
+					tex = "cavesfantastiques_t_note_apprivoiser_a55d12_2a7068c5.png",
+					w = 151,
+					h = 48,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_taming_a55d12_95e9e94e.png",
+					w = 111,
+					h = 45,
+				},
+			},
+			reproduction = {
+				fr = {
+					tex = "cavesfantastiques_t_note_reproduction_a55d12_eb62f769.png",
+					w = 185,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_breeding_a55d12_0090e002.png",
+					w = 132,
+					h = 51,
+				},
+			},
+			butin = {
+				fr = {
+					tex = "cavesfantastiques_t_note_butin_a55d12_fdb9d20f.png",
+					w = 88,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_drops_a55d12_c7854261.png",
+					w = 89,
+					h = 42,
+				},
+			},
+		},
+	}, {
+		type = "creature",
+		name = "cavepatate:tuberculon",
+		portrait = {
+			tex = "cavesfantastiques_portrait_tuberculon.png",
+			w = 280,
+			h = 329,
+		},
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_tuberculon_a55d12_07e48db4.png",
+				w = 179,
+				h = 42,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_tuberculon_a55d12_07e48db4.png",
+				w = 179,
+				h = 42,
+			},
+		},
+		stats = {
+			fr = "<b>120–150 PV</b>\nMilieu : dans la roche, sous le sol de la cave",
+			en = "<b>120–150 HP</b>\nHabitat: in the rock under the cave floor",
+		},
+		texte = {
+			fr = "Un ver géant de patate et de racines, gros de 4 blocs et long de 20 à 30. Il nage dans la roche sans rien casser, et la cave tremble quand il passe à moins de 24 blocs. Deux par cave. Paisible, sauf si on le frappe : il poursuit alors son agresseur à travers la roche et mord (2 cœurs), puis renonce au-delà de 32 blocs.",
+			en = "A giant worm of potato and roots, 4 blocks thick and 20 to 30 long. It swims through rock without breaking anything, and the cave shakes when it passes within 24 blocks. Two per cave. Peaceful unless hit: it then chases its attacker through the rock and bites (2 hearts), then gives up beyond 32 blocks.",
+		},
+		apprivoiser = {
+			fr = "Le chevaucher <b>5 minutes</b> d'affilée sans descendre (on y monte au <b>grappin</b>).",
+			en = "Ride it for <b>5 minutes</b> in a row without getting off (climb on with a <b>grappling hook</b>).",
+		},
+		reproduction = {
+			fr = "Ne se reproduit pas.",
+			en = "Does not breed.",
+		},
+		butin = {{
+			name = "cavepatate:potato_peel",
+			fr = "Pelure de patate",
+			en = "Potato Peel",
+			min = 2,
+			max = 5,
+			chance = 1,
+		}, {
+			name = "cavepatate:strong_root",
+			fr = "Racine robuste",
+			en = "Strong Root",
+			min = 1,
+			max = 3,
+			chance = 1,
+		}, {
+			name = "cavepatate:glow_sprout",
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+			min = 1,
+			max = 3,
+			chance = 1,
+		}, {
+			name = "cavepatate:mighty_potato",
+			fr = "Patate vigoureuse",
+			en = "Mighty Potato",
+			min = 1,
+			max = 1,
+			chance = 3,
+		}, {
+			name = "cavepatate:blighted_head",
+			fr = "Tête de patate vénéneuse",
+			en = "Blighted Potato Head",
+			min = 2,
+			max = 2,
+			chance = 1,
+		}, {
+			name = "farming:potato",
+			fr = "Pomme de terre",
+			en = "Potato",
+			min = 2,
+			max = 4,
+			chance = 1,
+		}},
+		butin_compact = true,
+		titres = {
+			apprivoiser = {
+				fr = {
+					tex = "cavesfantastiques_t_note_apprivoiser_a55d12_2a7068c5.png",
+					w = 151,
+					h = 48,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_taming_a55d12_95e9e94e.png",
+					w = 111,
+					h = 45,
+				},
+			},
+			reproduction = {
+				fr = {
+					tex = "cavesfantastiques_t_note_reproduction_a55d12_eb62f769.png",
+					w = 185,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_breeding_a55d12_0090e002.png",
+					w = 132,
+					h = 51,
+				},
+			},
+			butin = {
+				fr = {
+					tex = "cavesfantastiques_t_note_butin_a55d12_fdb9d20f.png",
+					w = 88,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_drops_a55d12_c7854261.png",
+					w = 89,
+					h = 42,
+				},
+			},
+		},
+	}, {
+		type = "creature",
+		name = "cavepatate:purulente",
+		portrait = {
+			tex = "cavesfantastiques_portrait_purulente.png",
+			w = 278,
+			h = 324,
+		},
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_la_purulente_a55d12_c9212ed8.png",
+				w = 207,
+				h = 42,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_la_purulente_a55d12_c9212ed8.png",
+				w = 207,
+				h = 42,
+			},
+		},
+		stats = {
+			fr = "<b>300 PV</b>\nMilieu : l'arène enfouie, quand on l'invoque",
+			en = "<b>300 HP</b>\nHabitat: the buried arena, when summoned",
+		},
+		texte = {
+			fr = "Une patate pourrie colossale, haute d'environ 12 blocs, couronnée de champignons roses. Seule créature qui attaque la première, et seulement une fois réveillée. Au centre de l'arène, elle lance des tubercules qui éclatent en gelée verte : ils ne blessent que les joueurs et ne cassent rien. Chaque coup la fait rapetisser : 3 tubercules par volée, puis 2 sous les deux tiers de sa vie, 1 sous le tiers, et leurs dégâts passent de 8 à 2. Morte, elle lâche le <b>canon à patate</b>, et les têtes des piédestaux disparaissent. Si tout le monde quitte l'arène 30 secondes, elle s'en va ; elle revient, pleine de vie, dès qu'on y rentre.",
+			en = "A colossal rotten potato, about 12 blocks tall, crowned with pink mushrooms. The only creature that attacks first, and only once woken. In the middle of the arena she lobs tubers that burst into green goo: they hurt players only and break nothing. Every hit makes her shrink: 3 tubers per volley, then 2 below two thirds of her health, 1 below one third, and their damage goes from 8 to 2. Dead, she drops the <b>Potato Cannon</b>, and the heads on the pedestals vanish. If everyone leaves the arena for 30 seconds she goes away; she comes back at full health as soon as someone walks in.",
+		},
+		apprivoiser = {
+			fr = "Ne s'apprivoise pas. On l'éveille : une <b>Tête de patate vénéneuse</b> sur chacun des <b>4 piédestaux</b> de l'arène.",
+			en = "Cannot be tamed. You wake her up: a <b>Blighted Potato Head</b> on each of the arena's <b>4 pedestals</b>.",
+		},
+		reproduction = {
+			fr = "Ne se reproduit pas.",
+			en = "Does not breed.",
+		},
+		butin = {{
+			name = "cavepatate:potato_cannon",
+			fr = "Canon à patate",
+			en = "Potato Cannon",
+			min = 1,
+			max = 1,
+			chance = 1,
+		}},
+		butin_compact = false,
+		titres = {
+			apprivoiser = {
+				fr = {
+					tex = "cavesfantastiques_t_note_apprivoiser_a55d12_2a7068c5.png",
+					w = 151,
+					h = 48,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_taming_a55d12_95e9e94e.png",
+					w = 111,
+					h = 45,
+				},
+			},
+			reproduction = {
+				fr = {
+					tex = "cavesfantastiques_t_note_reproduction_a55d12_eb62f769.png",
+					w = 185,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_breeding_a55d12_0090e002.png",
+					w = 132,
+					h = 51,
+				},
+			},
+			butin = {
+				fr = {
+					tex = "cavesfantastiques_t_note_butin_a55d12_fdb9d20f.png",
+					w = 88,
+					h = 40,
+				},
+				en = {
+					tex = "cavesfantastiques_t_note_drops_a55d12_c7854261.png",
+					w = 89,
+					h = 42,
+				},
+			},
+		},
+	}, {
+		type = "blocs",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_blocs_a55d12_4363121b.png",
+				w = 86,
+				h = 42,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_blocks_a55d12_fac4c993.png",
+				w = 103,
+				h = 42,
+			},
+		},
+		intro = {
+			fr = "Tout ici est patate, ou presque : la roche, le sol, les briques, le bois des arbres-tubercules. Certains éclairent : les fruits de tubercule (12), les germes luisants (9), et les blocs de patate vénéneuse, d'autant plus qu'on les compresse. Trois aliments sont traîtres : ils rendent des PV, sauf une fois sur deux ou trois.",
+			en = "Everything here is potato, or nearly: the rock, the soil, the bricks, the wood of the tuber trees. Some give light: Tuber Fruits (12), Glowing Sprouts (9), and the Blighted Potato Blocks, the more so the more you compress them. Three foods are treacherous: they restore HP, except one time in two or three.",
+		},
+		blocs = {{
+			name = "cavepatate:tuberstone_brick",
+			fr = "Briques de tubercule",
+			en = "Tuberstone Bricks",
+			formes = 50,
+		}, {
+			name = "cavepatate:tuberstone_with_gold",
+			fr = "Minerai d'or (roche-tubercule)",
+			en = "Gold Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_tin",
+			fr = "Minerai d'étain (roche-tubercule)",
+			en = "Tin Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_coal",
+			fr = "Minerai de charbon (roche-tubercule)",
+			en = "Coal Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_copper",
+			fr = "Minerai de cuivre (roche-tubercule)",
+			en = "Copper Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_diamond",
+			fr = "Minerai de diamant (roche-tubercule)",
+			en = "Diamond Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_iron",
+			fr = "Minerai de fer (roche-tubercule)",
+			en = "Iron Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_mese",
+			fr = "Minerai de mese (roche-tubercule)",
+			en = "Mese Ore in Tuberstone",
+		}, {
+			name = "cavepatate:tuberstone_with_blight",
+			fr = "Minerai de patate vénéneuse",
+			en = "Blighted Potato Ore",
+		}, {
+			name = "cavepatate:tuberstone_with_sap",
+			fr = "Minerai de sève toxique",
+			en = "Toxic Sap Ore",
+			lumiere = 3,
+		}, {
+			name = "cavepatate:tuberstone_rubble",
+			fr = "Moellon de tubercule",
+			en = "Tuberstone Rubble",
+			formes = 1,
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
+			name = "cavepatate:starchstone",
+			fr = "Roche d'amidon",
+			en = "Starchstone",
+			formes = 50,
+		}, {
+			name = "cavepatate:tuberstone",
+			fr = "Roche-tubercule",
+			en = "Tuberstone",
+			formes = 50,
+		}, {
+			name = "cavepatate:tuberstone_blighted",
+			fr = "Roche-tubercule flétrie",
+			en = "Blighted Tuberstone",
+		}, {
+			name = "cavepatate:potato_gratings",
+			fr = "Râpure de patate",
+			en = "Potato Gratings",
+		}, {
+			name = "cavepatate:tuber_path",
+			fr = "Sentier de tubercule",
+			en = "Tuber Path",
+		}, {
+			name = "cavepatate:tuber_soil",
+			fr = "Terre de tubercule",
+			en = "Tuber Soil",
+		}, {
+			name = "cavepatate:peel_turf",
+			fr = "Tourbe de pelures",
+			en = "Peel Turf",
+		}, {
+			name = "cavepatate:blighted_peel_turf",
+			fr = "Tourbe de pelures flétrie",
+			en = "Blighted Peel Turf",
+		}, {
+			name = "cavepatate:blighted_potato_block",
+			fr = "Bloc de patate vénéneuse",
+			en = "Blighted Potato Block",
+			lumiere = 2,
+		}, {
+			name = "cavepatate:blighted_potato_block_compressed",
+			fr = "Bloc de patate vénéneuse compressé",
+			en = "Compressed Blighted Potato Block",
+			lumiere = 3,
+		}, {
+			name = "cavepatate:blighted_potato_block_double",
+			fr = "Bloc de patate vénéneuse doublement compressé",
+			en = "Double Compressed Blighted Potato Block",
+			lumiere = 4,
+		}, {
+			name = "cavepatate:blighted_potato_block_quadruple",
+			fr = "Bloc de patate vénéneuse quadruplement compressé",
+			en = "Quadruple Compressed Blighted Potato Block",
+			lumiere = 6,
+		}, {
+			name = "cavepatate:blighted_potato_block_triple",
+			fr = "Bloc de patate vénéneuse triplement compressé",
+			en = "Triple Compressed Blighted Potato Block",
+			lumiere = 5,
+		}, {
+			name = "cavepatate:potato_block",
+			fr = "Bloc de patates",
+			en = "Block of Potatoes",
+		}, {
+			name = "cavepatate:potato_flesh",
+			fr = "Chair de patate",
+			en = "Potato Flesh",
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
+			name = "cavepatate:blighted_mash",
+			fr = "Purée vénéneuse",
+			en = "Blighted Mashed Potato",
+		}, {
+			name = "cavepatate:blighted_head",
+			fr = "Tête de patate vénéneuse",
+			en = "Blighted Potato Head",
+		}, {
+			name = "cavepatate:peel_block",
+			fr = "Bloc de pelures",
+			en = "Peel Block",
+		}, {
+			name = "cavepatate:peel_carpet",
+			fr = "Tapis de pelures",
+			en = "Peel Carpet",
+		}, {
+			name = "cavepatate:charred_brick",
+			fr = "Briques de patate calcinée",
+			en = "Charred Potato Bricks",
+			formes = 50,
+		}, {
+			name = "cavepatate:baked_brick",
+			fr = "Briques de patate cuite",
+			en = "Baked Potato Bricks",
+			formes = 50,
+		}, {
+			name = "cavepatate:stale_brick",
+			fr = "Briques de patate rassie",
+			en = "Stale Potato Bricks",
+			formes = 50,
+		}, {
+			name = "cavepatate:tuber_leaves",
+			fr = "Feuillage de tubercule",
+			en = "Tuber Leaves",
+		}, {
+			name = "cavepatate:tuber_fruit",
+			fr = "Fruit de tubercule",
+			en = "Tuber Fruit",
+			pv = {
+				fr = "3 PV, ou -2 une fois sur 3",
+				en = "3 HP, or -2 one time in 3",
+			},
+			lumiere = 12,
+		}, {
+			name = "cavepatate:tuber_planks",
+			fr = "Planches de tubercule",
+			en = "Tuber Planks",
+			formes = 49,
+		}, {
+			name = "cavepatate:tuber_sprout",
+			fr = "Pousse de tubercule",
+			en = "Tuber Sprout",
+		}, {
+			name = "cavepatate:tuber_pedicel",
+			fr = "Pédicelle de tubercule",
+			en = "Tuber Pedicel",
+		}, {
+			name = "cavepatate:tuber_stem",
+			fr = "Tige de tubercule",
+			en = "Tuber Stem",
+		}, {
+			name = "cavepatate:tuber_trapdoor",
+			fr = "Trappe en tubercule",
+			en = "Tuber Trapdoor",
+		}, {
+			name = "cavepatate:tuber_flower",
+			fr = "Fleur de tubercule",
+			en = "Tuber Flower",
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
+			name = "cavepatate:glow_sprout",
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+			lumiere = 9,
+		}, {
+			name = "cavepatate:mighty_potato",
+			fr = "Patate vigoureuse",
+			en = "Mighty Potato",
+			lumiere = 4,
+		}, {
+			name = "cavepatate:tuber_spike",
+			fr = "Pointe de tubercule",
+			en = "Tuber Spike",
+		}, {
+			name = "cavepatate:hanging_root",
+			fr = "Racine faible",
+			en = "Weak Root",
+		}, {
+			name = "cavepatate:strong_root",
+			fr = "Racine robuste",
+			en = "Strong Root",
+		}, {
+			name = "cavepatate:fryer",
+			fr = "Friteuse",
+			en = "Fryer",
+		}, {
+			name = "cavepatate:tuber_battery_off",
+			fr = "Pile à patates",
+			en = "Potato Battery",
+		}, {
+			name = "cavepatate:pedestal",
+			fr = "Piédestal",
+			en = "Pedestal",
+		}, {
+			name = "cavepatate:refinery",
+			fr = "Raffinerie à patates",
+			en = "Potato Refinery",
+		}, {
+			name = "cavepatate:potato_slicer",
+			fr = "Trancheuse à patates",
+			en = "Potato Slicer",
+		}, {
+			name = "cavepatate:floatater",
+			fr = "Tubercule flottant",
+			en = "Floating Tuber",
+			lumiere = 3,
+		}, {
+			name = "cavepatate:frying_oil_source",
+			fr = "Source d'huile de friture",
+			en = "Frying Oil Source",
+		}, {
+			name = "cavepatate:potato_cannon",
+			fr = "Canon à patate",
+			en = "Potato Cannon",
+		}, {
+			name = "cavepatate:tuber_door",
+			fr = "Porte en tubercule",
+			en = "Tuber Door",
+		}, {
+			name = "cavepatate:potato_oil",
+			fr = "Huile de patate",
+			en = "Potato Oil",
+		}},
+	}, {
+		type = "blocs",
+		blocs = {{
+			name = "cavepatate:toxic_oil",
+			fr = "Huile de patate toxique",
+			en = "Toxic Potato Oil",
+		}, {
+			name = "cavepatate:bucket_frying_oil",
+			fr = "Seau d'huile de friture",
+			en = "Frying Oil Bucket",
+		}, {
+			name = "cavepatate:potato_sticks",
+			fr = "Bâtonnets de patate crus",
+			en = "Raw Potato Sticks",
+			pv = 1,
+		}, {
+			name = "cavepatate:fries",
+			fr = "Frites",
+			en = "Fries",
+			pv = 6,
+		}, {
+			name = "cavepatate:hash_brown",
+			fr = "Galette de pelures",
+			en = "Hash Brown",
+			pv = 5,
+		}, {
+			name = "cavepatate:blighted_potato",
+			fr = "Patate vénéneuse",
+			en = "Blighted Potato",
+			pv = {
+				fr = "2 PV, ou -3 une fois sur 2",
+				en = "2 HP, or -3 one time in 2",
+			},
+		}, {
+			name = "cavepatate:potato_peel",
+			fr = "Pelure de patate",
+			en = "Potato Peel",
+		}, {
+			name = "cavepatate:toxic_sap",
+			fr = "Sève toxique",
+			en = "Toxic Sap",
+		}, {
+			name = "cavepatate:blighted_slice",
+			fr = "Tranche de patate vénéneuse",
+			en = "Blighted Potato Slice",
+			pv = {
+				fr = "1 PV, ou -2 une fois sur 2",
+				en = "1 HP, or -2 one time in 2",
+			},
+		}, {
+			name = "cavepatate:grappling_hook",
+			fr = "Grappin",
+			en = "Grappling Hook",
+		}},
+	}, {
+		type = "blanc",
+	}, {
+		type = "machines",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_machines_et_outils_a55d1_e39073ec.png",
+				w = 289,
+				h = 42,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_machines_and_tools_a55d1_e3a406dd.png",
+				w = 302,
+				h = 42,
+			},
+		},
+		intro = {
+			fr = "Dans les 12 chaumières de la cave relevée, j'ai trouvé 8 friteuses et 4 trancheuses. Ces machines ne tournent pas toutes seules : on les actionne, l'ingrédient à la main, et elles rendent leur produit sur-le-champ. Voici comment chacune marche, et à quoi elle sert.",
+			en = "In the 12 cottages of the surveyed cave I found 8 fryers and 4 slicers. These machines do not run by themselves: you work them with the ingredient in hand, and they hand back their product at once. Here is how each one works, and what it is for.",
+		},
+		items = {{
+			name = "cavepatate:fryer",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_friteuse_a55d12_04b8ab61.png",
+					w = 137,
+					h = 42,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_fryer_a55d12_fa532b33.png",
+					w = 93,
+					h = 50,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : on l'actionne en tenant des bâtonnets de patate crus ou une pelure ; elle rend des frites ou une galette de pelures, une pièce à chaque fois.\n\n<b>Pourquoi</b> : le four cuit aussi bâtonnets et pelures, mais en 3 secondes chacun et en brûlant du combustible ; la friteuse, c'est tout de suite. Les frites nourrissent (6 PV) et apprivoisent la Patatastrophe ; les galettes nourrissent aussi (5 PV).",
+				en = "<b>How</b>: work it while holding raw potato sticks or a peel; it gives fries or a hash brown, one piece each time.\n\n<b>Why</b>: the furnace also cooks sticks and peels, but in 3 seconds each and burning fuel; the fryer is instant. Fries feed you (6 HP) and tame the Patatastrophe; hash browns feed you too (5 HP).",
+			},
+			transformations = {{
+				entree = {
+					name = "cavepatate:potato_sticks",
+					n = 1,
+					fr = "Bâtonnets de patate crus",
+					en = "Raw Potato Sticks",
+				},
+				avec = {},
+				sorties = {{
+					name = "cavepatate:fries",
+					n = 1,
+					fr = "Frites",
+					en = "Fries",
+				}},
+			}, {
+				entree = {
+					name = "cavepatate:potato_peel",
+					n = 1,
+					fr = "Pelure de patate",
+					en = "Potato Peel",
+				},
+				avec = {},
+				sorties = {{
+					name = "cavepatate:hash_brown",
+					n = 1,
+					fr = "Galette de pelures",
+					en = "Hash Brown",
+				}},
+			}},
+			munitions = {},
+			h = 4.03,
+		}, {
+			name = "cavepatate:potato_slicer",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_trancheuse_patates_a55d1_d6e109e5.png",
+					w = 340,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_potato_slicer_a55d12_64cb5c14.png",
+					w = 211,
+					h = 41,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : une pomme de terre donne 4 bâtonnets crus et une pelure ; une patate vénéneuse, 3 tranches.\n\n<b>Pourquoi</b> : elle fournit les bâtonnets, que la friteuse change en frites, et les pelures : blocs de pelures, tapis, galettes. Les tranches se mangent à vos risques, ou se tirent au canon.",
+				en = "<b>How</b>: a potato gives 4 raw sticks and a peel; a Blighted Potato, 3 slices.\n\n<b>Why</b>: it supplies the sticks, which the fryer turns into fries, and the peels: peel blocks, carpets, hash browns. The slices can be eaten at your own risk, or fired from the cannon.",
+			},
+			transformations = {{
+				entree = {
+					name = "farming:potato",
+					n = 1,
+					fr = "Pomme de terre",
+					en = "Potato",
+				},
+				avec = {},
+				sorties = {{
+					name = "cavepatate:potato_sticks",
+					n = 4,
+					fr = "Bâtonnets de patate crus",
+					en = "Raw Potato Sticks",
+				}, {
+					name = "cavepatate:potato_peel",
+					n = 1,
+					fr = "Pelure de patate",
+					en = "Potato Peel",
+				}},
+			}, {
+				entree = {
+					name = "cavepatate:blighted_potato",
+					n = 1,
+					fr = "Patate vénéneuse",
+					en = "Blighted Potato",
+				},
+				avec = {},
+				sorties = {{
+					name = "cavepatate:blighted_slice",
+					n = 3,
+					fr = "Tranche de patate vénéneuse",
+					en = "Blighted Potato Slice",
+				}},
+			}},
+			munitions = {},
+			h = 3.37,
+		}},
+	}, {
+		type = "machines",
+		items = {{
+			name = "cavepatate:refinery",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_raffinerie_patates_a55d1_b2414786.png",
+					w = 319,
+					h = 51,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_potato_refinery_a55d12_d3d0b608.png",
+					w = 252,
+					h = 51,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : on l'actionne avec 4 pommes de terre en main et une bouteille de verre vide dans le sac ; elle rend une huile de patate. Avec 4 patates vénéneuses, une huile toxique.\n\n<b>Pourquoi</b> : l'huile de patate sert à construire une friteuse, l'huile toxique une pile à patates.",
+				en = "<b>How</b>: work it with 4 potatoes in hand and an empty glass bottle in your bag; it gives Potato Oil. With 4 Blighted Potatoes, Toxic Potato Oil.\n\n<b>Why</b>: Potato Oil is needed to build a fryer, Toxic Potato Oil to build a Potato Battery.",
+			},
+			transformations = {{
+				entree = {
+					name = "farming:potato",
+					n = 4,
+					fr = "Pomme de terre",
+					en = "Potato",
+				},
+				avec = {{
+					name = "vessels:glass_bottle",
+					n = 1,
+					fr = "Bouteille de verre vide",
+					en = "Empty Glass Bottle",
+				}},
+				sorties = {{
+					name = "cavepatate:potato_oil",
+					n = 1,
+					fr = "Huile de patate",
+					en = "Potato Oil",
+				}},
+			}, {
+				entree = {
+					name = "cavepatate:blighted_potato",
+					n = 4,
+					fr = "Patate vénéneuse",
+					en = "Blighted Potato",
+				},
+				avec = {{
+					name = "vessels:glass_bottle",
+					n = 1,
+					fr = "Bouteille de verre vide",
+					en = "Empty Glass Bottle",
+				}},
+				sorties = {{
+					name = "cavepatate:toxic_oil",
+					n = 1,
+					fr = "Huile de patate toxique",
+					en = "Toxic Potato Oil",
+				}},
+			}},
+			munitions = {},
+			h = 3.37,
+		}, {
+			name = "cavepatate:tuber_battery_off",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_pile_patates_a55d12_e36b2176.png",
+					w = 222,
+					h = 50,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_potato_battery_a55d12_693e4372.png",
+					w = 238,
+					h = 49,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : on l'allume ou on l'éteint d'un geste. Allumée, elle éclaire (lumière 8) et électrise qui se tient dessus : 2 PV par seconde.\n\n<b>Pourquoi</b> : une lampe qu'on éteint quand on veut, ou un mauvais tour à qui marche dessus.",
+				en = "<b>How</b>: a gesture switches it on or off. On, it lights up (light 8) and shocks whoever stands on it: 2 HP per second.\n\n<b>Why</b>: a lamp you switch off whenever you like, or a nasty surprise for whoever steps on it.",
+			},
+			transformations = {},
+			munitions = {},
+			h = 2.32,
+		}, {
+			name = "cavepatate:pedestal",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_pidestal_a55d12_ae867e56.png",
+					w = 150,
+					h = 42,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_pedestal_a55d12_1ede55b6.png",
+					w = 140,
+					h = 42,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : tout seul, il ne fait rien ; c'est un socle, qu'on trouve devant les arches, sur les autels des germes et dans les églises.\n\n<b>Pourquoi</b> : sauf dans l'arène. Posez une Tête de patate vénéneuse sur chacun des quatre piédestaux du premier gradin : au quatrième, l'arène gronde 3 secondes et la Purulente sort du sol. Chaque Tuberculon lâche deux têtes : il en faut donc deux.",
+				en = "<b>How</b>: on its own it does nothing; it is a stand, found in front of the arches, on the sprout shrines and in the churches.\n\n<b>Why</b>: except in the arena. Put a Blighted Potato Head on each of the four pedestals of the first tier: at the fourth, the arena rumbles for 3 seconds and La Purulente rises from the ground. Each Tuberculon drops two heads, so you need two of them.",
+			},
+			transformations = {},
+			munitions = {},
+			h = 2.98,
+		}},
+	}, {
+		type = "machines",
+		items = {{
+			name = "cavepatate:floatater",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_tubercule_flottant_a55d1_dd5ff1a6.png",
+					w = 294,
+					h = 44,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_floating_tuber_a55d12_8ead0a64.png",
+					w = 236,
+					h = 50,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : on l'actionne, et il s'élève d'un bloc toutes les 0,4 seconde, jusqu'à 32 blocs, en emportant la pile posée dessus (8 blocs au plus, ni coffre ni bloc qui garde quelque chose). Il s'arrête au premier obstacle.\n\n<b>Pourquoi</b> : un monte-charge, pour hisser des blocs vers la voûte. Il luit un peu (lumière 3).",
+				en = "<b>How</b>: work it and it rises one block every 0.4 seconds, up to 32 blocks, carrying the stack placed on it (8 blocks at most, no chest and no block that holds anything). It stops at the first obstacle.\n\n<b>Why</b>: a goods lift, to haul blocks up toward the vault. It glows a little (light 3).",
+			},
+			transformations = {},
+			munitions = {},
+			h = 2.98,
+		}, {
+			name = "cavepatate:grappling_hook",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_grappin_a55d12_51660bb3.png",
+					w = 130,
+					h = 49,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_grappling_hook_a55d12_c407255f.png",
+					w = 245,
+					h = 50,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : on le lance jusqu'à 24 blocs. Planté dans un bloc, il vous tire jusque-là : visez le haut d'une corniche pour y prendre pied. Planté dans un Tuberculon, il vous hisse sur son dos. 200 lancers.\n\n<b>Pourquoi</b> : ces caves ont plus de cent blocs de haut ; c'est le moyen le plus rapide de gagner les hauteurs, et le seul de monter un Tuberculon.",
+				en = "<b>How</b>: throw it up to 24 blocks. Caught in a block, it pulls you there: aim at the top of a ledge to land on it. Caught in a Tuberculon, it hauls you onto its back. 200 throws.\n\n<b>Why</b>: these caves are over a hundred blocks high; it is the fastest way up, and the only way to ride a Tuberculon.",
+			},
+			transformations = {},
+			munitions = {},
+			h = 2.98,
+		}, {
+			name = "cavepatate:potato_cannon",
+			titre = {
+				fr = {
+					tex = "cavesfantastiques_t_sous_canon_patate_a55d12_de18a59f.png",
+					w = 244,
+					h = 49,
+				},
+				en = {
+					tex = "cavesfantastiques_t_sous_potato_cannon_a55d12_6e1e0133.png",
+					w = 238,
+					h = 40,
+				},
+			},
+			texte = {
+				fr = "<b>Comment</b> : la Purulente le lâche en mourant ; il ne se fabrique pas. Il tire le premier produit de la patate trouvé dans le sac. 100 tirs ; deux canons usés n'en font qu'un, réparé.\n\n<b>Pourquoi</b> : chaque munition a son effet : la patate vénéneuse empoisonne, la vigoureuse frappe le plus fort (12), les frites partent par trois, germes et fruits font luire, la sève ralentit, le bloc de patates se pose.",
+				en = "<b>How</b>: La Purulente drops it when she dies; it cannot be crafted. It fires the first potato product found in your bag. 100 shots; two worn cannons make a single repaired one.\n\n<b>Why</b>: each ammo has its effect: a Blighted Potato poisons, a Mighty Potato hits hardest (12), fries fly three at a time, sprouts and fruits make the target glow, sap slows down, a Block of Potatoes lands as a block.",
+			},
+			transformations = {},
+			munitions = {{
+				name = "cavepatate:blighted_potato",
+				fr = "Patate vénéneuse : 5 dégâts, empoisonne (8 s)",
+				en = "Blighted Potato: 5 damage, poisons (8 s)",
+			}, {
+				name = "cavepatate:mighty_potato",
+				fr = "Patate vigoureuse : 12 dégâts",
+				en = "Mighty Potato: 12 damage",
+			}, {
+				name = "cavepatate:blighted_slice",
+				fr = "Tranche de patate vénéneuse : 4 dégâts",
+				en = "Blighted Potato Slice: 4 damage",
+			}, {
+				name = "cavepatate:hash_brown",
+				fr = "Galette de pelures : 5 dégâts",
+				en = "Hash Brown: 5 damage",
+			}, {
+				name = "cavepatate:potato_sticks",
+				fr = "Bâtonnets de patate crus : 2 dégâts",
+				en = "Raw Potato Sticks: 2 damage",
+			}, {
+				name = "cavepatate:fries",
+				fr = "Frites : 3 dégâts, 3 projectiles",
+				en = "Fries: 3 damage, 3 projectiles",
+			}, {
+				name = "cavepatate:glow_sprout",
+				fr = "Germe luisant : 2 dégâts, 2 projectiles, fait luire (10 s)",
+				en = "Glowing Sprout: 2 damage, 2 projectiles, makes glow (10 s)",
+			}, {
+				name = "cavepatate:tuber_fruit",
+				fr = "Fruit de tubercule : 5 dégâts, fait luire (5 s)",
+				en = "Tuber Fruit: 5 damage, makes glow (5 s)",
+			}, {
+				name = "cavepatate:toxic_sap",
+				fr = "Sève toxique : 6 dégâts, ralentit (8 s)",
+				en = "Toxic Sap: 6 damage, slows down (8 s)",
+			}, {
+				name = "cavepatate:potato_block",
+				fr = "Bloc de patates : 8 dégâts, se pose en bloc",
+				en = "Block of Potatoes: 8 damage, lands as a block",
+			}},
+			h = 4.03,
+		}},
+	}, {
+		type = "recettes",
+		titre = {
+			fr = {
+				tex = "cavesfantastiques_t_sous_recettes_a55d12_11f07f06.png",
+				w = 134,
+				h = 41,
+			},
+			en = {
+				tex = "cavesfantastiques_t_sous_recipes_a55d12_35e60b24.png",
+				w = 121,
+				h = 49,
+			},
+		},
+		intro = {
+			fr = "Le canon ne se fabrique pas : la seule recette qui le donne réunit deux canons usés. Ce que transforment la friteuse, la trancheuse et la raffinerie est dessiné avec les machines.",
+			en = "The cannon cannot be crafted: the only recipe that gives one combines two worn cannons. What the fryer, the slicer and the refinery turn out is drawn with the machines.",
+		},
+		recettes = {{
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_compressed", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:blighted_potato_block",
+			nombre = 9,
+			fr = "Bloc de patate vénéneuse",
+			en = "Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato", "cavepatate:blighted_potato", "cavepatate:blighted_potato"}, {"cavepatate:blighted_potato", "cavepatate:blighted_potato", "cavepatate:blighted_potato"}, {"cavepatate:blighted_potato", "cavepatate:blighted_potato", "cavepatate:blighted_potato"}},
+			sortie = "cavepatate:blighted_potato_block",
+			nombre = 1,
+			fr = "Bloc de patate vénéneuse",
+			en = "Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_double", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:blighted_potato_block_compressed",
+			nombre = 9,
+			fr = "Bloc de patate vénéneuse compressé",
+			en = "Compressed Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block", "cavepatate:blighted_potato_block", "cavepatate:blighted_potato_block"}, {"cavepatate:blighted_potato_block", "cavepatate:blighted_potato_block", "cavepatate:blighted_potato_block"}, {"cavepatate:blighted_potato_block", "cavepatate:blighted_potato_block", "cavepatate:blighted_potato_block"}},
+			sortie = "cavepatate:blighted_potato_block_compressed",
+			nombre = 1,
+			fr = "Bloc de patate vénéneuse compressé",
+			en = "Compressed Blighted Potato Block",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_triple", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:blighted_potato_block_double",
+			nombre = 9,
+			fr = "Bloc de patate vénéneuse doublement compressé",
+			en = "Double Compressed Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_compressed", "cavepatate:blighted_potato_block_compressed", "cavepatate:blighted_potato_block_compressed"}, {"cavepatate:blighted_potato_block_compressed", "cavepatate:blighted_potato_block_compressed", "cavepatate:blighted_potato_block_compressed"}, {"cavepatate:blighted_potato_block_compressed", "cavepatate:blighted_potato_block_compressed", "cavepatate:blighted_potato_block_compressed"}},
+			sortie = "cavepatate:blighted_potato_block_double",
+			nombre = 1,
+			fr = "Bloc de patate vénéneuse doublement compressé",
+			en = "Double Compressed Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_triple", "cavepatate:blighted_potato_block_triple", "cavepatate:blighted_potato_block_triple"}, {"cavepatate:blighted_potato_block_triple", "cavepatate:blighted_potato_block_triple", "cavepatate:blighted_potato_block_triple"}, {"cavepatate:blighted_potato_block_triple", "cavepatate:blighted_potato_block_triple", "cavepatate:blighted_potato_block_triple"}},
+			sortie = "cavepatate:blighted_potato_block_quadruple",
+			nombre = 1,
+			fr = "Bloc de patate vénéneuse quadruplement compressé",
+			en = "Quadruple Compressed Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_quadruple", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:blighted_potato_block_triple",
+			nombre = 9,
+			fr = "Bloc de patate vénéneuse triplement compressé",
+			en = "Triple Compressed Blighted Potato Block",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block_double", "cavepatate:blighted_potato_block_double", "cavepatate:blighted_potato_block_double"}, {"cavepatate:blighted_potato_block_double", "cavepatate:blighted_potato_block_double", "cavepatate:blighted_potato_block_double"}, {"cavepatate:blighted_potato_block_double", "cavepatate:blighted_potato_block_double", "cavepatate:blighted_potato_block_double"}},
+			sortie = "cavepatate:blighted_potato_block_triple",
+			nombre = 1,
+			fr = "Bloc de patate vénéneuse triplement compressé",
+			en = "Triple Compressed Blighted Potato Block",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "forme",
+			grille = {{"farming:potato", "farming:potato", "farming:potato"}, {"farming:potato", "farming:potato", "farming:potato"}, {"farming:potato", "farming:potato", "farming:potato"}},
+			sortie = "cavepatate:potato_block",
+			nombre = 1,
+			fr = "Bloc de patates",
+			en = "Block of Potatoes",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:potato_peel", "cavepatate:potato_peel", "cavepatate:potato_peel"}, {"cavepatate:potato_peel", "cavepatate:potato_peel", "cavepatate:potato_peel"}, {"cavepatate:potato_peel", "cavepatate:potato_peel", "cavepatate:potato_peel"}},
+			sortie = "cavepatate:peel_block",
+			nombre = 1,
+			fr = "Bloc de pelures",
+			en = "Peel Block",
+		}, {
+			type = "forme",
+			grille = {{"farming:baked_potato", "farming:baked_potato", ""}, {"farming:baked_potato", "farming:baked_potato", ""}, {"", "", ""}},
+			sortie = "cavepatate:baked_brick",
+			nombre = 1,
+			fr = "Briques de patate cuite",
+			en = "Baked Potato Bricks",
+		}, {
+			type = "sans forme",
+			grille = {{"cavepatate:blighted_potato", "cavepatate:blighted_potato", "farming:baked_potato"}, {"farming:baked_potato", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:stale_brick",
+			nombre = 1,
+			fr = "Briques de patate rassie",
+			en = "Stale Potato Bricks",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:tuberstone", "cavepatate:tuberstone", ""}, {"cavepatate:tuberstone", "cavepatate:tuberstone", ""}, {"", "", ""}},
+			sortie = "cavepatate:tuberstone_brick",
+			nombre = 4,
+			fr = "Briques de tubercule",
+			en = "Tuberstone Bricks",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "sans forme",
+			grille = {{"cavepatate:potato_cannon", "cavepatate:potato_cannon", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:potato_cannon",
+			nombre = 1,
+			fr = "Canon à patate",
+			en = "Potato Cannon",
+		}, {
+			type = "forme",
+			grille = {{"farming:potato", "farming:potato", ""}, {"farming:potato", "farming:potato", ""}, {"", "", ""}},
+			sortie = "cavepatate:potato_flesh",
+			nombre = 1,
+			fr = "Chair de patate",
+			en = "Potato Flesh",
+		}, {
+			type = "forme",
+			grille = {{"default:steel_ingot", "", "default:steel_ingot"}, {"default:steel_ingot", "cavepatate:potato_oil", "default:steel_ingot"}, {"cavepatate:tuber_planks", "cavepatate:tuber_planks", "cavepatate:tuber_planks"}},
+			sortie = "cavepatate:fryer",
+			nombre = 1,
+			fr = "Friteuse",
+			en = "Fryer",
+		}, {
+			type = "sans forme",
+			grille = {{"farming:potato", "cavepatate:toxic_sap", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:glow_sprout",
+			nombre = 2,
+			fr = "Germe luisant",
+			en = "Glowing Sprout",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:tuber_spike", "", "cavepatate:tuber_spike"}, {"cavepatate:strong_root", "cavepatate:tuber_pedicel", "cavepatate:strong_root"}, {"", "cavepatate:strong_root", ""}},
+			sortie = "cavepatate:grappling_hook",
+			nombre = 1,
+			fr = "Grappin",
+			en = "Grappling Hook",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "sans forme",
+			grille = {{"cavepatate:potato_block", "cavepatate:toxic_sap", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:mighty_potato",
+			nombre = 1,
+			fr = "Patate vigoureuse",
+			en = "Mighty Potato",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:blighted_potato_block", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:blighted_potato",
+			nombre = 9,
+			fr = "Patate vénéneuse",
+			en = "Blighted Potato",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:peel_block", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:potato_peel",
+			nombre = 9,
+			fr = "Pelure de patate",
+			en = "Potato Peel",
+		}, {
+			type = "forme",
+			grille = {{"default:copper_ingot", "cavepatate:toxic_oil", "default:copper_ingot"}, {"cavepatate:potato_block", "cavepatate:potato_block", "cavepatate:potato_block"}, {"", "", ""}},
+			sortie = "cavepatate:tuber_battery_off",
+			nombre = 1,
+			fr = "Pile à patates",
+			en = "Potato Battery",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:baked_brick", "cavepatate:baked_brick", "cavepatate:baked_brick"}, {"", "cavepatate:starchstone", ""}, {"cavepatate:starchstone", "cavepatate:starchstone", "cavepatate:starchstone"}},
+			sortie = "cavepatate:pedestal",
+			nombre = 1,
+			fr = "Piédestal",
+			en = "Pedestal",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "forme",
+			grille = {{"cavepatate:tuber_stem", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:tuber_planks",
+			nombre = 4,
+			fr = "Planches de tubercule",
+			en = "Tuber Planks",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:tuber_planks", "cavepatate:tuber_planks", ""}, {"cavepatate:tuber_planks", "cavepatate:tuber_planks", ""}, {"cavepatate:tuber_planks", "cavepatate:tuber_planks", ""}},
+			sortie = "cavepatate:tuber_door",
+			nombre = 1,
+			fr = "Porte en tubercule",
+			en = "Tuber Door",
+		}, {
+			type = "sans forme",
+			grille = {{"cavepatate:blighted_potato", "cavepatate:blighted_potato", "cavepatate:blighted_potato"}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:blighted_mash",
+			nombre = 2,
+			fr = "Purée vénéneuse",
+			en = "Blighted Mashed Potato",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:tuber_stem", "", ""}, {"cavepatate:tuber_stem", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:tuber_pedicel",
+			nombre = 4,
+			fr = "Pédicelle de tubercule",
+			en = "Tuber Pedicel",
+		}, {
+			type = "forme",
+			grille = {{"default:copper_ingot", "default:glass", "default:copper_ingot"}, {"default:copper_ingot", "", "default:copper_ingot"}, {"cavepatate:starchstone", "cavepatate:starchstone", "cavepatate:starchstone"}},
+			sortie = "cavepatate:refinery",
+			nombre = 1,
+			fr = "Raffinerie à patates",
+			en = "Potato Refinery",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "forme",
+			grille = {{"cavepatate:potato_gratings", "cavepatate:potato_gratings", ""}, {"cavepatate:potato_gratings", "cavepatate:potato_gratings", ""}, {"", "", ""}},
+			sortie = "cavepatate:starchstone",
+			nombre = 1,
+			fr = "Roche d'amidon",
+			en = "Starchstone",
+		}, {
+			type = "sans forme",
+			grille = {{"cavepatate:starchstone", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:potato_gratings",
+			nombre = 4,
+			fr = "Râpure de patate",
+			en = "Potato Gratings",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:potato_peel", "cavepatate:potato_peel", "cavepatate:potato_peel"}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:peel_carpet",
+			nombre = 6,
+			fr = "Tapis de pelures",
+			en = "Peel Carpet",
+		}, {
+			type = "forme",
+			grille = {{"default:steel_ingot", "default:steel_ingot", "default:steel_ingot"}, {"", "default:steel_ingot", ""}, {"cavepatate:starchstone", "cavepatate:starchstone", "cavepatate:starchstone"}},
+			sortie = "cavepatate:potato_slicer",
+			nombre = 1,
+			fr = "Trancheuse à patates",
+			en = "Potato Slicer",
+		}, {
+			type = "forme",
+			grille = {{"cavepatate:tuber_planks", "cavepatate:tuber_planks", "cavepatate:tuber_planks"}, {"cavepatate:tuber_planks", "cavepatate:tuber_planks", "cavepatate:tuber_planks"}, {"", "", ""}},
+			sortie = "cavepatate:tuber_trapdoor",
+			nombre = 2,
+			fr = "Trappe en tubercule",
+			en = "Tuber Trapdoor",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "sans forme",
+			grille = {{"cavepatate:potato_flesh", "cavepatate:potato_flesh", "cavepatate:potato_block"}, {"cavepatate:toxic_sap", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:floatater",
+			nombre = 1,
+			fr = "Tubercule flottant",
+			en = "Floating Tuber",
+		}, {
+			type = "cuisson",
+			grille = {{"cavepatate:baked_brick", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:charred_brick",
+			nombre = 1,
+			fr = "Briques de patate calcinée",
+			en = "Charred Potato Bricks",
+		}, {
+			type = "cuisson",
+			grille = {{"cavepatate:tuber_soil", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:baked_brick",
+			nombre = 1,
+			fr = "Briques de patate cuite",
+			en = "Baked Potato Bricks",
+		}, {
+			type = "cuisson",
+			grille = {{"cavepatate:potato_sticks", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:fries",
+			nombre = 1,
+			fr = "Frites",
+			en = "Fries",
+		}, {
+			type = "cuisson",
+			grille = {{"cavepatate:potato_peel", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:hash_brown",
+			nombre = 1,
+			fr = "Galette de pelures",
+			en = "Hash Brown",
+		}},
+	}, {
+		type = "recettes",
+		recettes = {{
+			type = "cuisson",
+			grille = {{"cavepatate:tuberstone_rubble", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "cavepatate:tuberstone",
+			nombre = 1,
+			fr = "Roche-tubercule",
+			en = "Tuberstone",
+		}, {
+			type = "cuisson",
+			grille = {{"cavepatate:potato_gratings", "", ""}, {"", "", ""}, {"", "", ""}},
+			sortie = "default:glass",
+			nombre = 1,
+			fr = "Verre",
+			en = "Glass",
+		}},
 	}},
 	onglets = {
 		sommaire = {
@@ -4581,6 +6748,11 @@ return {
 			tex = "cavesfantastiques_t_note_palocaves_36281e_34119c3a.png",
 			w = 161,
 			h = 38,
+		},
+		cavepatate = {
+			tex = "cavesfantastiques_t_note_caves_patates_36281e_c18aab73.png",
+			w = 226,
+			h = 45,
 		},
 	},
 }

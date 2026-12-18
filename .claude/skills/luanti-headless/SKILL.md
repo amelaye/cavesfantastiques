@@ -1,6 +1,6 @@
 ---
 name: luanti-headless
-description: Faire tourner le vrai Luanti 5.18 en headless pour le guide des Caves friandises et des Paléocaves - inventaire du contenu, recettes, nourriture, comportement et apprivoisement des créatures, butins des coffres, génération réelle d'une cave (coupe, plan, repères), export d'une zone pour les photos F12. À utiliser pour toute question « que fait vraiment le jeu ? » et pour rafraîchir data/ après une modification des mods.
+description: Faire tourner le vrai Luanti 5.18 en headless pour le guide des Caves friandises, des Paléocaves et des Caves patates - inventaire du contenu, recettes, nourriture, comportement et apprivoisement des créatures, butins des coffres, génération réelle d'une cave (coupe, plan, repères), export d'une zone pour les photos F12. À utiliser pour toute question « que fait vraiment le jeu ? » et pour rafraîchir data/ après une modification des mods.
 ---
 
 # Simuler Luanti en headless
@@ -32,6 +32,7 @@ Variables : `SEED` (42), `TIMEOUT`, `ONLY=friandises` (un seul mod étudié), `K
 | `creatures` | chaque créature dans une cage de verre : déplacements, animations, puis apprivoisement avec son aliment | `creatures.json` |
 | `butins` | 500 coffres de chaque sorte remplis par les vraies fonctions des mods : % de présence, quantités | `butins.json` |
 | `cavite` | une Cave friandise générée : liste des 8 caves, coupe, plan du sol (`mode=complete`), repères (coffres, sundrops...) | `cavite.json`, `coupe_*.json`, `carte.json`, `reperes.json` |
+| `patates` | une Cave patate générée (`mode=complete axe=xz`) : les 4 caves de la carte avec leurs hameaux et leur arène, coupe, plan, repères (coffres, piédestaux, foyers des créatures, friteuses) | `caves.json`, `cave.json`, `coupe_*.json`, `carte.json`, `reperes.json`, `noeuds.json` |
 | `caverne` | une Paléocave générée (`niveau=1..5`, `demi=`, `cible=volcan`) : coupe, plan, créatures placées | `cavernes.json`, `coupe_*.json`, `carte.json`, `creatures.json` |
 | `zone` | une boîte quelconque `x1= y1= z1= x2= y2= z2=` : coupe, plan, comptage, recherche de nœuds | `zone.json`... |
 | `vue` | export d'une zone pour les photos F12 (blocs, lumière, créatures) : voir le skill `guide-photos-f12` | `vue.json`, `noeuds.bin.z`, `lumiere.bin.z` |
@@ -42,7 +43,7 @@ Durées constatées : chargement 10 s, inventaire 9 s, créatures 40 s, une cave
 ## Environnement
 - Luanti 5.18.0 (`/Applications/luanti.app`), jeu Minetest Game de `~/Library/Application Support/minetest/games`.
 - Le mod du projet (`projet cavesfantastiques .` dans `sim.conf`) et les mods étudiés, lus **en direct et jamais
-  modifiés** : `../Friandises` (friandises), `../Prehistocave` (paleocave).
+  modifiés** : `../Friandises` (friandises), `../Prehistocave` (paleocave), `../Cavepatate` (cavepatate).
 - Dépendances : copies figées dans `.deps/mods/` (PaleoTest, mobkit, mob_core, Mobs Redo, Farming Redo, More Blocks),
   faites par `.claude/sim/deps.sh` depuis `~/Documents/Awards/.audit_src` (aucun téléchargement). `.deps/MANIFEST.txt`
   donne l'origine et la révision de chacune.

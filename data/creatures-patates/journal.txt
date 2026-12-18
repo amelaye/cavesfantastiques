@@ -1,0 +1,28 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 11.6529 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « creatures » : départ
+ACTION[Server]: [cfsim] 5 créatures : cavepatate:fun_fry cavepatate:germinator cavepatate:patatastrophe cavepatate:purulente cavepatate:tuberculon
+ACTION[Server]: [cfsim] génération de (-1,999,-1) à (86,1027,17)
+ACTION[Emerge-0]: [cfsim] génération : 11 % (63 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 31 % (63 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 52 % (63 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 73 % (63 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 93 % (63 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 2.1 s (63 blocs de 16³)
+ACTION[Server]: [cfsim] cavepatate:fun_fry                 sol   dist=14.4 vivante=true anims=walk=10 stand=10 apprivoisée en 4 repas
+ACTION[Server]: [cfsim] cavepatate:germinator              sol   dist=13.1 vivante=true anims=walk=14 stand=6 apprivoisée en 2 repas
+ACTION[Server]: [cfsim] cavepatate:patatastrophe           sol   dist=9.8 vivante=true anims=walk=12 stand=5 confused=3 apprivoisée en 4 repas
+ACTION[Server]: [cfsim] cavepatate:purulente               sol   dist=0.0 vivante=true anims=stand=18 rise=2
+ACTION[Server]: [cfsim] cavepatate:tuberculon              air   dist=57.7 vivante=false anims=walk=17
+ACTION[Server]: [cfsim] écrit creatures.json (35 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : 5 créatures simulées 20 s

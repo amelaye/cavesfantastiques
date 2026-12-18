@@ -1,6 +1,6 @@
 ---
 name: guide-photos-f12
-description: Photos à la première personne des Caves friandises et des Paléocaves, comme si un joueur appuyait sur F12 à un bel endroit - choisir le point de vue sur le plan de la cave, exporter la zone générée par le vrai moteur (scénario vue), puis la rendre en perspective avec la caméra headless (textures, lumière, brume, créatures). À utiliser pour toute « photo » ou « capture » d'une cave dans le guide.
+description: Photos à la première personne des Caves friandises, des Paléocaves et des Caves patates, comme si un joueur appuyait sur F12 à un bel endroit - choisir le point de vue sur le plan de la cave, exporter la zone générée par le vrai moteur (scénario vue), puis la rendre en perspective avec la caméra headless (textures, lumière, brume, créatures). À utiliser pour toute « photo » ou « capture » d'une cave dans le guide.
 ---
 
 # Photos F12
@@ -21,14 +21,18 @@ la vue nous-mêmes, à partir des blocs **réellement générés** par le moteur
    → `data/vue-<cave>-<lieu>/` : `vue.json` (dimensions, palette, créatures), `noeuds.bin`, `lumiere.bin`.
    Les créatures des Paléocaves sont celles du générateur. Pour les Caves friandises, la sonde peut poser les
    bonshommes en pain d'épices sur leurs repères, les poissons dans le soda et quelques oursons près des
-   regalisses (`creatures=1`), là où le mod les fait naître quand un joueur arrive.
+   regalisses (`creatures=1`), là où le mod les fait naître quand un joueur arrive. Pour les Caves patates
+   (`creatures=1`), la sonde appelle les fonctions d'apparition du mod sur ses marqueurs (Fun frites dans les
+   chaumières, Germinators aux terriers et autels, Patatastrophes aux potagers et silos). Une seule zone couvre toute
+   la cave relevée (`data/vue-patates/`) : les trois photos (hameau, arène, potager) y sont cadrées.
 3. **Textures** : `python3 .claude/outils/vue.py atlas data/vue-<cave>-<lieu>` (atlas des blocs et maillages des
    créatures, composés avec les vraies textures).
 4. **Rendu** : `node .claude/outils/camera.mjs data/vue-<cave>-<lieu> --oeil x,y,z --regard x,y,z
    [--fov 72] [--taille 1280x720] [--hud] --sortie guide/images/<cave>-<lieu>.png`
    Valeurs de Luanti : champ de vision 72°, portée 190 nœuds, lumière douce (smooth lighting) avec occlusion
    ambiante. Paléocaves : brume `rgb(64,86,52)` (vert sombre) qui commence à la moitié de la portée, saturation 1,1 (comme
-   `src/ambience.lua`). Caves friandises : ciel par défaut de Luanti sous terre. `--hud` ajoute la barre d'objets,
+   `src/ambience.lua`). Caves friandises : ciel par défaut de Luanti sous terre. Caves patates : brume dorée `#e9d89a` à 75 % de la
+   portée, ciel uni de la même couleur, saturation 1,1 (`Cavepatate/src/ambience.lua`). `--hud` ajoute la barre d'objets,
    les cœurs et le réticule, comme une vraie capture F12.
 
 ## Leçons des premiers cadrages

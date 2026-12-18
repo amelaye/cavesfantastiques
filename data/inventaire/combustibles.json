@@ -1,5 +1,29 @@
 [
 	{
+		"objet" : "cavepatate:potato_oil",
+		"temps" : 40
+	},
+	{
+		"objet" : "cavepatate:toxic_sap",
+		"temps" : 20
+	},
+	{
+		"objet" : "cavepatate:tuber_leaves",
+		"temps" : 4
+	},
+	{
+		"objet" : "cavepatate:tuber_planks",
+		"temps" : 7
+	},
+	{
+		"objet" : "cavepatate:tuber_sprout",
+		"temps" : 5
+	},
+	{
+		"objet" : "cavepatate:tuber_stem",
+		"temps" : 30
+	},
+	{
 		"objet" : "friandises:regalisse_sprout",
 		"temps" : 5
 	},

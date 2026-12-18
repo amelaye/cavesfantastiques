@@ -55,7 +55,7 @@
 		[
 			"action"
 		],
-		"interval" : 35,
+		"interval" : 27,
 		"label" : "friandises:gummy_bear spawning",
 		"max_y" : -500,
 		"min_y" : -5000,
@@ -78,7 +78,7 @@
 		[
 			"action"
 		],
-		"interval" : 28,
+		"interval" : 32,
 		"label" : "friandises:sweetish_fish spawning",
 		"max_y" : -500,
 		"min_y" : -5000,
@@ -99,7 +99,7 @@
 		[
 			"action"
 		],
-		"interval" : 31,
+		"interval" : 29,
 		"label" : "friandises:jelly_ring spawning",
 		"max_y" : -500,
 		"min_y" : -5000,
@@ -122,7 +122,7 @@
 		[
 			"action"
 		],
-		"interval" : 29,
+		"interval" : 33,
 		"label" : "friandises:gingerbread_hopper spawning",
 		"max_y" : -500,
 		"min_y" : -5000,

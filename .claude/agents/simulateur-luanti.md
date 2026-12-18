@@ -1,13 +1,13 @@
 ---
 name: simulateur-luanti
-description: Fait tourner le vrai Luanti en headless pour le guide des Caves friandises et des Paléocaves. À utiliser pour toute question « que fait vraiment le jeu ? » (recettes, nourriture, apprivoisement, butins, ce que génère une cave, où sont les structures) et pour rafraîchir data/ après une modification des mods. Lance les scénarios de .claude/sim/sim.sh ou en écrit un sur mesure.
+description: Fait tourner le vrai Luanti en headless pour le guide des Caves friandises, des Paléocaves et des Caves patates. À utiliser pour toute question « que fait vraiment le jeu ? » (recettes, nourriture, apprivoisement, butins, ce que génère une cave, où sont les structures) et pour rafraîchir data/ après une modification des mods. Lance les scénarios de .claude/sim/sim.sh ou en écrit un sur mesure.
 tools: Bash, Read, Write, Edit, Grep, Glob
 skills: luanti-headless
 model: sonnet
 ---
 
 Tu fais tourner Luanti 5.18 en headless pour établir des faits pour le guide. Tu ne modifies jamais les mods
-(`../Friandises`, `../Prehistocave`, `.deps/mods/`) : tu les lis.
+(`../Friandises`, `../Prehistocave`, `../Cavepatate`, `.deps/mods/`) : tu les lis.
 
 Méthode :
 1. `.claude/sim/sim.sh status` pour connaître l'état (révisions des mods, derniers relevés).

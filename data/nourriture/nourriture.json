@@ -1,5 +1,41 @@
 [
 	{
+		"mange" : true,
+		"name" : "cavepatate:blighted_potato",
+		"nom_fr" : "Patate v\u00e9n\u00e9neuse",
+		"pv" : -3
+	},
+	{
+		"mange" : true,
+		"name" : "cavepatate:blighted_slice",
+		"nom_fr" : "Tranche de patate v\u00e9n\u00e9neuse",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "cavepatate:fries",
+		"nom_fr" : "Frites",
+		"pv" : 6
+	},
+	{
+		"mange" : true,
+		"name" : "cavepatate:hash_brown",
+		"nom_fr" : "Galette de pelures",
+		"pv" : 5
+	},
+	{
+		"mange" : true,
+		"name" : "cavepatate:potato_sticks",
+		"nom_fr" : "B\u00e2tonnets de patate crus",
+		"pv" : 1
+	},
+	{
+		"mange" : true,
+		"name" : "cavepatate:tuber_fruit",
+		"nom_fr" : "Fruit de tubercule",
+		"pv" : -2
+	},
+	{
 		"mange" : false,
 		"name" : "cavesfantastiques:carnet",
 		"nom_fr" : "Carnet de voyage\nCaves friandises et Pal\u00e9ocaves"

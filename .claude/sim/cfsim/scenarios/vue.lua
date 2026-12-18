@@ -5,6 +5,8 @@
 --   Caves friandises (creatures=1) : elles ne naissent qu'à l'arrivée d'un joueur ; la sonde les pose là où le
 --   mod les fait naître : bonshommes sur leurs repères, poissons dans le soda, oursons près des regalisses,
 --   ronds de gelée sur le glaçage.
+--   Caves patates (creatures=1) : la sonde appelle les fonctions d'apparition du mod sur ses marqueurs (maisons
+--   des Fun frites, terriers des Germinators, repaires des Patatastrophes), comme quand un joueur arrive.
 -- Arguments : x1= y1= z1= x2= y2= z2= (boîte, obligatoire), creatures=1, sortie=vue-<nom> (dossier de data/)
 -- Résultats : vue.json (boîte, palette, créatures), noeuds.bin.z, lumiere.bin.z, param2.bin.z
 -- timeout: 900
@@ -95,6 +97,35 @@ local function friandises_creatures(p1, p2, rng, out)
 	end
 end
 
+-- Créatures des Caves patates : les fonctions d'apparition du mod (cavepatate.spawn_*), sur ses marqueurs.
+local POTATO_SPAWNERS = {
+	["cavepatate:fun_fry_spawn"] = "spawn_fun_fries",
+	["cavepatate:germinator_spawn"] = "spawn_germinators",
+	["cavepatate:patatastrophe_spawn"] = "spawn_patatastrophes",
+}
+local function potato_creatures(p1, p2)
+	local cp = rawget(_G, "cavepatate")
+	if not cp then
+		return 0
+	end
+	local markers = {}
+	for n in pairs(POTATO_SPAWNERS) do
+		markers[#markers + 1] = n
+	end
+	local found = sim.find_nodes(p1, p2, markers, 400)
+	local n = 0
+	for marker, fname in pairs(POTATO_SPAWNERS) do
+		for _, pos in ipairs(found[marker] or {}) do
+			if cp[fname] then
+				sim.forceload(pos, pos)
+				cp[fname](pos)
+				n = n + 1
+			end
+		end
+	end
+	return n
+end
+
 local finish
 
 sim.start(function()
@@ -179,6 +210,9 @@ sim.start(function()
 			sim.log("créatures posées par les générateurs : %d (après %d s)", n, waited)
 			finish()
 		end
+		if sim.bool("creatures", false) and rawget(_G, "cavepatate") then
+			sim.log("marqueurs de créatures des Caves patates : %d", potato_creatures(p1, p2))
+		end
 		finish = function()
 		local rng = PcgRandom(p1.x * 7 + p1.z * 13 + p1.y)
 		local list = {}
@@ -186,7 +220,9 @@ sim.start(function()
 			for _, pos in ipairs(a.positions) do
 				if pos.x >= p1.x and pos.x <= p2.x and pos.y >= p1.y and pos.y <= p2.y and pos.z >= p1.z
 						and pos.z <= p2.z then
-					list[#list + 1] = creature(name, pos, rng)
+					-- Caves patates : apparues au milieu du nœud d'air au-dessus du sol, elles s'y posent
+					local feet = name:find("^cavepatate:") and vector.offset(pos, 0, -0.49, 0) or pos
+					list[#list + 1] = creature(name, feet, rng)
 				end
 			end
 		end

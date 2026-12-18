@@ -18,6 +18,16 @@
 		"privs" : null
 	},
 	{
+		"description_en" : "Show the nearest potato cave",
+		"description_fr" : "Affiche la cave \u00e0 patates la plus proche",
+		"mod" : "cavepatate",
+		"name" : "cavepatate",
+		"privs" : 
+		{
+			"teleport" : true
+		}
+	},
+	{
 		"description_en" : "Show the nearest primordial cavern",
 		"description_fr" : "Affiche la caverne primordiale la plus proche",
 		"mod" : "paleocave",

@@ -31,8 +31,12 @@ SRC = os.path.join(ROOT, "src")
 WORK = os.path.join(os.environ.get("TMPDIR", "/tmp"), "cavesfantastiques_livre")
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 P = "cavesfantastiques_"
-CAVES = [("caves-friandises", "friandises", "#c2386f"), ("paleocaves", "paleocave", "#47772f")]
-NOMS = {"caves-friandises": "Caves friandises", "paleocaves": "Paléocaves"}
+CAVES = [("caves-friandises", "friandises", "#c2386f"), ("paleocaves", "paleocave", "#47772f"),
+         ("caves-patates", "cavepatate", "#a55d12")]
+NOMS = {"caves-friandises": "Caves friandises", "paleocaves": "Paléocaves", "caves-patates": "Caves patates"}
+# onglet de chaque chapitre (texture et couleur), du médaillon et des rubans de la couverture
+ONGLETS = {"friandises": ("onglet_friandises", "#e7a6c3"), "paleocave": ("onglet_paleo", "#b7d59c"),
+           "cavepatate": ("onglet_patates", "#f2c46b")}
 FONTS = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&'
          'family=Reenie+Beanie&display=block">')
 INK, BLUE = "#36281e", "#1f448c"
@@ -183,7 +187,7 @@ html,body{{margin:0;background:transparent}}
 </body></html>'''
     d["livre"] = save(chrome(book, 1600, 1000, os.path.join(WORK, "livre.png")), "livre")
     # onglets de couleur (le texte est un titre manuscrit posé dessus)
-    for name, color in (("onglet_sommaire", "#e8d9a8"), ("onglet_friandises", "#e7a6c3"), ("onglet_paleo", "#b7d59c")):
+    for name, color in [("onglet_sommaire", "#e8d9a8")] + list(ONGLETS.values()):
         html = (f'<html><body style="margin:0;background:transparent"><div style="position:absolute;left:4px;top:4px;'
                 f'width:300px;height:90px;background:{color};border-radius:16px 16px 0 0;'
                 f'box-shadow:1px -2px 4px rgba(0,0,0,.25)"></div></body></html>')
@@ -247,38 +251,49 @@ GOLD = "#e3c063"
 
 
 def medallion_svg(size=400):
-    """Médaillon émaillé et doré : à gauche les friandises, à droite la préhistoire."""
+    """Médaillon émaillé et doré, en trois parts : en haut à gauche les friandises, en haut à droite la
+    préhistoire, en bas les patates."""
     import math as m
     cx = cy = 200
     # spirale de la sucette
     pts = []
     for k in range(0, 200):
         t = k / 199 * 6.2 * m.pi
-        r = 2 + 3.5 * t
-        pts.append(f"{118 + r * m.cos(t):.1f},{150 + r * m.sin(t):.1f}")
+        r = 2 + 3.1 * t
+        pts.append(f"{112 + r * m.cos(t):.1f},{122 + r * m.sin(t):.1f}")
     spiral = "M" + " L".join(pts)
     # feuilles de la fougère
     leaves = []
-    for k in range(9):
-        t = k / 8
-        x, y = 300 + 26 * t, 300 - 120 * t
-        ln = 26 - 16 * t
-        leaves.append(f'<ellipse cx="{x - ln / 2:.1f}" cy="{y:.1f}" rx="{ln / 2:.1f}" ry="5" transform="rotate(-25 {x:.1f} {y:.1f})"/>')
-        leaves.append(f'<ellipse cx="{x + ln / 2:.1f}" cy="{y - 4:.1f}" rx="{ln / 2:.1f}" ry="5" transform="rotate(25 {x:.1f} {y:.1f})"/>')
+    for k in range(8):
+        t = k / 7
+        x, y = 328 + 16 * t, 236 - 86 * t
+        ln = 20 - 11 * t
+        leaves.append(f'<ellipse cx="{x - ln / 2:.1f}" cy="{y:.1f}" rx="{ln / 2:.1f}" ry="4.2" transform="rotate(-25 {x:.1f} {y:.1f})"/>')
+        leaves.append(f'<ellipse cx="{x + ln / 2:.1f}" cy="{y - 4:.1f}" rx="{ln / 2:.1f}" ry="4.2" transform="rotate(25 {x:.1f} {y:.1f})"/>')
     star = lambda x, y, r: (f'<path d="M{x},{y - r} Q{x + r * .2},{y - r * .2} {x + r},{y} Q{x + r * .2},{y + r * .2} '
                             f'{x},{y + r} Q{x - r * .2},{y + r * .2} {x - r},{y} Q{x - r * .2},{y - r * .2} {x},{y - r}Z"/>')
+    # les trois rayons dorés qui séparent les parts (du centre vers le bord), et leur tracé à l'envers
+    ray_up = "C188,160 212,120 200,80 C192,60 204,48 200,36 L200,0"
+    ray_right = "C232,206 262,232 290,248 C312,260 330,272 345,283 L400,315"
+    ray_left_back = "L55,283 C70,272 88,260 110,248 C138,232 168,206 200,200"
+    ray_right_back = "L345,283 C330,272 312,260 290,248 C262,232 232,206 200,200"
+    gauche = f"M200,200 {ray_up} L0,0 L0,315 {ray_left_back} Z"
+    droite = f"M200,200 {ray_up} L400,0 L400,315 {ray_right_back} Z"
+    bas = f"M200,200 {ray_right} L400,400 L0,400 L0,315 {ray_left_back} Z"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="{size}" height="{size}">
 <defs>
  <radialGradient id="rim" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fff3c2"/><stop offset=".45" stop-color="#e3c063"/>
   <stop offset=".8" stop-color="#a77a2a"/><stop offset="1" stop-color="#6e4d16"/></radialGradient>
  <linearGradient id="rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8c9dc"/><stop offset="1" stop-color="#d9709c"/></linearGradient>
  <linearGradient id="vert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7ecb9"/><stop offset="1" stop-color="#6f9f55"/></linearGradient>
- <linearGradient id="soda" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b78ae6"/><stop offset="1" stop-color="#6a3aa8"/></linearGradient>
+ <linearGradient id="dore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeab2"/><stop offset="1" stop-color="#dcae4c"/></linearGradient>
+ <linearGradient id="huile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3b244"/><stop offset="1" stop-color="#b47a1c"/></linearGradient>
  <linearGradient id="lave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#e2541c"/></linearGradient>
  <radialGradient id="reflet" cx="30%" cy="22%" r="60%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
  <clipPath id="disque"><circle cx="{cx}" cy="{cy}" r="160"/></clipPath>
- <clipPath id="gauche"><path d="M0,0 L205,0 C185,70 222,130 196,200 C176,262 214,330 198,400 L0,400Z"/></clipPath>
- <clipPath id="droite"><path d="M400,0 L205,0 C185,70 222,130 196,200 C176,262 214,330 198,400 L400,400Z"/></clipPath>
+ <clipPath id="gauche"><path d="{gauche}"/></clipPath>
+ <clipPath id="droite"><path d="{droite}"/></clipPath>
+ <clipPath id="bas"><path d="{bas}"/></clipPath>
  <filter id="ombre"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#2a1608" flood-opacity=".55"/></filter>
 </defs>
 <circle cx="{cx}" cy="{cy}" r="194" fill="url(#rim)" filter="url(#ombre)"/>
@@ -287,36 +302,65 @@ def medallion_svg(size=400):
 <g clip-path="url(#disque)">
  <g clip-path="url(#gauche)">
   <rect width="400" height="400" fill="url(#rose)"/>
-  <path d="M40,330 C90,300 150,320 210,300 L210,400 L40,400Z" fill="url(#soda)" opacity=".9"/>
   <g stroke="{GOLD}" stroke-width="3" stroke-linecap="round" fill="none">
-   <line x1="118" y1="190" x2="118" y2="300" stroke="#fffaf0" stroke-width="9"/><line x1="118" y1="190" x2="118" y2="300"/>
-   <circle cx="118" cy="150" r="44" fill="#fff6fb"/><path d="{spiral}" stroke="#e0457e" stroke-width="7"/><circle cx="118" cy="150" r="44"/>
-   <path d="M166,300 L166,182 C166,150 136,150 136,172" stroke="#fffaf0" stroke-width="15"/>
-   <path d="M166,300 L166,182 C166,150 136,150 136,172" stroke="#d8323f" stroke-width="15" stroke-dasharray="7 9" stroke-linecap="butt"/>
-   <path d="M166,300 L166,182 C166,150 136,150 136,172" stroke="{GOLD}" stroke-width="2" opacity=".0"/>
-   <path d="M60,250 Q75,222 90,250 Z" fill="#7fd0c4"/><path d="M88,262 Q103,234 118,262 Z" fill="#f2d14f"/>
-   <path d="M140,262 Q155,234 170,262 Z" fill="#9b6ad8"/>
+   <line x1="112" y1="158" x2="112" y2="236" stroke="#fffaf0" stroke-width="8"/><line x1="112" y1="158" x2="112" y2="236"/>
+   <circle cx="112" cy="122" r="38" fill="#fff6fb"/><path d="{spiral}" stroke="#e0457e" stroke-width="6"/><circle cx="112" cy="122" r="38"/>
+   <path d="M166,214 L166,132 C166,104 140,104 140,124" stroke="#fffaf0" stroke-width="13"/>
+   <path d="M166,214 L166,132 C166,104 140,104 140,124" stroke="#d8323f" stroke-width="13" stroke-dasharray="6 8" stroke-linecap="butt"/>
+   <path d="M50,236 Q64,210 78,236 Z" fill="#7fd0c4"/><path d="M78,250 Q92,224 106,250 Z" fill="#f2d14f"/>
+   <path d="M134,226 Q146,204 158,226 Z" fill="#9b6ad8"/>
   </g>
-  <g fill="#ffe680" stroke="#b88a22" stroke-width="1.5">{star(70, 92, 13)}{star(160, 80, 9)}{star(185, 228, 8)}{star(52, 175, 8)}</g>
+  <g fill="#ffe680" stroke="#b88a22" stroke-width="1.5">{star(100, 88, 9)}{star(172, 70, 8)}{star(60, 172, 8)}</g>
  </g>
  <g clip-path="url(#droite)">
   <rect width="400" height="400" fill="url(#vert)"/>
-  <path d="M200,232 L262,128 L278,138 L294,124 L346,232 Z" fill="#6c5a4e" stroke="{GOLD}" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M278,138 C272,160 286,172 279,196 C275,210 284,218 282,232" fill="none" stroke="url(#lave)" stroke-width="7" stroke-linecap="round"/>
-  <path d="M264,130 C256,152 262,170 252,186" fill="none" stroke="#ff9a3c" stroke-width="4" stroke-linecap="round"/>
-  <ellipse cx="278" cy="132" rx="15" ry="5" fill="#ff7a2a"/>
+  <path d="M220,206 L262,118 L276,127 L290,114 L338,206 Z" fill="#6c5a4e" stroke="{GOLD}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M276,127 C270,149 284,161 277,183 C273,195 282,201 280,206" fill="none" stroke="url(#lave)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M264,122 C256,144 262,162 252,178" fill="none" stroke="#ff9a3c" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="276" cy="122" rx="13" ry="4.5" fill="#ff7a2a"/>
   <g fill="#f4efe6" stroke="{GOLD}" stroke-width="2" opacity=".95">
-   <circle cx="276" cy="108" r="10"/><circle cx="290" cy="94" r="13"/><circle cx="270" cy="82" r="9"/><circle cx="300" cy="72" r="10"/>
+   <circle cx="274" cy="100" r="9"/><circle cx="287" cy="87" r="11"/><circle cx="268" cy="76" r="8"/><circle cx="295" cy="68" r="9"/>
   </g>
+  <g transform="translate(122.2,48.2) scale(0.62)">
   <path d="M190,268 C200,262 220,250 232,240 C236,224 238,210 242,198 C243,192 252,190 254,195 C255,199 250,200 248,201
            C246,214 244,228 244,244 C252,250 262,252 270,250 C290,248 312,254 330,262 C340,266 356,270 372,268
            C356,276 338,276 322,274 L322,296 L314,296 L312,277 L272,278 L270,296 L262,296 L260,276 C244,276 232,272 226,264
-           C214,268 202,270 190,268 Z" fill="#33572a" stroke="{GOLD}" stroke-width="2.5" stroke-linejoin="round"/>
+           C214,268 202,270 190,268 Z" fill="#33572a" stroke="{GOLD}" stroke-width="4" stroke-linejoin="round"/>
+  </g>
   <g fill="#4f8a3c" stroke="{GOLD}" stroke-width="1.5">{"".join(leaves)}</g>
-  <path d="M300,300 C306,260 318,220 326,180" stroke="{GOLD}" stroke-width="3" fill="none"/>
-  <path d="M232,326 C262,312 300,318 340,306 L360,400 L210,400 Z" fill="#8a6a3c" opacity=".85"/>
+  <path d="M324,240 C330,210 338,180 344,150" stroke="{GOLD}" stroke-width="3" fill="none"/>
  </g>
- <path d="M205,0 C185,70 222,130 196,200 C176,262 214,330 198,400" fill="none" stroke="{GOLD}" stroke-width="5"/>
+ <g clip-path="url(#bas)">
+  <rect width="400" height="400" fill="url(#dore)"/>
+  <path d="M40,330 C100,316 150,328 200,320 C252,312 300,328 360,318 L360,400 L40,400 Z" fill="url(#huile)" opacity=".95"/>
+  <path d="M86,338 C120,332 150,338 178,334 M222,332 C252,328 282,334 312,330" stroke="#fff3c4" stroke-width="2.5" fill="none" opacity=".8"/>
+  <g stroke="{GOLD}" stroke-width="2.5" stroke-linejoin="round">
+   <path d="M118,306 L118,284 L132,272 L146,284 L146,306 Z" fill="#7c4a22"/>
+   <path d="M150,306 L150,262 L157,250 L164,262 L164,306 Z" fill="#6a3d1c"/>
+   <rect x="129" y="292" width="6" height="14" fill="#e9b85a" stroke="none"/>
+  </g>
+  <ellipse cx="206" cy="286" rx="42" ry="27" fill="#bf8a43" stroke="{GOLD}" stroke-width="3"/>
+  <g fill="#7a4f1f"><ellipse cx="188" cy="280" rx="4" ry="3"/><ellipse cx="214" cy="296" rx="4.5" ry="3"/><ellipse cx="228" cy="276" rx="3.5" ry="2.5"/></g>
+  <g stroke="#8fd35a" stroke-width="4" stroke-linecap="round" fill="none">
+   <path d="M196,262 C192,250 198,244 192,236"/><path d="M214,262 C218,250 212,244 219,236"/>
+  </g>
+  <g fill="#e2ff9a" stroke="{GOLD}" stroke-width="1"><circle cx="192" cy="235" r="4"/><circle cx="219" cy="235" r="4"/></g>
+  <g stroke="#b88a22" stroke-width="1.2" fill="#f6d25a">
+   <rect x="260" y="262" width="6" height="26"/><rect x="267" y="256" width="6" height="32"/><rect x="274" y="264" width="6" height="24"/>
+   <rect x="281" y="258" width="6" height="30"/>
+  </g>
+  <path d="M256,312 L292,312 L297,280 L251,280 Z" fill="#d8323f" stroke="{GOLD}" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#ffe680" stroke="#b88a22" stroke-width="1.3">{star(108, 262, 7)}{star(296, 246, 6)}</g>
+ </g>
+ <g fill="none" stroke-linecap="round">
+  <path d="M200,200 {ray_up}" stroke="#7a5518" stroke-width="8"/>
+  <path d="M200,200 {ray_right}" stroke="#7a5518" stroke-width="8"/>
+  <path d="M200,200 C168,206 138,232 110,248 C88,260 70,272 55,283 L0,315" stroke="#7a5518" stroke-width="8"/>
+  <path d="M200,200 {ray_up}" stroke="{GOLD}" stroke-width="4.5"/>
+  <path d="M200,200 {ray_right}" stroke="{GOLD}" stroke-width="4.5"/>
+  <path d="M200,200 C168,206 138,232 110,248 C88,260 70,272 55,283 L0,315" stroke="{GOLD}" stroke-width="4.5"/>
+  <circle cx="200" cy="200" r="7" fill="{GOLD}" stroke="#7a5518" stroke-width="2.5"/>
+ </g>
  <circle cx="{cx}" cy="{cy}" r="160" fill="url(#reflet)"/>
 </g>
 <circle cx="{cx}" cy="{cy}" r="160" fill="none" stroke="{GOLD}" stroke-width="5"/>
@@ -334,9 +378,9 @@ def render_cover():
     castle = os.path.join(IMG, "caves-friandises-f12-chateau.png")
     volcan = os.path.join(IMG, "paleocaves-f12-volcan.png")
     textes = {
-        "fr": ("Carnet de voyage", "Caves friandises &nbsp;✦&nbsp; Paléocaves",
+        "fr": ("Carnet de voyage", "Caves friandises &nbsp;✦&nbsp; Paléocaves &nbsp;✦&nbsp; Caves patates",
                "Si vous le trouvez, rapportez-le au camp de base !", "Expédition n° 1"),
-        "en": ("Travel journal", "Caves friandises &nbsp;✦&nbsp; Paléocaves",
+        "en": ("Travel journal", "Caves friandises &nbsp;✦&nbsp; Paléocaves &nbsp;✦&nbsp; Caves patates",
                "If found, please return it to base camp!", "Expedition No. 1"),
     }
     for lang, (sous, bas, tag, num) in textes.items():
@@ -360,8 +404,8 @@ html,body{{margin:0;background:transparent}}
 .sous{{position:absolute;left:0;right:76px;top:348px;text-align:center;font-family:'IM Fell English SC',serif;font-size:44px;color:#ecd08a;
   letter-spacing:4px;text-shadow:0 2px 0 rgba(25,12,4,.8)}}
 .filet{{position:absolute;top:378px;height:2px;width:120px;background:linear-gradient(90deg,transparent,#e3c063)}}
-.bas{{position:absolute;left:0;right:76px;bottom:92px;text-align:center;font-family:'IM Fell English SC',serif;font-size:36px;color:#ecd08a;
-  letter-spacing:3px;text-shadow:0 2px 0 rgba(25,12,4,.8)}}
+.bas{{position:absolute;left:40px;right:110px;bottom:92px;text-align:center;font-family:'IM Fell English SC',serif;font-size:27px;color:#ecd08a;
+  letter-spacing:1px;white-space:nowrap;text-shadow:0 2px 0 rgba(25,12,4,.8)}}
 .med{{position:absolute;left:142px;top:440px;filter:drop-shadow(0 8px 10px rgba(10,5,2,.6))}}
 .elastique{{position:absolute;left:806px;top:58px;width:30px;height:1180px;background:linear-gradient(90deg,#1c120c,#3a2a20 45%,#120a06);
   box-shadow:-2px 0 4px rgba(0,0,0,.5)}}
@@ -374,9 +418,11 @@ html,body{{margin:0;background:transparent}}
 </style></head><body>
 <div class="onglet" style="left:896px;top:250px;background:#e7a6c3"></div>
 <div class="onglet" style="left:896px;top:372px;background:#b7d59c"></div>
+<div class="onglet" style="left:896px;top:494px;background:#f2c46b"></div>
 <div class="pages"></div>
-<div class="ruban" style="left:660px;background:linear-gradient(90deg,#c2386f,#e7709e)"></div>
-<div class="ruban" style="left:700px;background:linear-gradient(90deg,#47772f,#7fb05e)"></div>
+<div class="ruban" style="left:640px;background:linear-gradient(90deg,#c2386f,#e7709e)"></div>
+<div class="ruban" style="left:680px;background:linear-gradient(90deg,#47772f,#7fb05e)"></div>
+<div class="ruban" style="left:720px;background:linear-gradient(90deg,#a55d12,#e3a54a)"></div>
 <div class="cuir">
  <svg class="grain" width="820" height="1180"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4"/>
   <feColorMatrix values="0 0 0 0 .3  0 0 0 0 .18  0 0 0 0 .08  0 0 0 1.4 -.25"/></filter><rect width="820" height="1180" filter="url(#g)"/></svg>
@@ -402,6 +448,7 @@ html,body{{margin:0;background:transparent}}
 <div style="position:absolute;left:47px;top:2px;width:5px;height:60px;background:#1c120c"></div>
 <div style="position:absolute;left:55px;top:12px;width:6px;height:10px;background:#e7a6c3;border-radius:0 3px 3px 0"></div>
 <div style="position:absolute;left:55px;top:25px;width:6px;height:10px;background:#b7d59c;border-radius:0 3px 3px 0"></div>
+<div style="position:absolute;left:55px;top:38px;width:6px;height:10px;background:#f2c46b;border-radius:0 3px 3px 0"></div>
 </body></html>"""
     d["carnet"] = save(chrome(mini, 64, 64, os.path.join(WORK, "carnet.png")), "carnet")
     return d
@@ -465,6 +512,9 @@ def md_to_ht(block):
 def read_text(cave, lang):
     path = os.path.join(GUIDE, "textes", f"{cave}.{lang}.md")
     out, sec, sub, buf = {}, None, "", []
+    if not os.path.exists(path):
+        print(f"  (texte absent : {os.path.relpath(path, ROOT)})")
+        return out
 
     def store():
         if sec is not None:
@@ -530,6 +580,16 @@ def taming_text(c, lang):
             t += (f"\n<i>Essai : un adulte est resté sauvage après {s['repas']} repas.</i>" if fr else
                   f"\n<i>Tried it: an adult stayed wild after {s['repas']} meals.</i>")
         return t
+    if r.get("boss"):
+        return ("Ne s'apprivoise pas. On l'éveille : une <b>Tête de patate vénéneuse</b> sur chacun des "
+                "<b>4 piédestaux</b> de l'arène." if fr else
+                "Cannot be tamed. You wake her up: a <b>Blighted Potato Head</b> on each of the arena's "
+                "<b>4 pedestals</b>.")
+    if r.get("monte_pour_apprivoiser_s"):
+        mn = r["monte_pour_apprivoiser_s"] // 60
+        return (f"Le chevaucher <b>{mn} minutes</b> d'affilée sans descendre (on y monte au <b>grappin</b>)." if fr
+                else f"Ride it for <b>{mn} minutes</b> in a row without getting off (climb on with a "
+                f"<b>grappling hook</b>).")
     if r.get("apprivoisable"):
         t = (f"Nourrir avec <b>{names}</b> : {r['repas_pour_apprivoiser']} repas." if fr else
              f"Feed it <b>{names}</b>: {r['repas_pour_apprivoiser']} meals.")
@@ -561,7 +621,26 @@ def breeding_text(c, lang):
         n = r.get("repas_pour_apprivoiser")
         return (f"Après ses {n} repas, il est prêt : deux individus prêts côte à côte donnent un petit." if fr else
                 f"After its {n} meals it is ready: two ready ones side by side have a baby.")
+    if r.get("boss") or r.get("monte_pour_apprivoiser_s"):
+        return "Ne se reproduit pas." if fr else "Does not breed."
     return "Pas de reproduction par la nourriture." if fr else "Does not breed through feeding."
+
+
+EFFETS = {"plante": ("se plante dans une terre labourée", "plants itself in farmland"),
+          "pose": ("se pose en bloc", "lands as a block"), "colle": ("colle à la cible", "sticks to the target"),
+          "burn": ("met le feu ({d} s)", "sets on fire ({d} s)"), "poison": ("empoisonne ({d} s)", "poisons ({d} s)"),
+          "glow": ("fait luire ({d} s)", "makes glow ({d} s)"), "slow": ("ralentit ({d} s)", "slows down ({d} s)")}
+
+
+def munition_txt(u, lang):
+    """« 5 dégâts, 3 projectiles, met le feu (3 s) » d'après la table des munitions du canon (fiche)."""
+    fr = lang == "fr"
+    parts = [f"{u['degats']} dégâts" if fr else f"{u['degats']} damage"]
+    if u.get("gerbe", 1) > 1:
+        parts.append(f"{u['gerbe']} projectiles")
+    if u.get("effet") in EFFETS:
+        parts.append(EFFETS[u["effet"]][0 if fr else 1].format(d=u.get("duree_s")))
+    return ", ".join(parts)
 
 
 def build():
@@ -583,8 +662,8 @@ def build():
 
     # couverture et sommaire
     pages.append({"type": "couverture", "titre": title("Carnet de voyage", "Travel journal", "grand", INK),
-                  "sous": title("Deux caves fantastiques, loin sous nos pieds", "Two fantastic caves, far beneath our feet",
-                                "note", BLUE),
+                  "sous": title("Trois caves fantastiques, loin sous nos pieds",
+                                "Three fantastic caves, far beneath our feet", "note", BLUE),
                   "note": title("Notes prises sur le terrain, au fil des descentes", "Field notes, written on the way down",
                                 "note", BLUE)})
     pages.append({"type": "sommaire", "titre": title("Sommaire", "Contents", "titre", INK)})
@@ -658,7 +737,9 @@ def build():
         coffres = []
         names = {"loot": ("Coffres des maisons et des tours", "House and tower chests"),
                  "treasure": ("Coffres de la tour en sucre d'orge", "Candy cane tower chests"),
-                 "ruines": ("Coffres des ruines", "Ruin chests")}
+                 "ruines": ("Coffres des ruines", "Ruin chests"),
+                 "commun": ("Coffres des silos, galeries et chaumières", "Silo, mineshaft and cottage chests"),
+                 "riche": ("Coffres de l'arène et de l'église", "Arena and church chests")}
         for kind, data in (f.get("coffres") or {}).items():
             coffres.append({"titre": sec_title(*names.get(kind, (kind, kind))),
                             "note": {"fr": f"Sur {data['coffres']} coffres fouillés : {data['piles_moyennes']} piles en moyenne.",
@@ -686,9 +767,12 @@ def build():
                          polaroid=True) if os.path.exists(portrait) else None
             ap = c.get("apparition") or {}
             milieu = {"fr": ap.get("milieu") or ("soda violet" if "soda" in (c.get("habitat_simule") or "") else "sol"),
-                      "en": {"terre ferme": "dry land", "rivages": "shores", "mers profondes": "deep seas",
-                             "sous les hauts plafonds": "under the high ceilings"}.get(ap.get("milieu"))
+                      "en": ap.get("milieu_en") or {"terre ferme": "dry land", "rivages": "shores",
+                                                    "mers profondes": "deep seas",
+                                                    "sous les hauts plafonds": "under the high ceilings"}.get(
+                          ap.get("milieu"))
                       or ("purple soda" if "soda" in (c.get("habitat_simule") or "") else "ground")}
+            compte = c.get("placees_dans_la_zone_relevee")
             intro["vignettes"].append({"portrait": img, "page": len(pages) + 1,
                                        "nom": {"fr": c["nom_fr"], "en": c["nom_en"]}})
             pages.append({
@@ -697,16 +781,19 @@ def build():
                 "titre": title(c["nom_fr"], c["nom_en"], "sous", color),
                 "stats": {"fr": f"<b>{pv(c)} PV</b>" + (f"   <b>Dégâts</b> {c['degats']}" if c.get("degats") else "")
                           + f"\nMilieu : {milieu['fr']}"
-                          + (f"\n{c['placees_dans_la_zone_relevee']} comptés lors de mon relevé" if ap else ""),
+                          + (f"\n{compte} comptés lors de mon relevé" if compte is not None else ""),
                           "en": f"<b>{pv(c)} HP</b>" + (f"   <b>Damage</b> {c['degats']}" if c.get("degats") else "")
                           + f"\nHabitat: {milieu['en']}"
-                          + (f"\n{c['placees_dans_la_zone_relevee']} counted during my survey" if ap else "")},
+                          + (f"\n{compte} counted during my survey" if compte is not None else "")},
                 "texte": {"fr": md_to_ht(section(fr, "creatures", c["name"])),
                           "en": md_to_ht(section(en, "creatures", c["name"]))},
                 "apprivoiser": {"fr": taming_text(c, "fr"), "en": taming_text(c, "en")},
                 "reproduction": {"fr": breeding_text(c, "fr"), "en": breeding_text(c, "en")},
                 "butin": [{"name": b["name"], "fr": b["nom_fr"], "en": b["nom_en"], "min": b.get("min"),
                            "max": b.get("max"), "chance": b.get("chance")} for b in c.get("butin") or []],
+                # Caves patates : un long butin (jusqu'à 6 objets) en lignes plus serrées, pour laisser de la place
+                # aux textes ; les pages des deux autres caves gardent leur mise en page
+                "butin_compact": c["name"].startswith("cavepatate:") and len(c.get("butin") or []) > 3,
                 "titres": {"apprivoiser": title("Apprivoiser", "Taming", "note", color),
                            "reproduction": title("Reproduction", "Breeding", "note", color),
                            "butin": title("Butin", "Drops", "note", color)},
@@ -722,19 +809,62 @@ def build():
         if len(pages) % 2:
             pages.append({"type": "blanc"})
         chap["sections"].append({"titre": sec_title("Blocs", "Blocks"), "page": len(pages) + 1})
-        blocs = [{"name": b["name"], "fr": b["nom_fr"], "en": b["nom_en"], "pv": b.get("mange_pv"),
+        def pv_bloc(b):
+            risque = b.get("mange_risque")
+            if risque:  # bons PV, sauf une fois sur n (lu dans le code)
+                return {"fr": f"{risque['pv']} PV, ou {risque['mauvais']} une fois sur {risque['sur']}",
+                        "en": f"{risque['pv']} HP, or {risque['mauvais']} one time in {risque['sur']}"}
+            return b.get("mange_pv")
+
+        blocs = [{"name": b["name"], "fr": b["nom_fr"], "en": b["nom_en"], "pv": pv_bloc(b),
                   "lumiere": b.get("lumiere"), "formes": b.get("formes")} for b in f["blocs"] + f["objets"]]
         for i, part in morceaux(blocs, 11, 15):
             pages.append({"type": "blocs", "titre": sec_title("Blocs", "Blocks") if i == 0 else None,
                           "intro": {"fr": md_to_ht(section(fr, "blocs")), "en": md_to_ht(section(en, "blocs"))} if i == 0 else None,
                           "blocs": part})
+        # machines et outils (Caves patates) : comment ils marchent et à quoi ils servent, avec ce qu'on leur
+        # donne et ce qu'ils rendent, dessiné
+        if f.get("machines"):
+            if len(pages) % 2:
+                pages.append({"type": "blanc"})
+            chap["sections"].append({"titre": sec_title("Machines et outils", "Machines and tools"),
+                                     "page": len(pages) + 1})
+            ref = lambda r: {"name": r["name"], "n": r.get("nombre", 1), "fr": r["nom_fr"], "en": r["nom_en"]}  # noqa: E731
+            items = []
+            for mch in f["machines"]:
+                tf = [{"entree": ref(t["entree"]), "avec": [ref(a) for a in t["avec"]],
+                       "sorties": [ref(x) for x in t["sorties"]]} for t in mch.get("transformations") or []]
+                mun = [{"name": u["name"], "fr": f"{u['nom_fr']} : {munition_txt(u, 'fr')}",
+                        "en": f"{u['nom_en']}: {munition_txt(u, 'en')}"} for u in mch.get("munitions") or []]
+                txt = {"fr": md_to_ht(section(fr, "machines", mch["name"])),
+                       "en": md_to_ht(section(en, "machines", mch["name"]))}
+                chars = max(len(re.sub(r"<[^>]+>", "", txt[lg])) for lg in ("fr", "en"))
+                paras = max(txt[lg].count("\n\n") + 1 for lg in ("fr", "en"))
+                lignes = (len(tf) + 1) // 2 + (1 if mun else 0)  # deux transformations par ligne
+                h = round(0.7 + 0.72 * lignes + 0.33 * (chars // 78 + paras) + 0.3, 2)
+                items.append({"name": mch["name"], "titre": sec_title(mch["nom_fr"], mch["nom_en"]), "texte": txt,
+                              "transformations": tf, "munitions": mun, "h": h})
+            intro = {"fr": md_to_ht(section(fr, "machines")), "en": md_to_ht(section(en, "machines"))}
+            page_items, used, first = [], 0.9 + 1.2, True
+            for it in items:
+                if page_items and used + it["h"] > 10.3:
+                    pages.append({"type": "machines", "titre": sec_title("Machines et outils", "Machines and tools")
+                                  if first else None, "intro": intro if first else None, "items": page_items})
+                    page_items, used, first = [], 0, False
+                page_items.append(it)
+                used += it["h"]
+            if page_items:
+                pages.append({"type": "machines", "titre": sec_title("Machines et outils", "Machines and tools")
+                              if first else None, "intro": intro if first else None, "items": page_items})
         # recettes : 4 sous le titre, puis 5 par page
         chap["sections"].append({"titre": sec_title("Recettes", "Recipes"), "page": len(pages) + 1})
         rec = []
         for r in f["recettes"]:
-            grid = [[(c or {}).get("name") or "" for c in row] for row in r["grille"]]
+            # un groupe (« n'importe quel bloc de pelures ») est dessiné par un objet réel du groupe
+            grid = [[(c or {}).get("exemple") or (c or {}).get("name") or "" for c in row] for row in r["grille"]]
             rec.append({"type": r["type"], "grille": grid, "sortie": r["sortie"]["name"],
-                        "nombre": r["sortie"].get("nombre", 1), "fr": r["sortie"]["nom_fr"], "en": r["sortie"]["nom_en"]})
+                        "nombre": r["sortie"].get("nombre", 1), "fr": r.get("legende_fr") or r["sortie"]["nom_fr"],
+                        "en": r.get("legende_en") or r["sortie"]["nom_en"]})
         for i, part in morceaux(rec, 4, 5):
             pages.append({"type": "recettes", "titre": sec_title("Recettes", "Recipes") if i == 0 else None,
                           "intro": {"fr": md_to_ht(section(fr, "recettes")), "en": md_to_ht(section(en, "recettes"))} if i == 0 else None,
@@ -758,7 +888,8 @@ def build():
     data = resolve({"decor": decor, "chapitres": chapitres, "pages": pages,
                     "onglets": {"sommaire": title("Sommaire", "Contents", "note", INK),
                                 "friandises": T.add("Caves friandises", "note", INK),
-                                "paleocave": T.add("Paléocaves", "note", INK)}})
+                                "paleocave": T.add("Paléocaves", "note", INK),
+                                "cavepatate": T.add("Caves patates", "note", INK)}})
     # les onglets ont été ajoutés après le rendu : les rendre maintenant
     late = {k: v for k, v in T.items.items() if k not in titres}
     if late:

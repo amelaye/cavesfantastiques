@@ -1,0 +1,32 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 5.21045 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « vue » : départ
+ACTION[Server]: [cfsim] cavernes primordiales placées (la première en 1845, -5892)
+ACTION[Server]: [cfsim] zone 329 × 171 × 475 = 26.7 millions de nœuds
+ACTION[Server]: [cfsim] génération de (906,-3345,2358) à (1234,-3175,2832)
+ACTION[Emerge-0]: [cfsim] génération : 10 % (8184 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 30 % (8184 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 50 % (8184 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 70 % (8184 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (8184 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 36.1 s (8184 blocs de 16³)
+ACTION[Server]: [cfsim] écrit noeuds.bin.z (3180 Ko, 52194 Ko décompressé)
+ACTION[Server]: [cfsim] écrit lumiere.bin.z (657 Ko, 26097 Ko décompressé)
+ACTION[Server]: [cfsim] écrit param2.bin.z (58 Ko, 26097 Ko décompressé)
+ACTION[Server]: [cfsim] marqueurs de créatures des Caves patates : 19
+WARNING[Server]: Server: Maximum lag peaked at 33.211 (steplen=0.09)
+WARNING[Server]: collisionMoveSimple: maximum step interval exceeded, lost movement details!
+ACTION[Server]: [cfsim] créatures posées par les générateurs : 38 (après 4 s)
+ACTION[Server]: [cfsim] créatures : cavepatate:fun_fry=31 cavepatate:patatastrophe=4 cavepatate:germinator=3
+ACTION[Server]: [cfsim] écrit vue.json (19 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : zone de 329 × 171 × 475 exportée, 38 créatures

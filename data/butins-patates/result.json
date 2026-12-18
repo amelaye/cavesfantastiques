@@ -1,0 +1,10 @@
+{
+	"args" : 
+	{
+		"sortie" : "butins-patates"
+	},
+	"duree_s" : 17.100000000000001,
+	"message" : "500 coffres par sorte",
+	"ok" : true,
+	"scenario" : "butins"
+}

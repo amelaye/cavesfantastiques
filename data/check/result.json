@@ -1,9 +1,9 @@
 {
 	"args" : 
 	{
-		"attente" : "3"
+		"attente" : "5"
 	},
-	"duree_s" : 7.7000000000000002,
+	"duree_s" : 29.600000000000001,
 	"message" : "chargement OK",
 	"ok" : true,
 	"scenario" : "check"

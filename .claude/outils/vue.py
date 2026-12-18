@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Photos F12, préparation de la caméra headless (.claude/outils/camera.mjs).
 
-  python3 .claude/outils/vue.py cadrer --cave caves-friandises --sujet X,Z [--hauteur 5] [--distance 40]
+  python3 .claude/outils/vue.py cadrer --cave caves-friandises|paleocaves|caves-patates --sujet X,Z [--hauteur 5]
+          [--distance 40]
           [--azimut 200] [--portee 190]
       Place l'œil sur le sol de la cave, à `distance` nœuds du sujet, dans la direction `azimut` (degrés depuis
       le nord, sens horaire : 180 = l'œil au sud du sujet), à 1,625 au-dessus du sol (yeux d'un joueur). Affiche
@@ -32,6 +33,9 @@ AMBIANCES = {
                          "note": "ciel par défaut de Luanti sous terre : gris « indoors » (100,100,100) × luminosité"},
     "paleocaves": {"brume": "#405634", "brume_debut": 0.5, "saturation": 1.1,
                    "note": "Prehistocave/src/ambience.lua : HAZE (64,86,52), fog_start 0.5, saturation 1.1"},
+    "caves-patates": {"brume": "#e9d89a", "brume_debut": 0.75, "saturation": 1.1,
+                      "note": "Cavepatate/src/ambience.lua : HAZE #e9d89a (ciel uni de la même couleur), "
+                              "fog_start 0.75, saturation 1.1"},
 }
 HOTBARS = {
     "caves-friandises": ["friandises:candy_cane_block", "friandises:chocolate_block", "friandises:gingerbread_block",
@@ -40,7 +44,11 @@ HOTBARS = {
     "paleocaves": ["paleocave:limestone_brick", "paleocave:amber", "paleocave:ambersol", "paleocave:cave_painting_tyrannosaurus",
                    "paleocave:limestone", "paleocave:archaic_vine", "paleocave:primordial_grass",
                    "paleocave:cave_painting_triceratops"],
+    "caves-patates": ["cavepatate:grappling_hook", "cavepatate:potato_block", "cavepatate:tuberstone",
+                      "cavepatate:peel_turf", "cavepatate:glow_sprout", "cavepatate:tuber_fruit",
+                      "cavepatate:mighty_potato", "cavepatate:baked_brick"],
 }
+RELEVES = {"caves-friandises": "cavite", "paleocaves": "caverne", "caves-patates": "patates"}
 
 
 def load_json(*parts):
@@ -51,7 +59,7 @@ def load_json(*parts):
 # --------------------------------------------------------------------------- cadrer
 
 def cmd_cadrer(a):
-    releve = "cavite" if a.cave == "caves-friandises" else "caverne"
+    releve = RELEVES[a.cave]
     carte = load_json(DATA, releve, "carte.json")
     rows, heights, names = carte["rows"], carte["heights"], carte["names"]
     x0, z1 = carte["x_min"], carte["z_max"]
@@ -101,8 +109,8 @@ def cmd_cadrer(a):
         pts.append((eye[0] + side[0] * 12 * k - fwd[0] * 12, eye[2] + side[1] * 12 * k - fwd[1] * 12))
     bx1, bx2 = min(p[0] for p in pts), max(p[0] for p in pts)
     bz1, bz2 = min(p[1] for p in pts), max(p[1] for p in pts)
-    if a.cave == "caves-friandises":
-        cav = load_json(DATA, "cavite", "cavite.json")
+    if a.cave in ("caves-friandises", "caves-patates"):
+        cav = load_json(DATA, releve, "cavite.json" if a.cave == "caves-friandises" else "cave.json")
         lim = (cav["x"] - cav["ext"]["x"], cav["y"] - cav["ext"]["y"], cav["z"] - cav["ext"]["z"],
                cav["x"] + cav["ext"]["x"], cav["y"] + cav["ext"]["y"], cav["z"] + cav["ext"]["z"])
     else:
@@ -116,7 +124,7 @@ def cmd_cadrer(a):
     print(f"sujet  : ({sx}, {sy}, {sz})  (sol à {sy0} + {a.hauteur})")
     print(f"œil    : ({eye[0]}, {eye[1]}, {eye[2]})  sur {n} à {h}, distance {math.hypot(x - sx, z - sz):.0f}")
     print(f"zone   : ({box[0]}, {box[1]}, {box[2]}) → ({box[3]}, {box[4]}, {box[5]}), {vol / 1e6:.1f} millions de nœuds")
-    crea = " creatures=1" if a.cave == "caves-friandises" else ""
+    crea = " creatures=1" if a.cave in ("caves-friandises", "caves-patates") else ""
     print("export :")
     print(f"  .claude/sim/sim.sh run vue x1={box[0]} y1={box[1]} z1={box[2]} x2={box[3]} y2={box[4]} z2={box[5]}"
           f"{crea} sortie=vue-{nom}")
@@ -262,7 +270,8 @@ def cmd_atlas(a):
             else:
                 missing.add(key)
         c["modele"] = key if key in modeles else None
-    cave = "paleocaves" if any(n.startswith("paleocave:") for n in vue["names"]) else "caves-friandises"
+    cave = ("paleocaves" if any(n.startswith("paleocave:") for n in vue["names"]) else
+            "caves-patates" if any(n.startswith("cavepatate:") for n in vue["names"]) else "caves-friandises")
     hotbar = a.hotbar.split(",") if a.hotbar else HOTBARS[cave]
     icons_dir = os.path.join(ROOT, "guide", "images", "icones")
     hud = {
@@ -293,7 +302,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("cadrer")
-    c.add_argument("--cave", choices=["caves-friandises", "paleocaves"], required=True)
+    c.add_argument("--cave", choices=["caves-friandises", "paleocaves", "caves-patates"], required=True)
     c.add_argument("--sujet", required=True, help="X,Z du sujet")
     c.add_argument("--hauteur", type=float, default=5, help="hauteur du point visé au-dessus du sol du sujet")
     c.add_argument("--distance", type=float, default=40)

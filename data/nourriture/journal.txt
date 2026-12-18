@@ -7,8 +7,9 @@ WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
 WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
 WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
 WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
-WARNING[Server]: Server: Maximum lag peaked at 2.803 (steplen=0.09)
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 7.38951 (steplen=0.09)
 ACTION[Server]: [cfsim] scénario « nourriture » : départ
-ACTION[Server]: [cfsim] écrit nourriture.json (15 Ko)
+ACTION[Server]: [cfsim] écrit nourriture.json (16 Ko)
 ACTION[Server]: [cfsim] écrit result.json (1 Ko)
-ACTION[Server]: [cfsim] FIN OK : 111 objets avec on_use, 110 se mangent
+ACTION[Server]: [cfsim] FIN OK : 117 objets avec on_use, 116 se mangent

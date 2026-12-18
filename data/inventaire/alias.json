@@ -1,5 +1,65 @@
 [
 	{
+		"alias" : "cavepatate:blighted_peel_block",
+		"cible" : "cavepatate:blighted_peel_turf"
+	},
+	{
+		"alias" : "cavepatate:micro_baked_brick_bottom",
+		"cible" : "cavepatate:micro_baked_brick"
+	},
+	{
+		"alias" : "cavepatate:micro_charred_brick_bottom",
+		"cible" : "cavepatate:micro_charred_brick"
+	},
+	{
+		"alias" : "cavepatate:micro_stale_brick_bottom",
+		"cible" : "cavepatate:micro_stale_brick"
+	},
+	{
+		"alias" : "cavepatate:micro_starchstone_bottom",
+		"cible" : "cavepatate:micro_starchstone"
+	},
+	{
+		"alias" : "cavepatate:micro_tuber_planks_bottom",
+		"cible" : "cavepatate:micro_tuber_planks"
+	},
+	{
+		"alias" : "cavepatate:micro_tuberstone_bottom",
+		"cible" : "cavepatate:micro_tuberstone"
+	},
+	{
+		"alias" : "cavepatate:micro_tuberstone_brick_bottom",
+		"cible" : "cavepatate:micro_tuberstone_brick"
+	},
+	{
+		"alias" : "cavepatate:panel_baked_brick_bottom",
+		"cible" : "cavepatate:panel_baked_brick"
+	},
+	{
+		"alias" : "cavepatate:panel_charred_brick_bottom",
+		"cible" : "cavepatate:panel_charred_brick"
+	},
+	{
+		"alias" : "cavepatate:panel_stale_brick_bottom",
+		"cible" : "cavepatate:panel_stale_brick"
+	},
+	{
+		"alias" : "cavepatate:panel_starchstone_bottom",
+		"cible" : "cavepatate:panel_starchstone"
+	},
+	{
+		"alias" : "cavepatate:panel_tuber_planks_bottom",
+		"cible" : "cavepatate:panel_tuber_planks"
+	},
+	{
+		"alias" : "cavepatate:panel_tuberstone_bottom",
+		"cible" : "cavepatate:panel_tuberstone"
+	},
+	{
+		"alias" : "cavepatate:panel_tuberstone_brick_bottom",
+		"cible" : "cavepatate:panel_tuberstone_brick"
+	},
+	{
 		"alias" : "friandises:bottle_glass",
 		"cible" : "moreblocks:clean_glass"
 	},

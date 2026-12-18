@@ -78,5 +78,65 @@
   "zone": "vue-volcan",
   "export": ".claude/sim/sim.sh run vue x1=1628 y1=-2450 z1=-5986 x2=2062 y2=-2310 z2=-5675 sortie=vue-volcan",
   "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42; créatures placées par le générateur"
+ },
+ {
+  "cave": "caves-patates",
+  "fichier": "caves-patates-f12-hameau.png",
+  "legende_fr": "Un hameau vu de la colline : chaumières, potager clos et clocher de l'église ; l'arène pointe dans la brume dorée.",
+  "legende_en": "A hamlet seen from the hillside: cottages, a fenced garden and the church bell tower; the arena shows through the golden haze.",
+  "oeil": [
+   1012,
+   -3285,
+   2462
+  ],
+  "regard": [
+   1058,
+   -3293,
+   2492
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-patates --oeil 1012,-3285,2462 --regard 1058,-3293,2492 --hud --sortie guide/images/caves-patates-f12-hameau.png",
+  "zone": "vue-patates",
+  "export": ".claude/sim/sim.sh run vue x1=906 y1=-3345 z1=2358 x2=1234 y2=-3175 z2=2832 creatures=1 sortie=vue-patates",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42 ; créatures posées par la sonde avec les fonctions d'apparition du mod (cavepatate.spawn_fun_fries, spawn_germinators, spawn_patatastrophes) sur ses marqueurs, comme à l'arrivée d'un joueur"
+ },
+ {
+  "cave": "caves-patates",
+  "fichier": "caves-patates-f12-arene.png",
+  "legende_fr": "L'arène enfouie, vue du haut de son enceinte : gradins, colonnes brisées et cœur flétri ; derrière, un autre hameau.",
+  "legende_en": "The buried arena, seen from the top of its wall: tiers, broken columns and the withered heart; another hamlet behind.",
+  "oeil": [
+   1036,
+   -3279,
+   2552
+  ],
+  "regard": [
+   1050,
+   -3295,
+   2572
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-patates --oeil 1036,-3279,2552 --regard 1050,-3295,2572 --hud --sortie guide/images/caves-patates-f12-arene.png",
+  "zone": "vue-patates",
+  "export": ".claude/sim/sim.sh run vue x1=906 y1=-3345 z1=2358 x2=1234 y2=-3175 z2=2832 creatures=1 sortie=vue-patates",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42 ; créatures posées par la sonde avec les fonctions d'apparition du mod (cavepatate.spawn_fun_fries, spawn_germinators, spawn_patatastrophes) sur ses marqueurs, comme à l'arrivée d'un joueur"
+ },
+ {
+  "cave": "caves-patates",
+  "fichier": "caves-patates-f12-champ.png",
+  "legende_fr": "Un potager abandonné, ses pommes de terre en fleurs : une Patatastrophe rôde entre les rangs, au bord de l'huile de friture.",
+  "legende_en": "An abandoned garden with its potatoes in flower: a Patatastrophe prowls between the rows, by the frying oil.",
+  "oeil": [
+   1080.5,
+   -3293.2,
+   2698
+  ],
+  "regard": [
+   1076,
+   -3294.7,
+   2693
+  ],
+  "commande": "node .claude/outils/camera.mjs data/vue-patates --oeil 1080.5,-3293.2,2698 --regard 1076,-3294.7,2693 --hud --sortie guide/images/caves-patates-f12-champ.png",
+  "zone": "vue-patates",
+  "export": ".claude/sim/sim.sh run vue x1=906 y1=-3345 z1=2358 x2=1234 y2=-3175 z2=2832 creatures=1 sortie=vue-patates",
+  "provenance": "vue rendue en headless (camera.mjs) depuis le monde généré par le vrai moteur, graine 42 ; créatures posées par la sonde avec les fonctions d'apparition du mod (cavepatate.spawn_fun_fries, spawn_germinators, spawn_patatastrophes) sur ses marqueurs, comme à l'arrivée d'un joueur"
  }
 ]

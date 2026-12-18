@@ -13,7 +13,8 @@ if core.get_modpath("unified_inventory") and unified_inventory and unified_inven
 end
 
 core.register_craftitem("cavesfantastiques:carnet", {
-	description = S("Travel Journal") .. "\n" .. core.colorize("#9db8f2", S("Caves friandises and Paléocaves")),
+	description = S("Travel Journal") .. "\n"
+		.. core.colorize("#9db8f2", S("Caves friandises, Paléocaves and Caves patates")),
 	inventory_image = "cavesfantastiques_carnet.png",
 	stack_max = 1,
 	groups = {book = 1, flammable = 3},

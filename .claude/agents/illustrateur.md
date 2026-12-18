@@ -1,6 +1,6 @@
 ---
 name: illustrateur
-description: Fabrique toutes les images du carnet des Caves friandises et des Paléocaves - photos F12 à la première personne aux plus beaux endroits, icônes des blocs, portraits 3D des créatures, coupes et plans des caves. À utiliser pour créer ou refaire une image du guide.
+description: Fabrique toutes les images du carnet des Caves friandises, des Paléocaves et des Caves patates - photos F12 à la première personne aux plus beaux endroits, icônes des blocs, portraits 3D des créatures, coupes et plans des caves. À utiliser pour créer ou refaire une image du guide.
 tools: Bash, Read, Write, Edit, Glob, Grep
 skills: guide-illustrations, guide-photos-f12, luanti-headless
 model: sonnet

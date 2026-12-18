@@ -11,6 +11,11 @@ local sim = cfsim
 
 local SIZE, HEIGHT = 14, 12
 
+-- Aliment qui apprivoise, quand ce n'est pas le premier de la liste follow de la créature :
+-- la Patatastrophe ne suit personne ; le sachet de frites l'apprivoise (Cavepatate, src/patatastrophe.lua :
+-- FRIES, liste follow posée le temps du repas seulement).
+local TAME_FOOD = {["cavepatate:patatastrophe"] = "cavepatate:fries"}
+
 local function is_creature(name, def)
 	if name:find(":egg_", 1, true) or name:find("_egg", 1, true) then
 		return false -- œufs de PaleoTest : entités, pas créatures
@@ -96,6 +101,9 @@ local function feed_and_report(cages, duration)
 			vitesse_course = def.run_velocity,
 			aliment = def.follow and sim.clean(def.follow, 2) or nil,
 			butin = def.drops and sim.clean(def.drops, 3) or nil,
+			-- butin calculé par une fonction (Cavepatate) : la liste qu'elle donne pour la créature suivie
+			butin_calcule = type(def.drops) == "function" and c.obj and c.obj:get_luaentity()
+				and sim.clean(select(2, pcall(def.drops, c.obj:get_luaentity())), 3) or nil,
 			mesh = props.mesh, textures = props.textures and sim.clean(props.textures, 3) or nil,
 			visual_size = props.visual_size, collisionbox = props.collisionbox,
 			depart = c.first,
@@ -121,7 +129,7 @@ local function feed_and_report(cages, duration)
 		}
 		r.trace = c.trace
 		-- apprivoisement
-		local item = food_item(def)
+		local item = TAME_FOOD[c.name] or food_item(def)
 		if feed and item and r.suivi.vivante then
 			local player = sim.fake_player({pos = c.spawn})
 			local ent = c.obj:get_luaentity()

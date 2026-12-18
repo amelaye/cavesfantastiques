@@ -63,6 +63,22 @@
 		"noeuds" : 3,
 		"objets" : 1
 	},
+	"cavepatate" : 
+	{
+		"abm" : 0,
+		"entites" : 11,
+		"lbm" : 6,
+		"noeuds" : 439,
+		"objets" : 20
+	},
+	"cavesfantastiques" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 1
+	},
 	"default" : 
 	{
 		"abm" : 6,
@@ -94,6 +110,14 @@
 		"lbm" : 0,
 		"noeuds" : 11,
 		"objets" : 1
+	},
+	"everness" : 
+	{
+		"abm" : 14,
+		"entites" : 0,
+		"lbm" : 15,
+		"noeuds" : 6438,
+		"objets" : 25
 	},
 	"farming" : 
 	{
@@ -177,10 +201,10 @@
 	},
 	"paleocave" : 
 	{
-		"abm" : 1,
+		"abm" : 2,
 		"entites" : 0,
 		"lbm" : 0,
-		"noeuds" : 211,
+		"noeuds" : 166,
 		"objets" : 0
 	},
 	"paleotest" : 
@@ -215,6 +239,14 @@
 		"noeuds" : 4,
 		"objets" : 1
 	},
+	"unified_inventory" : 
+	{
+		"abm" : 0,
+		"entites" : 0,
+		"lbm" : 0,
+		"noeuds" : 0,
+		"objets" : 3
+	},
 	"vessels" : 
 	{
 		"abm" : 0,
@@ -244,7 +276,7 @@
 		"abm" : 0,
 		"entites" : 0,
 		"lbm" : 2,
-		"noeuds" : 12,
+		"noeuds" : 16,
 		"objets" : 1
 	}
 }

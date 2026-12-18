@@ -209,7 +209,7 @@ cmd_world() {
 		echo "Monde OK (liens des mods mis à jour) : $world"
 	fi
 	echo "Mods : $(ls "$world/worldmods" | tr '\n' ' ')"
-	echo "Commandes en jeu : /grantme all, /candycave, /paleocave, puis /teleport x y z"
+	echo "Commandes en jeu : /grantme all, /candycave, /paleocave, /cavepatate, puis /teleport x y z"
 	if [ "$launch" = 1 ]; then
 		LUANTI="$(find_luanti)" || { echo "ERREUR : binaire Luanti introuvable."; exit 2; }
 		nohup "$LUANTI" --go --world "$world" --name dev >/dev/null 2>&1 &

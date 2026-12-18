@@ -1,0 +1,25 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 8.98181 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « butins » : départ
+WARNING[Server]: Undeclared global variable "friandises" accessed at ...iques_sim/butins.SmFW/world/worldmods/cfsim/scenario.lua:58
+WARNING[Server]: Undeclared global variable "paleocave" accessed at ...iques_sim/butins.SmFW/world/worldmods/cfsim/scenario.lua:110
+ACTION[Server]: [cfsim] génération de (0,1210,0) à (46,1220,46)
+ACTION[Emerge-0]: [cfsim] génération : 11 % (18 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 33 % (18 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 55 % (18 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 77 % (18 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 0.4 s (18 blocs de 16³)
+ACTION[Server]: [cfsim] Caves patates, coffres « commun » : 3 piles en moyenne, 8 objets différents
+ACTION[Server]: [cfsim] Caves patates, coffres « riche » : 4 piles en moyenne, 9 objets différents
+ACTION[Server]: [cfsim] écrit butins.json (4 Ko)
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : 500 coffres par sorte

@@ -1,0 +1,38 @@
+WARNING[Main]: Mod name conflict detected: "farming"
+WARNING[Main]: Will not load: /Users/amelaye/Library/Application Support/minetest/games/minetest_game/mods/farming
+WARNING[Main]: Overridden by: /Users/amelaye/Documents/CavesFantastiques/.deps/mods/farming
+WARNING[Main]: Undeclared global variable "after_place_leaves" accessed at ...cuments/CavesFantastiques/.deps/mods/paleotest/nodes.lua:451
+WARNING[Main]: Node paleotest:fossil_analyzer has unknown drawtype "node"
+WARNING[Main]: Node paleotest:dna_cultivator has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_carnivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_piscivore has unknown drawtype "node"
+WARNING[Main]: Node paleotest:feeder_herbivore has unknown drawtype "node"
+WARNING[Main]: Undeclared global variable "x_player_api" accessed at ...ocuments/CavesFantastiques/.deps/mods/everness/tools.lua:407
+WARNING[Server]: Server: Maximum lag peaked at 9.01908 (steplen=0.09)
+ACTION[Server]: [cfsim] scénario « patates » : départ
+ACTION[Server]: [cfsim] écrit caves.json (3 Ko)
+ACTION[Server]: [cfsim] 4 caves à patates dans la carte (±10000)
+ACTION[Server]: [cfsim]   cave 1 : (1070, -3261, 2595), rayons 120×81×174, 3 hameaux, arène (1048,-3294,2568)
+ACTION[Server]: [cfsim]   cave 2 : (6865, -3426, -2880), rayons 177×70×188, 3 hameaux, arène (6888,-3460,-2872)
+ACTION[Server]: [cfsim]   cave 3 : (-6370, -3423, 7628), rayons 129×76×146, 3 hameaux, arène (-6392,-3448,7688)
+ACTION[Server]: [cfsim]   cave 4 : (-8757, -4143, -5638), rayons 132×77×149, 3 hameaux, arène (-8712,-4174,-5592)
+ACTION[Server]: [cfsim] écrit cave.json (1 Ko)
+ACTION[Server]: [cfsim] génération de (906,-3372,2358) à (1234,-3150,2832)
+ACTION[Emerge-0]: [cfsim] génération : 10 % (10230 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 30 % (10230 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 50 % (10230 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 70 % (10230 blocs)
+ACTION[Emerge-0]: [cfsim] génération : 90 % (10230 blocs)
+ACTION[Emerge-0]: [cfsim] zone générée en 89.9 s (10230 blocs de 16³)
+ACTION[Server]: [cfsim] écrit coupe_z.json (331 Ko)
+ACTION[Server]: [cfsim] écrit coupe_x.json (484 Ko)
+ACTION[Server]: [cfsim] écrit noeuds.json (7 Ko)
+ACTION[Server]: [cfsim] écrit reperes.json (15 Ko)
+ACTION[Server]: [cfsim] nœuds : default:stone=18432713 air=7893880 cavepatate:tuberstone=3748129 cavepatate:starchstone=1251156 cavepatate:tuberstone_blighted=516590 default:silver_sand=367451 cavepatate:cave_light=366461 default:gravel=358533 default:stone_with_coal=337510 default:stone_with_iron=310854 default:stone_with_copper=130539 everness:quartz_ore=121073 cavepatate:tuber_soil=106531 default:stone_with_tin=95040 cavepatate:tuberstone_with_coal=84679 cavepatate:tuberstone_with_iron=81219 cavepatate:potato_block=54785 default:water_source=46955 everness:crystal_moss_block=46211 everness:stone_with_pyrite=45898 default:stone_with_gold=42202 cavepatate:tuberstone_with_copper=33406 default:stone_with_mese=33352 cavepatate:frying_oil_source=32897 everness:crystal_cave_dirt_with_moss=27090
+ACTION[Server]: [cfsim] repères : cavepatate:frying_oil_source=32897 default:chest=35 cavepatate:tuber_fruit=28 cavepatate:mighty_potato=25 cavepatate:pedestal=13 cavepatate:fun_fry_spawn=12 cavepatate:fryer=8 cavepatate:patatastrophe_spawn=4 cavepatate:germinator_spawn=3 cavepatate:slicer=0 cavepatate:loot_rich=0 cavepatate:blighted_head=0 cavepatate:loot=0
+ACTION[Server]: [cfsim] écrit carte.json (1265 Ko)
+ACTION[Server]: [cfsim] écrit creatures.json (1 Ko)
+ACTION[Server]: [cfsim] entités ajoutées : aucune
+ACTION[Server]: [cfsim] écrit result.json (1 Ko)
+ACTION[Server]: [cfsim] FIN OK : cave à patates (1070,-3261,2595) (complete)
+WARNING[Server]: Server: Maximum lag peaked at 22.1666 (steplen=0.09)

@@ -55,5 +55,89 @@
 			"friandises:gingerbread_man_spawn"
 		],
 		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"mod_origin" : "cavepatate",
+		"name" : ":doors:replace_cavepatate_tuber_door",
+		"nodenames" : 
+		[
+			"cavepatate:tuber_door_b_1",
+			"cavepatate:tuber_door_b_2"
+		]
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Cavepatate: fill ruin chests",
+		"mod_origin" : "cavepatate",
+		"name" : "cavepatate:fill_loot",
+		"nodenames" : 
+		[
+			"cavepatate:loot",
+			"cavepatate:loot_rich"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Cavepatate: Fun Fries of the hamlets",
+		"mod_origin" : "cavepatate",
+		"name" : "cavepatate:fun_fry_homes",
+		"nodenames" : 
+		[
+			"cavepatate:fun_fry_spawn"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Cavepatate: Germinators of the dens",
+		"mod_origin" : "cavepatate",
+		"name" : "cavepatate:germinator_dens",
+		"nodenames" : 
+		[
+			"cavepatate:germinator_spawn"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Cavepatate: Patatastrophes of the fields",
+		"mod_origin" : "cavepatate",
+		"name" : "cavepatate:patatastrophe_homes",
+		"nodenames" : 
+		[
+			"cavepatate:patatastrophe_spawn"
+		],
+		"run_at_every_load" : true
+	},
+	{
+		"fonctions" : 
+		[
+			"action"
+		],
+		"label" : "Cavepatate: summoning pedestals in old arenas",
+		"mod_origin" : "cavepatate",
+		"name" : "cavepatate:arena_pedestals",
+		"nodenames" : 
+		[
+			"cavepatate:pedestal"
+		],
+		"run_at_every_load" : false
 	}
 ]

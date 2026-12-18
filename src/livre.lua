@@ -13,6 +13,12 @@ local PAGE = {
 	{x = 10.55, y = OY + 0.85, w = 8.45, h = 10.35}, -- page de droite
 }
 local INK, BLUE = "#36281e", "#1f448c"
+-- onglet de couleur de chaque chapitre (nom du mod décrit -> texture)
+local TAB_TEXTURES = {
+	friandises = "cavesfantastiques_onglet_friandises.png",
+	paleocave = "cavesfantastiques_onglet_paleo.png",
+	cavepatate = "cavesfantastiques_onglet_patates.png",
+}
 
 -- Pages actives : la couverture, le sommaire, puis les chapitres dont le mod est installé.
 local pages, chapters = {}, {}
@@ -131,34 +137,47 @@ end
 function render.couverture(fs, p, r, L)
 	local _, th = titre(fs, p.titre[L], r.x + 0.3, r.y + 0.6, 1.6, r.w - 0.6)
 	titre(fs, p.sous[L], r.x + 0.4, r.y + 0.9 + (th or 1.6), 0.75, r.w - 0.8)
-	-- deux photos de chapitre, en vignettes scotchées
-	local y = r.y + 4.0
+	-- la première photo de chaque chapitre, en vignettes scotchées qui se chevauchent
+	local shots = {}
 	for _, chap in ipairs(chapters) do
 		local ph = pages[chap.debut + 1]
 		if ph and ph.photos and ph.photos[1] then
-			local h = photo(fs, ph.photos[1].image, r.x + (chap == chapters[1] and 0.2 or 3.4), y, 4.2, 3.4)
-			y = y + h * 0.55
+			shots[#shots + 1] = ph.photos[1].image
 		end
+	end
+	local few = #shots <= 2
+	local xs = few and {0.2, 3.4} or {0.1, 4.0, 1.9}
+	local y = r.y + (few and 4.0 or 3.55)
+	for i, img in ipairs(shots) do
+		local h = photo(fs, img, r.x + (xs[i] or 0.2), y, few and 4.2 or 3.7, 3.4)
+		y = y + h * (few and 0.55 or 0.62)
 	end
 	titre(fs, p.note[L], r.x + 0.4, r.y + r.h - 0.8, 0.6, r.w - 0.8)
 end
 
 function render.sommaire(fs, p, r, L)
 	titre(fs, p.titre[L], r.x + 0.2, r.y, 1.0)
-	local y = r.y + 1.4
-	for k, chap in ipairs(chapters) do
-		titre(fs, chap.titre, r.x + 0.2, y, 0.85, r.w - 0.4)
-		y = y + 1.0
-		for _, s in ipairs(chap.sections) do
-			local w = titre(fs, s.titre[L], r.x + 0.9, y, 0.6, r.w - 2.4)
-			label(fs, r.x + r.w - 0.9, y + 0.3, tostring(s.page))
-			zone(fs, r.x + 0.8, y - 0.05, math.max(w, 2) + 0.3, 0.7, ("cfl_aller_%d"):format(s.page))
-			y = y + 0.72
+	-- jusqu'à deux chapitres : une section par ligne ; au-delà, les sections de chaque chapitre sur deux colonnes
+	-- (titres courts et numéros de page à place fixe : rien ne déborde sur la colonne voisine)
+	local two = #chapters > 2
+	local step, th = two and 0.62 or 0.72, two and 0.52 or 0.6
+	local colw = two and (r.w - 0.8) / 2 or r.w - 0.8
+	local y = r.y + (two and 1.25 or 1.4)
+	for _, chap in ipairs(chapters) do
+		titre(fs, chap.titre, r.x + 0.2, y, two and 0.75 or 0.85, r.w - 0.4)
+		y = y + (two and 0.85 or 1.0)
+		local rows = two and math.ceil(#chap.sections / 2) or #chap.sections
+		for i, s in ipairs(chap.sections) do
+			local col, row = 0, i - 1
+			if two then
+				col, row = math.floor((i - 1) / rows), (i - 1) % rows
+			end
+			local x, yy = r.x + 0.8 + col * colw, y + row * step
+			local w = titre(fs, s.titre[L], x + 0.1, yy, th, colw - (two and 1.0 or 1.6))
+			label(fs, x + colw - (two and 0.75 or 0.9), yy + th / 2, tostring(s.page))
+			zone(fs, x, yy - 0.05, math.min(math.max(w, 2) + 0.3, colw - 0.2), th + 0.1, ("cfl_aller_%d"):format(s.page))
 		end
-		y = y + 0.35
-		if k == #chapters then
-			break
-		end
+		y = y + rows * step + (two and 0.3 or 0.35)
 	end
 end
 
@@ -253,8 +272,13 @@ function render.creature(fs, p, r, L)
 	-- le butin en une colonne, un objet par ligne, en bas de la page : les textes au-dessus se resserrent
 	-- s'il faut lui faire de la place
 	local rows = math.max(#p.butin, 1)
+	-- ligne de butin : hauteur, icône, décalage du nom (plus serrées pour un long butin des Caves patates)
+	local rh, icon, lx, ly = 0.6, 0.55, 0.68, 0.28
+	if p.butin_compact then
+		rh, icon, lx, ly = 0.44, 0.4, 0.5, 0.2
+	end
 	local need = (desc and 1.95 or 0) + 2 * 1.85
-	local k = math.min(1, (r.y + r.h - 0.55 - 0.6 * rows - y) / need) -- au-dessus des flèches
+	local k = math.min(1, (r.y + r.h - 0.55 - rh * rows - y) / need) -- au-dessus des flèches
 	if desc then
 		hypertext(fs, r.x, y, r.w, 1.95 * k - 0.05, "cfl_desc", desc, 15)
 		y = y + 1.95 * k
@@ -267,13 +291,13 @@ function render.creature(fs, p, r, L)
 	titre(fs, p.titres.butin[L], r.x, y, 0.5, r.w)
 	y = y + 0.55
 	for _, b in ipairs(p.butin) do
-		item(fs, r.x, y, 0.55, b.name, b[L])
+		item(fs, r.x, y, icon, b.name, b[L])
 		local txt = ("%s %d–%d"):format(b[L], b.min or 0, b.max or 0)
 		if b.chance and b.chance > 1 then
 			txt = txt .. (" (1/%d)"):format(b.chance)
 		end
-		label(fs, r.x + 0.68, y + 0.28, txt)
-		y = y + 0.6
+		label(fs, r.x + lx, y + ly, txt)
+		y = y + rh
 	end
 end
 
@@ -293,14 +317,17 @@ function render.blocs(fs, p, r, L)
 		local x, yy = r.x, y + (i - 1) * rh
 		item(fs, x, yy, rh - 0.06, b.name, b[L])
 		local extra = {}
-		if b.pv then
+		if type(b.pv) == "table" then -- aliment à risque : la règle entière, par langue
+			extra[#extra + 1] = b.pv[L]
+		elseif b.pv then
 			extra[#extra + 1] = b.pv .. (L == "fr" and " PV" or " HP")
 		end
 		if b.lumiere then
 			extra[#extra + 1] = (L == "fr" and "lum. " or "light ") .. b.lumiere
 		end
 		if b.formes then
-			extra[#extra + 1] = b.formes .. (L == "fr" and " formes" or " shapes")
+			local plural = b.formes > 1 and "s" or ""
+			extra[#extra + 1] = b.formes .. (L == "fr" and " forme" or " shape") .. plural
 		end
 		label(fs, x + rh + 0.02, yy + rh / 2 - 0.13, b[L])
 		if #extra > 0 then
@@ -308,6 +335,68 @@ function render.blocs(fs, p, r, L)
 			label(fs, x + rh + 0.02, yy + rh / 2 + 0.17, table.concat(extra, " · "))
 			fs[#fs + 1] = ("style_type[label;textcolor=%s;font_size=*0.92]"):format(INK)
 		end
+	end
+end
+
+-- une pile d'objets : icône (bulle : son nom), puis « ×n » ; renvoie l'abscisse après la pile
+local function pile(fs, x, y, s, L)
+	item(fs, x, y, 0.55, s.name, s[L])
+	x = x + 0.58
+	if s.n and s.n > 1 then
+		fs[#fs + 1] = ("style_type[label;textcolor=%s]"):format(BLUE)
+		label(fs, x - 0.04, y + 0.3, "×" .. s.n)
+		fs[#fs + 1] = ("style_type[label;textcolor=%s]"):format(INK)
+		x = x + 0.36
+	end
+	return x
+end
+
+-- machines et outils : icône et nom, ce qu'on lui donne et ce qu'elle rend (deux transformations par ligne) ou
+-- les munitions du canon, puis comment ça marche et à quoi ça sert
+function render.machines(fs, p, r, L)
+	local y = r.y
+	if p.titre then
+		titre(fs, p.titre[L], r.x, y, 0.75, r.w)
+		y = y + 0.85
+	end
+	if p.intro then
+		hypertext(fs, r.x, y, r.w, 1.2, "cfl_intro", p.intro[L], 15)
+		y = y + 1.2
+	end
+	for i, it in ipairs(p.items) do
+		local slot = it.h or 3
+		item(fs, r.x, y, 0.6, it.name)
+		titre(fs, it.titre[L], r.x + 0.72, y + 0.02, 0.58, r.w - 0.72)
+		local lines = math.ceil(#it.transformations / 2) + (#it.munitions > 0 and 1 or 0)
+		local ty = y + 0.72
+		for k, t in ipairs(it.transformations) do
+			local x = r.x + ((k - 1) % 2) * (r.w / 2)
+			local yy = ty + math.floor((k - 1) / 2) * 0.72
+			x = pile(fs, x, yy, t.entree, L)
+			for _, a in ipairs(t.avec) do
+				label(fs, x - 0.02, yy + 0.28, "+")
+				x = pile(fs, x + 0.2, yy, a, L)
+			end
+			image(fs, x + 0.02, yy + 0.07, 0.6, 0.43, "cavesfantastiques_fleche.png")
+			x = x + 0.7
+			for j, s in ipairs(t.sorties) do
+				if j > 1 then
+					label(fs, x - 0.02, yy + 0.28, "+")
+					x = x + 0.2
+				end
+				x = pile(fs, x, yy, s, L)
+			end
+		end
+		if #it.munitions > 0 then
+			local yy = ty + math.ceil(#it.transformations / 2) * 0.72
+			local size = math.min(0.55, r.w / #it.munitions - 0.05)
+			for k, m in ipairs(it.munitions) do
+				item(fs, r.x + (k - 1) * (size + 0.05), yy, size, m.name, m[L])
+			end
+		end
+		local hy = ty + 0.72 * lines
+		hypertext(fs, r.x, hy, r.w, y + slot - hy - 0.05, "cfl_machine" .. i, it.texte[L], 15)
+		y = y + slot
 	end
 end
 
@@ -394,22 +483,24 @@ function cavesfantastiques.formspec(player, spread)
 	-- onglets : sommaire et chapitres
 	local tabs = {{tex = "cavesfantastiques_onglet_sommaire.png", label = D.onglets.sommaire[L], page = 2}}
 	for _, chap in ipairs(chapters) do
-		tabs[#tabs + 1] = {tex = chap.mod == "friandises" and "cavesfantastiques_onglet_friandises.png"
-			or "cavesfantastiques_onglet_paleo.png", label = D.onglets[chap.mod], page = chap.debut}
+		tabs[#tabs + 1] = {tex = TAB_TEXTURES[chap.mod] or "cavesfantastiques_onglet_sommaire.png",
+			label = D.onglets[chap.mod], page = chap.debut}
 	end
+	-- onglets serrés autour de leur nom manuscrit : avec quatre onglets, la rangée reste au-dessus de la page de droite
+	local LH, PAD, GAP = 0.36, 0.34, 0.08
 	local widths, total = {}, 0
 	for i, t in ipairs(tabs) do
-		widths[i] = math.max(1.7, 0.42 * t.label.w / t.label.h + 0.45)
-		total = total + widths[i] + 0.1
+		widths[i] = math.max(1.4, LH * t.label.w / t.label.h + PAD)
+		total = total + widths[i] + GAP
 	end
 	local tx = 19.05 - total
 	for i, t in ipairs(tabs) do
 		local tw = widths[i]
 		image(fs, tx, 0.05, tw, 0.9, t.tex)
-		titre(fs, t.label, tx + 0.22, 0.16, 0.42, tw - 0.35)
+		titre(fs, t.label, tx + 0.17, 0.17, LH, tw - 0.26)
 		zone(fs, tx, 0.05, tw, 0.6, "cfl_onglet_" .. i)
 		tabs[i].x = tx
-		tx = tx + tw + 0.1
+		tx = tx + tw + GAP
 	end
 	-- les deux pages
 	for side = 1, 2 do

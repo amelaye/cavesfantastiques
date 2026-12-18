@@ -1,5 +1,35 @@
 [
 	{
+		"entree" : "cavepatate:baked_brick",
+		"sortie" : "cavepatate:charred_brick",
+		"temps" : 3
+	},
+	{
+		"entree" : "cavepatate:potato_gratings",
+		"sortie" : "default:glass",
+		"temps" : 3
+	},
+	{
+		"entree" : "cavepatate:potato_peel",
+		"sortie" : "cavepatate:hash_brown",
+		"temps" : 3
+	},
+	{
+		"entree" : "cavepatate:potato_sticks",
+		"sortie" : "cavepatate:fries",
+		"temps" : 3
+	},
+	{
+		"entree" : "cavepatate:tuber_soil",
+		"sortie" : "cavepatate:baked_brick",
+		"temps" : 3
+	},
+	{
+		"entree" : "cavepatate:tuberstone_rubble",
+		"sortie" : "cavepatate:tuberstone",
+		"temps" : 3
+	},
+	{
 		"entree" : "friandises:dough_block",
 		"sortie" : "friandises:gingerbread_block",
 		"temps" : 8

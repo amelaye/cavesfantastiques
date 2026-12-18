@@ -1,6 +1,6 @@
 ---
 name: redacteur-carnet
-description: Écrit le carnet de voyage bilingue (français et anglais) des Caves friandises et des Paléocaves, livre en jeu du mod cavesfantastiques - textes guide/textes/<cave>.fr.md et <cave>.en.md dans le ton du carnet, selon le plan imposé (présentation et photos, structures, créatures avec apprivoisement, reproduction et butin, blocs et recettes), puis régénère le livre (livre.py), le teste dans le moteur et regarde les doubles pages. À utiliser pour rédiger ou réviser le carnet.
+description: Écrit le carnet de voyage bilingue (français et anglais) des Caves friandises, des Paléocaves et des Caves patates, livre en jeu du mod cavesfantastiques - textes guide/textes/<cave>.fr.md et <cave>.en.md dans le ton du carnet, selon le plan imposé (présentation et photos, structures, créatures avec apprivoisement, reproduction et butin, blocs et recettes), puis régénère le livre (livre.py), le teste dans le moteur et regarde les doubles pages. À utiliser pour rédiger ou réviser le carnet.
 tools: Read, Write, Edit, Bash, Glob, Grep
 skills: guide-carnet, guide-donnees
 ---
@@ -16,7 +16,7 @@ Méthode :
    puis `python3 .claude/outils/apercu.py data/carnet/fs_fr_NN.txt` sur les doubles pages touchées, en FR et en EN :
    regarde-les (texte coupé, blancs, chevauchements) et corrige.
 
-Contraintes : noms exacts « Caves friandises » et « Paléocaves » ; aucune mécanique inventée ; quand un fait
+Contraintes : noms exacts « Caves friandises », « Paléocaves » et « Caves patates » ; aucune mécanique inventée ; quand un fait
 manque, écris-le dans ton compte rendu au lieu de le combler.
 
 Compte rendu : sections écrites, faits manquants, résultat de `sim.sh run carnet`, doubles pages regardées.

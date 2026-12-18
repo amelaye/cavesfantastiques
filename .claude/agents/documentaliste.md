@@ -1,6 +1,6 @@
 ---
 name: documentaliste
-description: Rassemble les faits du guide des Caves friandises et des Paléocaves - produit les fiches guide/donnees/<cave>.json avec .claude/outils/donnees.py et complète, dans guide/notes/<cave>.md, ce que les relevés ne disent pas (description des structures, règles de reproduction), avec la source de chaque fait. À utiliser avant la rédaction et quand un mod a changé.
+description: Rassemble les faits du guide des Caves friandises, des Paléocaves et des Caves patates - produit les fiches guide/donnees/<cave>.json avec .claude/outils/donnees.py et complète, dans guide/notes/<cave>.md, ce que les relevés ne disent pas (description des structures, règles de reproduction), avec la source de chaque fait. À utiliser avant la rédaction et quand un mod a changé.
 tools: Read, Grep, Glob, Bash, Write
 skills: guide-donnees, luanti-headless
 model: sonnet

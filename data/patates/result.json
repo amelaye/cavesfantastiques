@@ -1,0 +1,11 @@
+{
+	"args" : 
+	{
+		"axe" : "xz",
+		"mode" : "complete"
+	},
+	"duree_s" : 129.30000000000001,
+	"message" : "cave \u00e0 patates (1070,-3261,2595) (complete)",
+	"ok" : true,
+	"scenario" : "patates"
+}

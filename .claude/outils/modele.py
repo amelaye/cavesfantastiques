@@ -177,11 +177,16 @@ def fit_scale(nodes, frame, size, views):
     return 0.8 * size / extent
 
 
-def render(nodes, tex, frame, view, size, scale):
-    tw, th, tpx = tex
-    verts = nodes[0]["mesh"]["verts"]
-    tris = nodes[0]["mesh"]["tris"]
-    pos = skin(nodes, frame)
+def placed(nodes, frame, offset=(0, 0, 0), k=1.0):
+    """Sommets animés d'une pièce, mis à l'échelle k puis décalés (unités du modèle)."""
+    return [(x * k + offset[0], y * k + offset[1], z * k + offset[2]) for x, y, z in skin(nodes, frame)]
+
+
+def render(nodes, tex, frame, view, size, scale, parts=None):
+    """Rendu d'un modèle ; `parts` : liste de (nœuds, texture, sommets placés) rendus dans le même z-buffer
+    (le Tuberculon : sa tête et ses anneaux)."""
+    parts = parts or [(nodes, tex, skin(nodes, frame))]
+    allpos = [p for _, _, ps in parts for p in ps]
     yaw, pitch = (math.radians(a) for a in VIEWS[view])
     cy, sy, cp, sp = math.cos(yaw), math.sin(yaw), math.cos(pitch), math.sin(pitch)
 
@@ -198,7 +203,12 @@ def render(nodes, tex, frame, view, size, scale):
     zbuf = [[-1e9] * W for _ in range(H)]
     img = [[BG] * W for _ in range(H)]
     ox, oy = W / 2, H * 0.78
-    oy += min(p[1] for p in pos) * scale
+    oy += min(p[1] for p in allpos) * scale
+    if len(parts) > 1:  # plusieurs pièces : cadrer leur ensemble tel que la caméra le voit
+        xs, ys = zip(*[cam(p)[:2] for p in allpos])
+        scale = 0.88 * W / max(max(xs) - min(xs), (max(ys) - min(ys)) * 1.25)
+        ox = W / 2 - (min(xs) + max(xs)) / 2 * scale
+        oy = H * 0.86 + min(ys) * scale
     # sol : une ligne
     for x in range(W):
         for y in range(int(oy), H):
@@ -206,6 +216,15 @@ def render(nodes, tex, frame, view, size, scale):
     light = (0.35, 0.8, 0.5)
     ln = math.sqrt(sum(c * c for c in light))
     light = tuple(c / ln for c in light)
+    for pnodes, ptex, pos in parts:
+        raster(pnodes, ptex, pos, cam, scale, ox, oy, W, H, zbuf, img, light)
+    return img
+
+
+def raster(nodes, tex, pos, cam, scale, ox, oy, W, H, zbuf, img, light):
+    tw, th, tpx = tex
+    verts = nodes[0]["mesh"]["verts"]
+    tris = nodes[0]["mesh"]["tris"]
     for a, b, c in tris:
         pa, pb, pc = (cam(pos[i]) for i in (a, b, c))
         # normale dans l'espace caméra
@@ -249,14 +268,43 @@ def render(nodes, tex, frame, view, size, scale):
                     continue
                 zbuf[y][x] = z
                 img[y][x] = tuple(min(255, int(ch * shade)) for ch in col[:3]) + (255,)
-    return img
+
+
+def tuberculon_parts(head_nodes, head_tex, models, frame=0):
+    """Le Tuberculon : sa tête suivie de ses anneaux, comme en jeu (Cavepatate src/tuberculon.lua : GAP_HEAD
+    entre la tête et le 1er anneau, GAP entre deux anneaux, TAPER pour les quatre derniers ; RINGS_MIN anneaux).
+    Unités du modèle : 10 par bloc. Le corps ondule un peu, comme quand il rampe."""
+    src = os.path.join(ROOT, "..", "Cavepatate", "src", "tuberculon.lua")
+    text = open(src, encoding="utf-8").read() if os.path.exists(src) else ""
+    import re
+    m = re.search(r"local GAP_HEAD, GAP = ([\d.]+), ([\d.]+)", text)
+    gap_head, gap = (float(m.group(1)), float(m.group(2))) if m else (3.5, 3.0)
+    m = re.search(r"local TAPER = \{ ([\d., ]+) \}", text)
+    taper = [float(x) for x in m.group(1).split(",")] if m else [0.45, 0.6, 0.75, 0.88]
+    m = re.search(r"local RINGS_MIN, RINGS_MAX = (\d+), (\d+)", text)
+    rings = int(m.group(1)) if m else 7
+    ring_mesh = models.get("cavepatate_tuberculon_ring.b3d")
+    if not ring_mesh:
+        return None
+    ring_nodes = read_b3d(ring_mesh)
+    ring_tex = load_texture("cavepatate_tuberculon_ring.png")
+    parts = [(head_nodes, head_tex, placed(head_nodes, frame))]
+    for i in range(rings):
+        k = taper[rings - 1 - i] if rings - 1 - i < len(taper) else 1.0   # depuis la queue
+        z = -10 * (gap_head + gap * i)
+        x = 10 * 1.4 * math.sin(i * 0.9)
+        parts.append((ring_nodes, ring_tex, placed(ring_nodes, frame, (x, 0, z), k)))
+    return parts
 
 
 def portraits(argv):
-    """portraits [--creatures data/creatures/creatures.json] [--sortie guide/images/creatures] [--taille 260]"""
+    """portraits [--creatures data/creatures/creatures.json ...] [--sortie guide/images/creatures] [--taille 260]
+    Sans --creatures : tous les relevés data/creatures*/creatures.json (créatures des trois caves)."""
+    import glob
     import json
     ap = argparse.ArgumentParser(prog="modele.py portraits")
-    ap.add_argument("--creatures", default=os.path.join(ROOT, "data", "creatures", "creatures.json"))
+    ap.add_argument("--creatures", nargs="*",
+                    default=sorted(glob.glob(os.path.join(ROOT, "data", "creatures*", "creatures.json"))))
     ap.add_argument("--sortie", default=os.path.join(ROOT, "guide", "images", "creatures"))
     ap.add_argument("--taille", type=int, default=260)
     ap.add_argument("--vue", default="34")
@@ -279,7 +327,8 @@ def portraits(argv):
     for f in (os.listdir(fiches) if os.path.isdir(fiches) else []):
         if f.endswith(".json") and f != "references.json":
             guide |= {c["name"] for c in json.load(open(os.path.join(fiches, f), encoding="utf-8")).get("creatures", [])}
-    for c in json.load(open(a.creatures, encoding="utf-8")):
+    releves = [c for f in a.creatures for c in json.load(open(f, encoding="utf-8"))]
+    for c in releves:
         if guide and c["name"] not in guide:
             continue
         e = ents.get(c["name"], {})
@@ -301,8 +350,14 @@ def portraits(argv):
         nodes = read_b3d(models[mesh])
         texture = load_texture(tex)
         frame = 0
-        scale = fit_scale(nodes, frame, a.taille, [a.vue])
-        img = render(nodes, texture, frame, a.vue, a.taille, scale)
+        parts = tuberculon_parts(nodes, texture, models, frame) if c["name"] == "cavepatate:tuberculon" else None
+        if parts:
+            pos = [p for _, _, ps in parts for p in ps]
+            xs, ys, zs = zip(*pos)
+            scale = 0.8 * a.taille / (max(max(xs) - min(xs), max(zs) - min(zs), (max(ys) - min(ys)) * 1.4) or 1)
+        else:
+            scale = fit_scale(nodes, frame, a.taille, [a.vue])
+        img = render(nodes, texture, frame, a.vue, a.taille, scale, parts)
         fname = c["name"].replace(":", "__") + ".png"
         pixelart.png_write(os.path.join(a.sortie, fname), a.taille, a.taille, img)
         done[c["name"]] = fname

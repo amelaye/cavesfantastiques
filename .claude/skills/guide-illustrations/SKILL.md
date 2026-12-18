@@ -1,6 +1,6 @@
 ---
 name: guide-illustrations
-description: Fabriquer les images du carnet des Caves friandises et des Paléocaves à partir du vrai jeu - icônes de tous les blocs et objets (cubes isométriques), portraits 3D des créatures (modèles B3D), coupes verticales et plans vus de dessus des caves générées, dessins et peintures rupestres des mods. À utiliser pour toute image du guide sauf les photos F12 (skill guide-photos-f12).
+description: Fabriquer les images du carnet des Caves friandises, des Paléocaves et des Caves patates à partir du vrai jeu - icônes de tous les blocs et objets (cubes isométriques), portraits 3D des créatures (modèles B3D), coupes verticales et plans vus de dessus des caves générées, dessins et peintures rupestres des mods. À utiliser pour toute image du guide sauf les photos F12 (skill guide-photos-f12).
 ---
 
 # Illustrations du carnet
@@ -18,7 +18,9 @@ CSS par le carnet, jamais en abîmant les PNG.
 | Une texture composée, agrandie | `python3 .claude/outils/textures.py voir "a.png^[colorize:#ff0000:80" sortie.png` | PNG |
 
 Prérequis : `data/inventaire/` (icônes, portraits), `data/creatures/` (portraits), `data/cavite/` et
-`data/caverne/` (coupes et plans). Couleur de l'air des coupes : Caves friandises `#fbeef2`, Paléocaves `#d3e6c8`
+`data/caverne/`, `data/patates/` (coupes et plans). Couleur de l'air des coupes : Caves friandises `#fbeef2`,
+Caves patates `#f4ebc8` (avec `--pleine-lumiere 12` : leur lumière invisible en grille laisse l'air à 12 ou 13),
+Paléocaves `#d3e6c8`
 (la brume verte du mod).
 
 ## Ce que montrent les images
